@@ -1,0 +1,1007 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+ <head>
+<script>(function(){var l=new URLSearchParams(location.search).get('lang');var a=["ar-sa", "bn-bd", "ca-es", "cs-cz", "da-dk", "de-de", "el-gr", "en-us", "es-es", "fa-ir", "fi-fi", "fr-fr", "he-il", "hi-in", "hr-hr", "hu-hu", "it-it", "ja-jp", "ko-kr", "lv-lv", "nl-nl", "no-no", "pl-pl", "pt-pt", "ro-ro", "ru-ru", "sk-sk", "sl-si", "sr-sp", "sv-se", "tr-tr", "uk-ua", "vi-vn", "zh-cn", "zh-tw"];if(a.indexOf(l)>=0){var f=l==='en-us'?'index.html':l+'.html';location.replace(f);}})();</script>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+  <link rel="apple-touch-icon" href="cstimer512x512.png">
+  
+  <meta name="keywords" content="đồng hồ bấm giờ, cstimer, đồng hồ bấm giờ Rubik, đồng hồ trực tuyến, đồng hồ web">
+  <title> csTimer - Đồng hồ bấm giờ luyện tập/thi đấu Rubik chuyên nghiệp </title>
+  <script type="text/javascript">
+var CSTIMER_VERSION = '2026.12.17 + Square-0';
+var LANG_SET = '|en-us|ar-sa|bn-bd|ca-es|cs-cz|da-dk|de-de|el-gr|es-es|fa-ir|fi-fi|fr-fr|he-il|hi-in|hr-hr|hu-hu|it-it|ja-jp|ko-kr|lv-lv|nl-nl|no-no|pl-pl|pt-pt|ro-ro|ru-ru|sk-sk|sl-si|sr-sp|sv-se|tr-tr|uk-ua|vi-vn|zh-cn|zh-tw';
+var LANG_STR = 'English|العربية|বাংলা|Català|Čeština|Dansk|Deutsch|Ελληνικά|Español|فارسی|Suomi|Français|עברית|हिन्दी|Hrvatski|Magyar|Italiano|日本語|한국어|Latviešu|Nederlands|Norsk|Polski|Português|Română|Русский|Slovenčina|Slovenski|Српски|Svenska|Türkçe|Українська|Tiếng Việt|简体中文|繁體中文';
+var LANG_CUR = 'vi-vn';
+var OK_LANG = 'Đồng Ý';
+var CANCEL_LANG = 'Hủy';
+var RESET_LANG = 'Thiết lập lại';
+var ABOUT_LANG = 'Thông tin';
+var ZOOM_LANG = 'Phóng to';
+var COPY_LANG = 'Sao chép';
+var BUTTON_TIME_LIST = 'THÀNH<br>TÍCH';
+var BUTTON_OPTIONS = 'Cài đặt';
+var BUTTON_EXPORT = 'Xuất';
+var BUTTON_DONATE = 'ỦNG HỘ';
+var PROPERTY_SR = 'With session';
+var PROPERTY_USEINS = 'Sử dụng thời gian chuẩn bị của WCA';
+var PROPERTY_USEINS_STR = 'Always (down)|Always (up)|Except BLD (down)|Except BLD (up)|Never';
+var PROPERTY_SHOWINS = 'Hiện một hình ảnh khi thời gian quan sát được bật';
+var PROPERTY_VOICEINS = 'Giọng nói cho thời gian chuẩn bị của WCA';
+var PROPERTY_VOICEINS_STR = 'Không|Giọng nam|Giọng nữ';
+var PROPERTY_VOICEVOL = 'Voice volume';
+var PROPERTY_PHASES = 'nhiều đợt';
+var PROPERTY_TIMERSIZE = 'kích cỡ của timer';
+var PROPERTY_USEMILLI = 'sử dụng 0.001s';
+var PROPERTY_SMALLADP = 'Sử dụng font nhỏ hơn cho chữ số hàng thập phân';
+var PROPERTY_SCRSIZE = 'kích cỡ của scramble';
+var PROPERTY_SCRMONO = 'Công thức tráo dùng phông chữ đơn cách';
+var PROPERTY_SCRLIM = 'Giới hạn chiều cao của vùng scramble';
+var PROPERTY_SCRALIGN = 'Vị trí của scramble';
+var PROPERTY_SCRALIGN_STR = 'Giữa|Trái|Phải';
+var PROPERTY_SCRWRAP = 'Scramble wrap';
+var PROPERTY_SCRWRAP_STR = 'Balanced|Normal';
+var PROPERTY_SCRNEUT = 'Color neutral';
+var PROPERTY_SCRNEUT_STR = 'không|1 mặt|2 mặt|6 mặt';
+var PROPERTY_SCREQPR = 'Probabilities for training-scramble states';
+var PROPERTY_SCREQPR_STR = 'Actual|Equal|Random order';
+var PROPERTY_SCRFAST = 'Dùng công thức tráo nhanh cho 4x4x4 (không chính thức)';
+var PROPERTY_SCRKEYM = 'Đánh dấu (các) bước xoay quan trọng trong công thức tráo';
+var PROPERTY_SCRCLK = 'Hành động khi bấm vào một cách tráo';
+var PROPERTY_SCRCLK_STR = 'Không|Sao Chép|Xáo tiếp theo';
+var PROPERTY_WNDSCR = 'Cách hiển thị thanh công thức tráo';
+var PROPERTY_WNDSTAT = 'Cách hiển thị thanh thống kê thời gian';
+var PROPERTY_WNDTOOL = 'Cách hiển thị bảng công cụ';
+var PROPERTY_WND_STR = 'Bình thường|Phẳng';
+var EXPORT_DATAEXPORT = 'Nhập/Xuất dữ liệu';
+var EXPORT_TOFILE = 'Xuất ra tệp';
+var EXPORT_FROMFILE = 'Nhập từ tệp';
+var EXPORT_TOSERV = 'Xuất lên máy chủ';
+var EXPORT_FROMSERV = 'Nhập từ máy chủ';
+var EXPORT_FROMOTHER = 'Nhập (các) phiên từ các công cụ tính thời gian khác';
+var EXPORT_USERID = 'Vui lòng nhập tài khoản của bạn (chỉ gồm chữ cái và chữ số)';
+var EXPORT_INVID = 'Chỉ được viết chữ cái hoặc con số!';
+var EXPORT_ERROR = 'Có lỗi xảy ra...';
+var EXPORT_NODATA = 'Không tìm thấy dữ liệu cho tài khoản của bạn';
+var EXPORT_UPLOADED = 'Tải lên thành công';
+var EXPORT_CODEPROMPT = 'Lưu mã này, hoặc nhập mã đã lưu để nhập vào';
+var EXPORT_ONLYOPT = 'Export/import options only';
+var EXPORT_ACCOUNT = 'Xuất Tài Khoản';
+var EXPORT_LOGINGGL = 'Đăng Nhập Bằng Tài Khoản Google';
+var EXPORT_LOGINWCA = 'Đăng Nhập Bằng Tài Khoản WCA';
+var EXPORT_LOGOUTCFM = 'Xác nhận đăng xuất?';
+var EXPORT_LOGINAUTHED = 'Đã Xác Thực|Đang Lấy Dữ Liệu...';
+var EXPORT_AEXPALERT = 'More than %d solves since last backup';
+var EXPORT_WHICH = 'Hiện có %d tệp. Bạn muốn nhập (những) tệp nào?';
+var EXPORT_WHICH_ITEM = '%s lượt giải, tải lên lúc %t';
+var IMPORT_FINAL_CONFIRM = 'Hành động sẽ ghi đè lên toàn bộ dữ liệu tĩnh sẵn có. Sẽ chỉnh sửa ít nhất %d phiên, thêm %a và xóa %r lượt giải. Bạn có muốn tiếp tục không?';
+var BUTTON_SCRAMBLE = 'Xáo<br>trộn';
+var BUTTON_TOOLS = 'Công cụ';
+var IMAGE_UNAVAILABLE = 'Không khả dụng cho loại scramble này';
+var TOOLS_SELECTFUNC = 'Chức năng';
+var TOOLS_CROSS = 'giải cross';
+var TOOLS_EOLINE = 'giải EOLine';
+var TOOLS_ROUX1 = 'giải Roux S1';
+var TOOLS_222FACE = '2x2x2 face';
+var TOOLS_GIIKER = 'Rubik có kết nối Bluetooth';
+var TOOLS_IMAGE = 'vẽ scramble';
+var TOOLS_STATS = 'Thống kê';
+var TOOLS_HUGESTATS = 'Thống kê nhiều phiên';
+var TOOLS_DISTRIBUTION = 'Phân bố thời gian';
+var TOOLS_TREND = 'Xu hướng thời gian';
+var TOOLS_METRONOME = 'Đếm nhịp';
+var TOOLS_RECONS = 'Tái tạo';
+var TOOLS_RECONS_NODATA = 'Không tìm thấy cách giải.';
+var TOOLS_RECONS_TITLE = 'insp|exec|turn|tps';
+var TOOLS_TRAINSTAT = 'Thông số luyện tập';
+var TOOLS_TRAINSTAT_UNSUPPORTED = 'Please select a supported training scramble type';
+var TOOLS_TRAINSTAT_AUTO = 'Auto';
+var TOOLS_BLDHELPER = 'Hỗ trợ giải bịt mắt';
+var TOOLS_CFMTIME = 'Xác nhận';
+var TOOLS_SOLVERS = 'Công cụ giải';
+var TOOLS_DLYSTAT = 'Daily Statistics';
+var TOOLS_DLYHEAT_CURSESSION = 'Current Session';
+var TOOLS_DLYHEAT_ALLSESSION = 'All Sessions';
+var TOOLS_DLYSTAT1 = 'Period|Day starts at|Week starts on';
+var TOOLS_DLYSTAT_OPT1 = 'day|week|month|year';
+var TOOLS_DLYSTAT_OPT2 = 'Sun|Mon|Tue|Wed|Thu|Fri|Sat';
+var TOOLS_SYNCSEED = 'Common Scramble';
+var TOOLS_SYNCSEED_SEED = 'Hạt giống ';
+var TOOLS_SYNCSEED_INPUT = 'Nhập Hạt Giống';
+var TOOLS_SYNCSEED_30S = 'Use 30s Seed';
+var TOOLS_SYNCSEED_HELP = 'If enabled, scramble will only depend on the seed and scramble settings.';
+var TOOLS_SYNCSEED_DISABLE = 'Disable current seed?';
+var TOOLS_SYNCSEED_INPUTA = 'Input a value (a-zA-Z0-9) as seed';
+var TOOLS_BATTLE = 'Online battle';
+var TOOLS_BATTLE_HEAD = 'Room|Join Room';
+var TOOLS_BATTLE_TITLE = 'Rank|Status|Time';
+var TOOLS_BATTLE_STATUS = 'Ready|Inspect|Solving|Solved|Lost';
+var TOOLS_BATTLE_INFO = 'Join a battle room with your friend, then you will battle together.';
+var TOOLS_BATTLE_JOINALERT = 'Please input the room ID';
+var TOOLS_BATTLE_LEAVEALERT = 'Leave current room';
+var OLCOMP_UPDATELIST = 'Update Competition List';
+var OLCOMP_VIEWRESULT = 'View Result';
+var OLCOMP_VIEWMYRESULT = 'My History';
+var OLCOMP_START = 'Bắt đầu!';
+var OLCOMP_SUBMIT = 'Gửi!';
+var OLCOMP_SUBMITAS = 'Gửi Như';
+var OLCOMP_WCANOTICE = 'Gửi Bằng Tài Khoản WCA? (Đăng nhập lại nếu không được nhận sau khi gửi) ';
+var OLCOMP_OLCOMP = 'Cuộc Thi Trực Tuyến';
+var OLCOMP_ANONYM = 'Anonymous';
+var OLCOMP_ME = 'Me';
+var OLCOMP_WCAACCOUNT = 'Tài Khoản WCA';
+var OLCOMP_ABORT = 'Abort competition and show results?';
+var OLCOMP_WITHANONYM = 'Với tên giả';
+var PROPERTY_IMGSIZE = 'kích cỡ hình vẽ scramble';
+var PROPERTY_IMGREP = 'Hiện hoạt họa khối ảo khi nhấn vào ảnh tráo khối';
+var TIMER_INSPECT = 'Chuẩn bị';
+var TIMER_SOLVE = 'GIải';
+var PROPERTY_USEMOUSE = 'sử dụng chuột';
+var PROPERTY_TIMEU = 'Cập nhật thời gian';
+var PROPERTY_TIMEU_STR = 'Cập nhật|theo 0.1s|theo giây|Chuẩn bị|Không có';
+var PROPERTY_PRETIME = 'Thời gian giữ (Giây(s))';
+var PROPERTY_STOPKEY = 'Stop/step timer by';
+var PROPERTY_STOPKEY_STR = 'Any key|Spacebar or letters|Spacebar';
+var PROPERTY_PHASEBEEP = 'Beep when recording phase times';
+var PROPERTY_ENTERING = 'Nhập thời gian với';
+var PROPERTY_ENTERING_STR = 'timer|gõ vào|stackmat|MoYuTimer|Giả lập|Bluetooth Cube|qCube|Bluetooth Timer|last layer training';
+var PROPERTY_INTUNIT = 'Unit when entering an integer';
+var PROPERTY_INTUNIT_STR = 'Second|Centisecond|Millisecond';
+var PROPERTY_COLOR = 'Chọn màu nền';
+var PROPERTY_COLORS = 'màu chữ|Màu nền|Màu bảng|Màu nút|Màu link|Màu chữ logo|màu nền logo';
+var PROPERTY_VIEW = 'Kiểu giao diện người dùng';
+var PROPERTY_VIEW_STR = 'Tự động|Điện thoại|Máy tính';
+var PROPERTY_UIDESIGN = 'Thiết kế giao diện';
+var PROPERTY_UIDESIGN_STR = 'Thường|Material|Thường không đổ bóng|Material không đổ bóng';
+var COLOR_EXPORT = 'Vui lòng lưu lại chuỗi này để có thể nhập lại lần sau';
+var COLOR_IMPORT = 'Vui lòng gõ vào chuỗi bạn đã dùng để xuất dữ liệu';
+var COLOR_FAIL = 'Dữ liệu sai, không thể nhập được';
+var PROPERTY_FONTCOLOR_STR = 'Đen|Trắng';
+var PROPERTY_COLOR_STR = 'tự chọn|import/export...|bất kì|kiểu 1|kiểu 2|Kiểu 3|đen|trắng|Kiểu6|solarized dark|solarized light';
+var PROPERTY_FONT = 'Kiểu chữ timer';
+var PROPERTY_FONT_STR = 'bất kì|bình thường|kí thuật số 1|kí thuật số 2|kí thuật số 3|kí thuật số 4|kí thuật số 5';
+var PROPERTY_FORMAT = 'Định dạng thời gian';
+var PROPERTY_USEKSC = 'Sử dụng phím tắt';
+var PROPERTY_USEGES = 'điều khiển bằng cử chỉ';
+var PROPERTY_NTOOLS = 'số công cụ';
+var PROPERTY_AHIDE = 'ẩn tất cả khi giải';
+var SCRAMBLE_LAST = 'trước';
+var SCRAMBLE_NEXT = 'sau';
+var SCRAMBLE_SCRAMBLE = ' tráo';
+var SCRAMBLE_SCRAMBLING = 'Tráo';
+var SCRAMBLE_LENGTH = 'độ dài';
+var SCRAMBLE_INPUT = 'Nhập scramble';
+var SCRAMBLE_INPUTTYPE = 'Loại tráo';
+var PROPERTY_VRCSPEED = 'Tốc độ ban đầu của rubik ảo (tốc độ xoay ban đầu)';
+var PROPERTY_VRCORI = 'Virtual cube orientation';
+var PROPERTY_VRCMP = 'nhiều đợt';
+var PROPERTY_VRCMPS = 'Không có|CFOP|CF+OP|CFFFFOP|CFFFFOOPP|Roux';
+var PROPERTY_GIIKERVRC = 'Hiển thị rubik bluetooth ảo';
+var PROPERTY_GIISOK_DELAY = 'Xem như đã tráo rubik nếu đứng yên trong';
+var PROPERTY_GIISOK_DELAYS = '2s|3s|4s|5s|Không bao giờ|Đã tráo một cách chính xác';
+var PROPERTY_GIISOK_KEY = 'Xem như đã tráo bằng cách nhấn phím cách';
+var PROPERTY_GIISOK_MOVE = 'Xem như đã tráo bằng cách thực hiện';
+var PROPERTY_GIISOK_MOVES = 'U4, R4,...|(U U\')2, (U\' U)2,...|Không bao giờ';
+var PROPERTY_GIISBEEP = 'Phát tiếng bíp khi tráo xong';
+var PROPERTY_GIIRST = 'Khởi động lại rubik bluetooth khi kết nối';
+var PROPERTY_GIIRSTS = 'Luôn luôn|Nhắc tôi|Không bao giờ';
+var PROPERTY_GIIMODE = 'Chế độ cho các khối Bluetooth';
+var PROPERTY_GIIMODES = 'Normal|Training|Continuous training';
+var PROPERTY_VRCAH = 'Useless pieces in huge cube';
+var PROPERTY_VRCAHS = 'Hide|Border|Color|Show';
+var CONFIRM_GIIRST = 'Khởi động lại rubik bluetooth thành đã giải?';
+var PROPERTY_GIIAED = 'Tự động phát hiện lỗi phần cứng';
+var scrdata = [
+	['WCA', [
+		['3x3x3', "333", 0],
+		['2x2x2', "222so", 0],
+		['4x4x4', "444wca", -40],
+		['5x5x5', "555wca", -60],
+		['6x6x6', "666wca", -80],
+		['7x7x7', "777wca", -100],
+		['3x3 BLD', "333ni", 0],
+		['3x3 FM', "333fm", 0],
+		['3x3 OH', "333oh", 0],
+		['clock', "clkwca", 0],
+		['megaminx', "mgmp", -70],
+		['pyraminx', "pyrso", -10],
+		['skewb', "skbso", 0],
+		['FTO', "ftoso", 0],
+		['Square-1', "sqrs", 0],
+		['4x4 bld', "444bld", -40],
+		['5x5 bld', "555bld", -60],
+		['3x3 mbld', "r3ni", 5]
+	]],
+	['Nhập', [
+		['外部', "input", 0],
+		['Competition', "remoteComp", 0],
+		['Online battle', "remoteBattle", 0],
+		['Remote', "remoteOther", 0]
+	]],
+	['===WCA===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3', [
+		["random state (WCA)", "333", 0],
+		['random move', "333o", 25],
+		['3x3x3 cho những thằng đần', "333noob", 25],
+		['cạnh', "edges", 0],
+		['góc', "corners", 0],
+		['Hỗ trợ giải bịt mắt', "nocache_333bldspec", 0],
+		['Pattern Tool', "nocache_333patspec", 0],
+		['3x3 FT', "333ft", 0],
+		['Custom', "333custom", 0]
+	]],
+	['3x3x3 CFOP', [
+		['PLL', "pll", 0],
+		['OLL', "oll", 0],
+		['F2L cuối  + tầng 3', "lsll2", 0],
+		['tầng 3', "ll", 0],
+		['ZBLL', "zbll", 0],
+		['ZBLLx2', "zbllx2", 0],
+		['COLL', "coll", 0],
+		['CLL', "cll", 0],
+		['ELL', "ell", 0],
+		['2GLL', "2gll", 0],
+		['ZZLL', "zzll", 0],
+		['ZBLS', "zbls", 0],
+		['EOLS', "eols", 0],
+		['WVLS', "wvls", 0],
+		['VLS', "vls", 0],
+		['đã giải cross', "f2l", 0],
+		['Edge Orientation Line', "eoline", 0],
+		['EO Cross', "eocross", 0],
+		['solve dởm', "easyc", 3],
+		['Xcross dễ', "easyxc", 4]
+	]],
+	['3x3x3 Roux', [
+		['2nd Block', "sbrx", 0],
+		['CMLL', "cmll", 0],
+		['LSE', "lse", 0],
+		['LSE &lt;M, U&gt;', "lsemu", 0]
+	]],
+	['3x3x3 Mehta', [
+		['3QB', "mt3qb", 0],
+		['EOLE', "mteole", 0],
+		['TDR', "mttdr", 0],
+		['6CP', "mt6cp", 0],
+		['CDRLL', "mtcdrll", 0],
+		['L5EP', "mtl5ep", 0],
+		['TTLL', "ttll", 0]
+	]],
+	['2x2x2', [
+		["random state (WCA)", "222so", 0],
+		['optimal', "222o", 0],
+		['3-gen', "2223", 25],
+		['EG', "222eg", 0],
+		['CLL', "222eg0", 0],
+		['EG1', "222eg1", 0],
+		['EG2', "222eg2", 0],
+		['TCLL+', "222tcp", 0],
+		['TCLL-', "222tcn", 0],
+		['TCLL', "222tc", 0],
+		['LS', "222lsall", 0],
+		['No Bar', "222nb", 0],
+		['Easy', "222easy", 4]
+	]],
+	['4x4x4', [
+		["WCA", "444wca", -40],
+		['Ngẫu nhiên', "444m", 40],
+		['SiGN', "444", 40],
+		['YJ', "444yj", 40],
+		['4x4x4 cạnh', "4edge", 0],
+		['Chỉ dùng R,r,U,u để tráo', "RrUu", 40],
+		['Last layer', "444ll", 0],
+		['ELL', "444ell", 0],
+		['Edge only', "444edo", 0],
+		['Center only', "444cto", 0]
+	]],
+	['4x4x4 Yau/Hoya', [
+		['UD center solved', "444ctud", 0],
+		['UD+3E solved', "444ud3c", 0],
+		['Last 8 dedges', "444l8e", 0],
+		['RL center solved', "444ctrl", 0],
+		['RLDX center solved', "444rlda", 0],
+		['RLDX cross solved', "444rlca", 0],
+		['POLL', "444poll", 0],
+		['PPLL', "444ppll", 0]
+	]],
+	['5x5x5', [
+		["WCA", "555wca", 60],
+		['SiGN', "555", 60],
+		['5x5x5 cạnh', "5edge", 8]
+	]],
+	['6x6x6', [
+		["WCA", "666wca", 80],
+		['SiGN', "666si", 80],
+		['tiền tố', "666p", 80],
+		['hậu tố', "666s", 80],
+		['6x6x6 cạnh', "6edge", 8]
+	]],
+	['7x7x7', [
+		["WCA", "777wca", 100],
+		['SiGN', "777si", 100],
+		['tiền tố', "777p", 100],
+		['hậu tố', "777s", 100],
+		['7x7x7 cạnh', "7edge", 8]
+	]],
+	['Rubik Clock', [
+		['WCA', "clkwca", 0],
+		['Hiệp hội Rubik Thế giới (old)', "clkwcab", 0],
+		['WCA w/o y2', "clknf", 0],
+		['jaap', "clk", 0],
+		['optimal', "clko", 0],
+		['Ngắn Gọn', "clkc", 0],
+		['efficient pin order', "clke", 0]
+	]],
+	['Megaminx', [
+		["WCA", "mgmp", 70],
+		['Cà rốt', "mgmc", 70],
+		['Kiểu cũ', "mgmo", 70],
+		['2-gen R,U', "minx2g", 30],
+		['last slot + tầng cuối', "mlsll", 0],
+		['random state', "mgmso", 0],
+		['PLL', "mgmpll", 0],
+		['Last Layer', "mgmll", 0],
+		['S2L', "mgms2l", 48]
+	]],
+	['Rubik kim tử tháp (Pyraminx)', [
+		["random state (WCA)", "pyrso", 10],
+		['optimal', "pyro", 0],
+		['random move', "pyrm", 25],
+		['L4E', "pyrl4e", 0],
+		['Top first', "pyrtop", 0],
+		['4 tips', "pyr4c", 0],
+		['No bar', "pyrnb", 0]
+	]],
+	['Skewb', [
+		["random state (WCA)", "skbso", 0],
+		['optimal', "skbo", 0],
+		['random move', "skb", 25],
+		['No bar', "skbnb", 0],
+		['tầng 3', "skbll", 0]
+	]],
+	['Rubik square ', [
+		["random state (WCA)", "sqrs", 0],
+		["CSP", "sqrcsp", 0],
+		["PLL", "sq1pll", 0],
+		['face turn metric', "sq1h", 40],
+		['twist metric', "sq1t", 20]
+	]],
+	['FTO (Face-Turning Octahedron)', [
+		['random state', "ftoso", 0],
+		['random move', "fto", 30],
+		['L3T', "ftol3t", 0],
+		['L3T+LBT', "ftol4t", 0],
+		['TCP', "ftotcp", 0],
+		['edges only', "ftoedge", 0],
+		['centers only', "ftocent", 0],
+		['corners only', "ftocorn", 0],
+		['Diamond random state', "dmdso", 0]
+	]],
+	['===KHÁC===', [
+		['--', "blank", 0]
+	]],
+	['Sắp xếp 15 số', [
+		['random state URLD', "15prp", 0],
+		['random state ^<>v', "15prap", 0],
+		['random state Blank', "15prmp", 0],
+		['random move URLD', "15p", 80],
+		['random move ^<>v', "15pat", 80],
+		['random move Blank', "15pm", 80]
+	]],
+	['8 puzzle', [
+		['random state URLD', "8prp", 0],
+		['random state ^<>v', "8prap", 0],
+		['random state Blank', "8prmp", 0]
+	]],
+	['LxMxN', [
+		['1x3x3', "133", 0],
+		['2x2x3', "223", 0],
+		['2x3x3', "233", 25],
+		['3x3x4', "334", 40],
+		['3x3x5', "335", 25],
+		['3x3x6', "336", 40],
+		['3x3x7', "337", 40],
+		['8x8x8', "888", 120],
+		['9x9x9', "999", 120],
+		['10x10x10', "101010", 120],
+		['11x11x11', "111111", 120],
+		['NxNxN', "cubennn", 12],
+		['Mirror Blocks', "mrbl", 0]
+	]],
+	['Gear Cube', [
+		['random state', "gearso", 0],
+		['optimal', "gearo", 0],
+		['random move', "gear", 10]
+	]],
+	['Kilominx', [
+		['random state', "klmso", 0],
+		['Pochmann', "klmp", 30]
+	]],
+	['Gigaminx', [
+		['Pochman', "giga", 300]
+	]],
+	['Crazy Puzzle', [
+		['Crazy 3x3x3', "crz3a", 30]
+	]],
+	['Cmetrick', [
+		['Cmetrick', "cm3", 25],
+		['Cmetrick Mini', "cm2", 25]
+	]],
+	['Helicopter Cube', [
+		['Heli copter', "heli", 40],
+		['Curvy copter', "helicv", 40],
+		['2x2 Heli random move', "heli2x2", 70],
+		['2x2 Heli by group', "heli2x2g", 5]
+	]],
+	['Redi Cube', [
+		['random state', "rediso", 0],
+		['Moyu', "redim", 8],
+		['random move', "redi", 20]
+	]],
+	['Dino Cube', [
+		['random state', "dinoso", 0],
+		['optimal', "dinoo", 0]
+	]],
+	['Rubik Ivy', [
+		['random state', "ivyso", 0],
+		['optimal', "ivyo", 0],
+		['random move', "ivy", 10]
+	]],
+	['Master Pyraminx', [
+		['random state', "mpyrso", 0],
+		['random move', "mpyr", 42]
+	]],
+	['Pyraminxx Crystal', [
+		['Pochmann', "prcp", 70],
+		['Kiểu cũ', "prco", 70]
+	]],
+	['Khối vuông kiểu Xiêm', [
+		['khối 1x1x3 ', "sia113", 25],
+		['khối 1x2x3', "sia123", 25],
+		['khối 2x2x2', "sia222", 25]
+	]],
+	['Square', [
+		['Square-2', "sq2", 20],
+		['Super Square-1', "ssq1t", 20]
+	]],
+	['Super Floppy', [
+		[' ', "sfl", 25]
+	]],
+	['UFO', [
+		['kiểu Jaap', "ufo", 25]
+	]],
+	['Icosahedron', [
+		['Icosamate random move', "ctico", 60]
+	]],
+	['===ĐẶC BIỆT===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3 subsets', [
+		['2-gen R,U', "2gen", 0],
+		['2-gen L,U', "2genl", 0],
+		['Roux-2gen M,U', "roux", 0],
+		['3-gen F,R,U', "3gen_F", 0],
+		['3-gen R,U,L', "3gen_L", 0],
+		['3-gen R,r,U', "RrU", 0],
+		['Domino Subgroup', "333drud", 0],
+		['không có bước kép', "half", 0],
+		['F2L cuối + tầng 3 ( kiểu cũ )', "lsll", 15]
+	]],
+	['Bandaged Cube', [
+		['Bicube', "bic", 30],
+		['Square-1 /,(1,0)', "bsq", 25]
+	]],
+	['Relays', [
+		['Nhiều 3x3x3s', "r3", 5],
+		['Tiếp sức 234', "r234", 0],
+		['2345 relay', "r2345", 0],
+		['23456 relay', "r23456", 0],
+		['234567 relay', "r234567", 0],
+		['Tiếp sức 234 (WCA)', "r234w", 0],
+		['2345 relay (WCA)', "r2345w", 0],
+		['23456 relay (WCA)', "r23456w", 0],
+		['234567 relay (WCA)', "r234567w", 0],
+		['Mini Guildford', "rmngf", 0]
+	]],
+	['=== VUI =)) ===', [
+		['--', "blank", 0]
+	]],
+	['1x1x1', [
+		['x y z', "111", 25]
+	]],
+	['-1x-1x-1', [
+		[' ', "-1", 25]
+	]],
+	['1x1x2', [
+		[' ', "112", 25]
+	]],
+	['LOL', [
+		[' ', "lol", 25]
+	]],
+	['Derrick Eide', [
+		[' ', "eide", 25]
+	]],
+ ["Square-0", [["Random state (15 STM)", "sq0rs", 0]]]
+];
+var SCRAMBLE_NOOBST = [
+	['Quay mặt trên cùng', 'Quay mặt dưới'],
+	['Quay mặt phải', 'Quay mặt trái'],
+	['Quay mặt trước mặt', 'Quay mặt đằng sau']
+];
+var SCRAMBLE_NOOBSS = ' quay theo chiều kim đồng hồ 90 độ,| quay ngược theo chiều kim đồng hồ 90 độ,| quay 180 độ,';
+var SCROPT_TITLE = 'Cài đặt cách tráo';
+var SCROPT_BTNALL = 'Full';
+var SCROPT_BTNNONE = 'Clear';
+var SCROPT_EMPTYALT = 'Please select at least one case';
+var STATS_CFM_RESET = 'bạn có chắc muốn xóa mọi thời gian trong mục này?';
+var STATS_CFM_DELSS = 'delete session [%s]?';
+var STATS_CFM_DELMUL = 'Số lần giải cần xóa trong phiên hiện tại?';
+var STATS_CFM_DELETE = 'Xóa thời gian này?';
+var STATS_COMMENT = 'bình luận';
+var STATS_REVIEW = 'Xem xét lại';
+var STATS_DATE = 'Ngày';
+var STATS_SSSTAT = '1-solve stat.';
+var STATS_SSRETRY = 'Thử lại';
+var STATS_CURROUND = 'thành tích vòng hiện tại';
+var STATS_CURSESSION = 'thành tích mục hiện tại';
+var STATS_CURSPLIT = 'Phase %d of Current Session Statistics';
+var STATS_EXPORTCSV = 'Xuất tệp CSV';
+var STATS_SSMGR_TITLE = 'Session Manager';
+var STATS_SSMGR_NAME = 'Tên';
+var STATS_SSMGR_DETAIL = 'Chi tiết phiên';
+var STATS_SSMGR_OPS = 'Đổi tên|Tạo|Tách|Gộp|Xóa|Sắp xếp|Gộp & lọc trùng lặp';
+var STATS_SSMGR_ORDER = 'Số thứ tự bằng cách tráo';
+var STATS_SSMGR_ODCFM = 'Sort all sessions by scramble type?';
+var STATS_SSMGR_SORTCFM = '%d lần giải sẽ được sắp xếp lại, đồng ý?';
+var STATS_ALERTMG = 'Merge all times in session [%f] to the end of session [%t]?';
+var STATS_PROMPTSPL = 'Number of latest times split from session [%s]?';
+var STATS_ALERTSPL = 'At least 1 solve must remain';
+var STATS_AVG = 'mean';
+var STATS_SUM = 'sum';
+var STATS_SOLVE = 'lượt giải';
+var STATS_TIME = 'thời gian';
+var STATS_SESSION = 'Session';
+var STATS_SESSION_NAME = 'Edit session name';
+var STATS_SESSION_NAMEC = 'Tên của lượt mới';
+var STATS_STRING = 'best|vừa xong|worst|tạo ra bởi csTimer on %Y-%M-%D|solves/tổng: %d|single|mean of %mk|avg of %mk|Average: %v{ (σ = %sgm)}|Mean: %v|Thành tích:|solving from %s to %e|Totally spent: %d|target';
+var STATS_PREC = 'time distribution precision';
+var STATS_PREC_STR = 'tự động|0.1s|0.2s|0.5s|1s|2s|5s|10s|20s|50s|100s';
+var STATS_TYPELEN = 'type of list %d|length of list %d|average|mean';
+var STATS_STATCLR = 'Enable session emptying';
+var STATS_ABSIDX = 'Hiển thị chỉ số tuyệt đối trong thống kê';
+var STATS_XSESSION_DATE = 'mọi lúc|24 giờ qua|7 ngày qua|30 ngày qua|1 năm qua';
+var STATS_XSESSION_NAME = 'Tên bất kì';
+var STATS_XSESSION_SCR = 'Tráo bất kì';
+var STATS_XSESSION_CALC = 'Tính';
+var STATS_RSFORSS = 'Hiện thông tin khi nhấn vào STT của lượt giải';
+var PROPERTY_PRINTSCR = 'In scramble trong thành tích';
+var PROPERTY_PRINTCOMM = 'Print comment(s) in statistics';
+var PROPERTY_PRINTDATE = 'in ngày giải trong thống kê';
+var PROPERTY_SUMMARY = 'cho xem bảng thành tích	';
+var PROPERTY_IMRENAME = 'yêu cầu đặt tên ngay sau khi tạo 1 mục';
+var PROPERTY_SCR2SS = 'tạo ngay 1 mục khi chuyển sang scramble khác';
+var PROPERTY_SS2SCR = 'không xóa scramble khi chuyển sang mục khác';
+var PROPERTY_SS2PHASES = 'Restore multi-phase timing when switching session';
+var PROPERTY_STATINV = 'Invert time list';
+var PROPERTY_STATSSUM = 'Show sum in time list';
+var PROPERTY_STATTHRES = 'Show target time for session best';
+var PROPERTY_STATBPA = 'Show best possible average (BPA)';
+var PROPERTY_STATWPA = 'Show worst possible average (WPA)';
+var PROPERTY_STATAL = 'Statistical indicators';
+var PROPERTY_STATALU = 'Customized statistical indicator';
+var PROPERTY_HLPBS = 'Highlight PBs';
+var PROPERTY_HLPBS_STR = 'Dark orange as WCA|As link color|Bolder|None';
+var PROPERTY_DELMUL = 'cho phép xóa thời gian cùng 1 lúc';
+var PROPERTY_TOOLSFUNC = 'Chức Năng Được Chọn';
+var PROPERTY_TRIM = 'Number of solves trimmed from the better side';
+var PROPERTY_TRIMR = 'Number of solves trimmed from the worse side';
+var PROPERTY_TRIM_MED = 'Trung vị';
+var PROPERTY_STKHEAD = 'Use Stackmat status information';
+var PROPERTY_TOOLPOS = 'Tools panel position';
+var PROPERTY_TOOLPOS_STR = 'Dưới|Nổi|Trên';
+var PROPERTY_HIDEFULLSOL = 'Hiện cách giải theo thứ tự';
+var PROPERTY_IMPPREV = 'Thêm vào dữ liệu cũ';
+var PROPERTY_AUTOEXP = 'Tự Động Xuất (mỗi 100 lượt giải)';
+var PROPERTY_AUTOEXP_OPT = 'Never|To File|With csTimer ID|With WCA Account|With Google Account|Alert Only';
+var PROPERTY_SCRASIZE = 'Auto scramble size';
+var MODULE_NAMES = {
+	"kernel": 'toàn cầu',
+	"ui": 'màn hình chính ',
+	"color": 'màu',
+	"timer": 'đồng hồ đếm giờ',
+	"scramble": 'xáo trộn',
+	"stats": 'thành tích',
+	"tools": 'công cụ',
+	"vrc": 'ảo&<br>bluetooth'
+};
+var BGIMAGE_URL = 'Yêu cầu nhập URL của ảnh';
+var BGIMAGE_INVALID = 'URL không hợp lệ';
+var BGIMAGE_OPACITY = 'Độ mờ của ảnh nền';
+var BGIMAGE_IMAGE = 'Ảnh nền';
+var BGIMAGE_IMAGE_STR = 'none|tự chọn|CCT';
+var SHOW_AVG_LABEL = 'Hiển thị nhãn trung bình';
+var SHOW_DIFF_LABEL = 'show difference label';
+var SHOW_DIFF_LABEL_STR = '-Green+Red|-Red+Green|Normal|None';
+var USE_LOGOHINT = 'hint messages in logo';
+var TOOLS_SCRGEN = 'Scramble Generator';
+var SCRGEN_NSCR = 'số scrambles';
+var SCRGEN_PRE = 'prefix';
+var SCRGEN_GEN = 'Tạo Xáo Trộn';
+var VRCREPLAY_TITLE = 'Virtual Replay';
+var VRCREPLAY_ORI = 'raw ori|auto ori';
+var VRCREPLAY_SHARE = 'share link';
+var GIIKER_CONNECT = 'Click to connect';
+var GIIKER_RESET = 'Reset (Mark Solved)';
+var GIIKER_REQMACMSG = 'Please enter the MAC address of your smart hardware (xx:xx:xx:xx:xx:xx). You can find the MAC address through chrome://bluetooth-internals/#devices, or modify following options to let csTimer automatically obtain it:\nChrome: Turn on chrome://flags/#enable-experimental-web-platform-features\nBluefy: Turn on Enable BLE Advertisements';
+var GIIKER_NOBLEMSG = 'Bluetooth API is not available. Ensure https access, check bluetooth is enabled on your device, and try chrome with chrome://flags/#enable-experimental-web-platform-features enabled';
+var PROPERTY_SHOWAD = 'Show advertisements (takes effect after reload)';
+var PROPERTY_GIIORI = 'Cube orientation';
+var LGHINT_INVALID = 'Invalid value!';
+var LGHINT_NETERR = 'Network error!';
+var LGHINT_SERVERR = 'Server error!';
+var LGHINT_SUBMITED = 'Submitted';
+var LGHINT_SSBEST = 'Session best %s!';
+var LGHINT_SCRCOPY = 'Scramble copied';
+var LGHINT_LINKCOPY = 'Share link copied';
+var LGHINT_SOLVCOPY = 'Solve copied';
+var LGHINT_SORT0 = 'Already sorted';
+var LGHINT_IMPORTED = 'Import %d session(s)';
+var LGHINT_IMPORT0 = 'No session imported';
+var LGHINT_BTCONSUC = 'Bluetooth successfully connected';
+var LGHINT_BTDISCON = 'Bluetooth disconnected';
+var LGHINT_BTNOTSUP = 'Not support your smart cube';
+var LGHINT_BTINVMAC = 'Not a valid mac address, cannot connect to your smart cube';
+var LGHINT_AEXPABT = 'Auto export abort';
+var LGHINT_AEXPSUC = 'Auto export success';
+var LGHINT_AEXPFAL = 'Auto export failed';
+var EASY_SCRAMBLE_HINT = 'Change the length to set the upper bound of the solution length; enter 2 digits to limit both the lower (<= 8) and upper bound';
+var EXPORT_INFO = 'Name|Email';
+var EXPORT_BTN = 'Check File List...|Import Data...|Create File...|Uploading Data...';
+var EXPORT_TIMEOUT = 'Timeout';
+var EXPORT_RELOGIN = 'Please re-login';
+var EXPORT_LOGINFIRST = 'Please login with WCA account in export panel first|Please login with Google account in export panel first';
+var STATS_FILTERPAT = 'Filter Pattern';
+var STATS_SOLVEHEAD = 'Solves No. %d|Comment for solve No. %d';
+var STATS_BROWSER = 'Your browser is not supported!';
+var STATS_STATALUS = 'Statistics Details';
+var TOOLS_RECONS_CASESSTAT = 'Cases Stats';
+var TOOLS_333ROUX = 'Roux S1 + S2';
+var TOOLS_PYRV = 'Pyraminx V';
+var TOOLS_PYRT = 'Pyraminx Top';
+var TOOLS_SKBL1 = 'Skewb Face';
+var TOOLS_333UDF = '3x3x3 General';
+var TOOLS_333KOC = '3x3x3 TwoPhase';
+var TOOLS_333PATS = '3x3x3 Pattern';
+var TOOLS_RECONS_SUB = 'step|cases|scatter';
+var STACKMAT_CONNECT = 'Stackmat Connect|Press OK to connect to Stackmat';
+var BT_CONNECT_TITLE = 'Bluetooth Connect|Bluetooth Timer';
+var BT_CONNECT_MSG = 'Press OK to connect to Bluetooth cube|Press OK to connect to Bluetooth timer';
+var STACKMAT_DBG = 'Stackmat Debug|Sample!|Device|unknown';
+var STACKMAT_DBG_FIELDS = 'status|noise|power|header|pad|running';
+var STACKMAT_DBG_VALS = 'on|off|yes|no';
+var STACKMAT_MIC = 'microphone';
+var GIIKER_DBG = 'Bluetooth Debug|Disconnect?';
+var GIIKER_RAWPRETTY = 'Raw|Pretty';
+var CONFIRM_RESETOPT = 'Are you sure to reset all options?';
+var CONFIRM_TRANSLATE = 'Press OK to redirect to crowdin for translating cstimer';
+var CONFIRM_COLORSCHEME = 'Change color scheme?';
+var LGHINT_UNSAFE = 'Your access to csTimer is unsafe. Press OK for safe access.';
+var LGHINT_COPYFAIL = 'Copy Failed';
+var LGHINT_USEDEFAULT = 'Use default value {0}';
+var LGHINT_POPUPBLOCK = 'Popup dialog blocked, reclick to use default';
+var VRC_KEYLAYOUT = 'select layout|Layout';
+var TOOLS_MTRNM_UI = 'BPM|Vol';
+var TOOLS_MTRNM_BTN = 'Start!|Stop!';
+var TOOLS_MTRNM_BEEPAT = 'Beep at';
+var TOOLS_BLDHELPER_SCR = 'Scrambler';
+var GSOLVER_SQ1 = 'Shape|Color';
+var GSOLVER_NOSOLNMOVES = 'no solution found in %d moves';
+  </script>
+  <link rel='stylesheet' type='text/css' href='css/style.css'>
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+  <script type="text/javascript" src="js/cstimer.js"></script>
+
+</head>
+<body>
+<div id="leftbar">
+  <div class="mybutton c1"><div><span></span><span class="icon">&#59796;</span></div></div>
+  <div class="mybutton c2"><div><span></span><span class="icon">&#59846;</span></div></div>
+  <div class="mybutton c3"><div><span></span><span class="icon">&#59648;</span></div></div>
+  <div id="logo" class="mybutton"><div><span>csTimer SQ0</span></div></div>
+  <div class="mybutton c4"><div><span></span><span class="icon">&#59835;</span></div></div>
+  <div class="mybutton c5"><div><span></span><span class="icon">&#59710;</span></div></div>
+  <div class="mybutton c6"><div><span></span><span class="icon">&#59795;</span></div></div>
+</div>
+<div id="gray"></div>
+<div><img id="bgImage"></div>
+<div id="about" style="display:none;">
+<h1>csTimer phiên bản Unspecified - Đồng hồ bấm giờ chuyên nghiệp cho luyện tập speedcubing</h1>
+<p>Language: <select onchange="javascript:location.href=this.value;"><option value="#">&#127760;</option><option value="?lang=en-us">English</option>
+<option value="?lang=ar-sa">العربية</option>
+<option value="?lang=bn-bd">বাংলা</option>
+<option value="?lang=ca-es">Català</option>
+<option value="?lang=cs-cz">Čeština</option>
+<option value="?lang=da-dk">Dansk</option>
+<option value="?lang=de-de">Deutsch</option>
+<option value="?lang=el-gr">Ελληνικά</option>
+<option value="?lang=es-es">Español</option>
+<option value="?lang=fa-ir">فارسی</option>
+<option value="?lang=fi-fi">Suomi</option>
+<option value="?lang=fr-fr">Français</option>
+<option value="?lang=he-il">עברית</option>
+<option value="?lang=hi-in">हिन्दी</option>
+<option value="?lang=hr-hr">Hrvatski</option>
+<option value="?lang=hu-hu">Magyar</option>
+<option value="?lang=it-it">Italiano</option>
+<option value="?lang=ja-jp">日本語</option>
+<option value="?lang=ko-kr">한국어</option>
+<option value="?lang=lv-lv">Latviešu</option>
+<option value="?lang=nl-nl">Nederlands</option>
+<option value="?lang=no-no">Norsk</option>
+<option value="?lang=pl-pl">Polski</option>
+<option value="?lang=pt-pt">Português</option>
+<option value="?lang=ro-ro">Română</option>
+<option value="?lang=ru-ru">Русский</option>
+<option value="?lang=sk-sk">Slovenčina</option>
+<option value="?lang=sl-si">Slovenski</option>
+<option value="?lang=sr-sp">Српски</option>
+<option value="?lang=sv-se">Svenska</option>
+<option value="?lang=tr-tr">Türkçe</option>
+<option value="?lang=uk-ua">Українська</option>
+<option value="?lang=vi-vn">Tiếng Việt</option>
+<option value="?lang=zh-cn">简体中文</option>
+<option value="?lang=zh-tw">繁體中文</option>
+<option value="https://crowdin.com/project/cstimer">Help translation</option></select></p>
+<h2>Giới thiệu</h2>
+<p>csTimer là một chương trình đếm giờ chuyên nghiệp được thiết kế cho những người giải khối vuông Rubik chuyên nghiệp; chương trình này cung cấp:</p>
+<ul>
+<li>Amounts of scramble algorithms, including <strong>all WCA official events</strong>, varieties of twisty puzzles, <strong>training scramble</strong> for specific sub steps (e.g. <strong>F2L, OLL, PLL, ZBLL</strong>, and can filter cases), etc</li>
+<li>Plenty of statistics functions, it supports <strong>time-split timing</strong>; <strong>Any number of sessions</strong>, session split/merge, etc.</li>
+<li>Varieties of solver, such as <strong>Cross, Xcross, 2x2x2 face, Skewb Face, SQ1 shape</strong>, for learning or training these sub steps.</li>
+<li>Other auxiliary tools, such as scramble image, 8-second inspection (voice) alert, metronome, batch-scramble generator, etc.</li>
+<li>Backup function, For avoiding data missing, you can backup your solves to local files, csTimer's server or Google storage.</li>
+</ul>
+<p>csTimer supports most of modern desktop browsers, on mobile phone and tablet PC, you can add csTimer to your home screen, and it will work as a native APP.</p>
+<p>csTimer takes advantage of browser cache, which consumes traffic only when you open it for the first time, after that, csTimer is able to work without network connection (except for functions like backup)</p>
+<h3>Copyright</h3>
+<p>csTimer is an open source software that follows the GPLv3. If you have any suggestions or comments on csTimer, please submit it <a class="click" href="https://github.com/cs0x7f/cstimer/issues" title="">here</a></p>
+<p>Written by: <a href="mailto:cs0x7f@gmail.com">Shuang Chen (cs0x7f@gmail.com)</a></p>
+<p>UI designed by: <a href="mailto:liebe7@126.com">Yue Zhang (liebe7@126.com)</a></p>
+<h2>Basic functions</h2>
+<ul>
+<li><strong>How to start timing</strong> - Hold the space bar (or both of left and right Ctrl keys, or touch the screen on mobile devices) and wait for the timer to turn green, the timer will start timing once the space bar is released, press any key to stop timing and the solving time will be record.</li>
+<li><strong>UI description</strong> - There are 6 buttons near the logo of csTimer: option, export, scramble, list times, donate, tools, click on the <strong>scramble</strong>, <strong>list times</strong>, <strong>tool</strong> to open the corresponding function panel.</li>
+<li><strong>Scramble panel</strong> - In the Scramble panel, you can select scramble type, set scramble length and case filter (if available), review previous scramble, generate next scramble.</li>
+<li><strong>List times panel</strong> - In the list times panel, you can open session manager by clicking "Session", select/add/delete sessions, empty session by the selector and the button next to, then you can view the current single/average, best single/average, and the full time list.</li>
+<li><strong>Tools panel</strong> - In the tool panel, you can select specific auxiliary functions, including scramble image, scramble generators, solvers, other kinds of statistics, etc.</li>
+</ul>
+<h2>Keyboard shortcut</h2>
+<table class="table" style="display: inline-block;">
+<tr><th>Key</th><td>Function</td></tr>
+<tr><th>Alt + 1</th><td>Scramble type to Square-1</td></tr>
+<tr><th>Alt + 2 ~ 7</th><td>Scramble type to 2x2x2~7x7x7</td></tr>
+<tr><th>Alt + p/m/c/s/f</th><td>Scramble type to pyra/megaminx/clock/skewb/FTO</td></tr>
+<tr><th>Alt + i</th><td>Scramble type to input</td></tr>
+<tr><th>Alt + d</th><td>Remove all solves in current session</td></tr>
+<tr><th>Ctrl/Alt + z</th><td>Remove the latest solve</td></tr>
+<tr><th>Alt + up/down</th><td>To next/last session</td></tr>
+<tr><th>Alt + left/right</th><td>Display last/next scramble</td></tr>
+<tr><th>Ctrl + 1/2/3</th><td>The latest solve is OK/+2/DNF</td></tr>
+<tr><th>Ctrl + Alt + t/i/s/v/g/q/b/l</th><td>Entering in times with timer/typing/stackmat/virtual/bluetooth cube/qcube/bluetooth timer/last layer</td></tr>
+</table>
+
+<table class="table" style="display: inline-block;">
+<tr><th>Gesture</th><td>Function</td></tr>
+<tr><th>Up left</th><td>The latest solve is DNF</td></tr>
+<tr><th>Up</th><td>The latest solve is +2</td></tr>
+<tr><th>Up right</th><td>The latest solve is OK</td></tr>
+<tr><th>Left</th><td>Last scramble</td></tr>
+<tr><th>Right</th><td>Next scramble</td></tr>
+<tr><th>Down left</th><td>Add comment to the latest solve</td></tr>
+<tr><th>Down</th><td>Remove the latest solve</td></tr>
+<tr><th>Down right</th><td>Check the latest solve</td></tr>
+</table>
+
+<table class="table" id="vrckey" style="display: inline-block;">
+<tr><th colspan=10>Virtual Cube Key Map</th></tr>
+</table>
+
+<h2>Option details</h2>
+<ul>
+<li><strong data="opt_ahide">ẩn tất cả khi giải</strong>. Hide logo and all panels when timing.</li>
+<li><strong data="opt_useMilli">sử dụng 0.001s</strong>. Display the millisecond digit, no matter whether it is checked, the internal timing accuracy of csTimer is 1 millisecond.</li>
+<li><strong data="opt_timeFormat">Định dạng thời gian</strong>. Time format to display.</li>
+<li><strong data="opt_atexpa">Tự Động Xuất (mỗi 100 lượt giải)</strong>. If checked, csTimer will export the solves automatically per 100 solves to the specified place, local file, csTimer server, or Google Storage.</li>
+<li><strong data="opt_expp">Thêm vào dữ liệu cũ</strong>. If you've uploaded multiple backups, you can import from one of the up to 10 most recently uploaded backups, if you accidentally upload an empty backup, this option will help you retrieve your solves.</li>
+<li><strong data="opt_useLogo">hint messages in logo</strong>. csTimer's Logo will serve as an information display panel that prompts for a variety of information you may be interested in, such as breaking PB.</li>
+<li><strong data="opt_showAvg">Hiển thị nhãn trung bình</strong>. Two lines of labels are displayed below the the main timer, the current two averages, ao5 and ao12 by default.</li>
+<li><strong data="opt_zoom">Phóng to</strong>. You can adjust sizes of all elements by this option.</li>
+<li><strong data="opt_font">Kiểu chữ timer</strong>. Font of the main timer.</li>
+<li><strong data="opt_uidesign">Thiết kế giao diện</strong>. You can switch ui design to material-like, or hide shadows by this option.</li>
+<li><strong data="opt_view">Kiểu giao diện người dùng</strong>. Switch between desktop and mobile views.</li>
+<li><strong data="opt_wndScr">Cách hiển thị thanh công thức tráo</strong>. Make scramble panel embedded into background.</li>
+<li><strong data="opt_wndStat">Cách hiển thị thanh thống kê thời gian</strong>. Make list times panel embedded into background.</li>
+<li><strong data="opt_wndTool">Cách hiển thị bảng công cụ</strong>. Make tool panel embedded into background.</li>
+<li><strong data="opt_bgImgO">Độ mờ của ảnh nền</strong>. Opacity of the background image.</li>
+<li><strong data="opt_bgImgS">Ảnh nền</strong>. You can select your own image as the background image, however, only https urls are available due to security constraint of the browser.</li>
+<li><strong data="opt_timerSize">kích cỡ của timer</strong>. Set the size of main timer.</li>
+<li><strong data="opt_smallADP">Sử dụng font nhỏ hơn cho chữ số hàng thập phân</strong>. Use a smaller font size after the digital point in main timer.</li>
+<li><strong data="opt_color">Chọn màu nền</strong>. Select color schemes of csTimer. Click csTimer's logo to show more color schemes.</li>
+<li><strong data="opt_useMouse">sử dụng chuột</strong>. Use mouse to start timer, keyboard-trigger will also be available.</li>
+<li><strong data="opt_useIns">Sử dụng thời gian chuẩn bị của WCA</strong>. Enable WCA inspection procedure, which is a 15-second countdown, auto +2/DNF penalty will also be enabled if you inspecting more than 15 seconds.</li>
+<li><strong data="opt_voiceIns">Giọng nói cho thời gian chuẩn bị của WCA</strong>. Alert at 8s/12s of inspection, to simulate the alert from judge in WCA competitions.</li>
+<li><strong data="opt_voiceVol">Voice volume</strong>. Voice level of the alert above.</li>
+<li><strong data="opt_input">Nhập thời gian với</strong>. csTimer is able to add solves by several ways, it supports manually input, automatically record from a stackmat timer, connect to a bluetooth smart cube or play virtual Rubik's cube, besides keyboard timing.</li>
+<li><strong data="opt_intUN">Unit when entering an integer</strong>. When you type an integer XXX in the input box, what does it mean, XXX second or XXX centisecond or XXX millisecond?</li>
+<li><strong data="opt_timeU">Cập nhật thời gian</strong>. How timer is updated when timing.</li>
+<li><strong data="opt_preTime">Thời gian giữ (Giây(s))</strong>. How long the space bar should be held before the timer turns green.</li>
+<li><strong data="opt_phases">nhiều đợt</strong>. Number of phases, press any key to mark a split point when timing.</li>
+<li><strong data="opt_stkHead">Use Stackmat status information</strong>. Stackmat will report its state, e.g. whether left or right area is touched, then csTimer is able to use these information, however, the data error might occur and cause unexpected behavior.</li>
+<li><strong data="opt_scrSize">kích cỡ của scramble</strong>. Size of the scramble text.</li>
+<li><strong data="opt_scrASize">Auto scramble size</strong>. The size of the scramble text will be automatically adjusted by the length of the scramble, which works with together previous option.</li>
+<li><strong data="opt_scrMono">Công thức tráo dùng phông chữ đơn cách</strong>. Use monospaced font for scramble text.</li>
+<li><strong data="opt_scrLim">Giới hạn chiều cao của vùng scramble</strong>. When the scramble area is too high, a scroll bar will occur to avoid the raising of the scramble panel.</li>
+<li><strong data="opt_scrAlign">Vị trí của scramble</strong>. Alignment of the whole scramble area, include scramble type selector.</li>
+<li><strong data="opt_preScr">pre-scramble</strong>. Pre moves before scramble, which is used for virtual Rubik's cube and scramble image.</li>
+<li><strong data="opt_scrNeut">Color neutral</strong>. If turned on, the position/first-layer color of some training scrambles will be random.</li>
+<li><strong data="opt_scrEqPr">Probabilities for training-scramble states</strong>. For training scrambles, the probability of each case can be set to: follow the probability of the actual solving process; or let all cases appear with equal probability; or let all cases appear randomly in sequence (that is, to ensure that all N cases appear at least once in the next 2 N scrambles).</li>
+<li><strong data="opt_scrFast">Dùng công thức tráo nhanh cho 4x4x4 (không chính thức)</strong>. WCA official 4x4x4 scramble requires huge computation resources, select this option to use a random-move scramble for 4x4x4 instead.</li>
+<li><strong data="opt_scrKeyM">Đánh dấu (các) bước xoay quan trọng trong công thức tráo</strong>. Mark a key move in the scramble, e.g. the move that take the state away from square shape in SQ1 scrambles.</li>
+<li><strong data="opt_scrClk">Hành động khi bấm vào một cách tráo</strong>. Behavior when you click on the scramble text, copy scramble or generate next scramble.</li>
+<li><strong data="opt_trim">Number of solves trimmed from the better side</strong>. Number of solves trimmed at head and tail of solves when calculating average.</li>
+<li><strong data="opt_statsum">cho xem bảng thành tích	</strong>. Show the statistics table before time list.</li>
+<li><strong data="opt_statthres">Show target time for session best</strong>. In the statistics table, the time required to refresh personal best after next solve is displayed. "N/A" means the next solve will not refresh PB no matter how fast it is, "&#8734;" means any time except DNF will refresh PB.</li>
+<li><strong data="opt_printScr">In scramble trong thành tích</strong>. Print scramble in round statistics dialog.</li>
+<li><strong data="opt_printDate">in ngày giải trong thống kê</strong>. Print solving date in round statistics dialog.</li>
+<li><strong data="opt_imrename">yêu cầu đặt tên ngay sau khi tạo 1 mục</strong>. Immediately rename a session after creating it.</li>
+<li><strong data="opt_scr2ss">tạo ngay 1 mục khi chuyển sang scramble khác</strong>. When switching scramble type, a new session will be created.</li>
+<li><strong data="opt_statinv">Invert time list</strong>. Invert the time list, thus, latest solves will at the bottom of the time list.</li>
+<li><strong data="opt_statclr">Enable session emptying</strong>. When disabled, an '+' button (for session creating) will replace the 'X' button besides the session selector, thus, when clicked, a new empty session will be created instead of clearing the whole session.</li>
+<li><strong data="opt_absidx">Hiển thị chỉ số tuyệt đối trong thống kê</strong>. Show absolute index in the session instead of 1 to number of solves (e.g. 1/2/3 for mo3) in round statistics.</li>
+<li><strong data="opt_rsfor1s">Hiện thông tin khi nhấn vào STT của lượt giải</strong>. When click the first row of the time list, show a round statistics for a single solve.</li>
+<li><strong data="opt_statal">Statistical indicators</strong>. Statistical indicator for the statistics table, when customizing, aoX and moX are available.</li>
+<li><strong data="opt_delmul">cho phép xóa thời gian cùng 1 lúc</strong>. Able to delete multiple solves starts from a solve, for avoid misunderstand, the selected solve will be the oldest solve to delete.</li>
+<li><strong data="opt_disPrec">time distribution precision</strong>. Time interval for the time distribution tool.</li>
+<li><strong data="opt_solSpl">Hiện cách giải theo thứ tự</strong>. If selected, only the length of a solution from a solver is displayed, and you can view the solution one move by one move, otherwise, the whole solution is displayed.</li>
+<li><strong data="opt_imgSize">kích cỡ hình vẽ scramble</strong>. Set the size of scramble image.</li>
+<li><strong data="opt_NTools">số công cụ</strong>. csTimer is able to show up to 4 tools simultaneously.</li>
+<li><strong data="opt_useKSC">Sử dụng phím tắt</strong>. Use keyboard shortcut to switch scramble type, generate next scramble, switch between sessions. Click csTimer's logo to show details.</li>
+<li><strong data="opt_useGES">điều khiển bằng cử chỉ</strong>. Use gestures (swiping in different directions) to switch OK/+2/DNF, add comments, generate next scramble, etc. Also available on non-touch screen devices when mouse timer is enabled. Click csTimer's logo to show details.</li>
+<li><strong data="opt_vrcSpeed">Tốc độ ban đầu của rubik ảo (tốc độ xoay ban đầu)</strong>. Base turn speed of the virtual Rubik's cube, the turn will be speed up if there are multiple moves to turn.</li>
+<li><strong data="opt_vrcMP">nhiều đợt</strong>. Automatic multi-phase split for virtual Rubik's cube and bluetooth cube.</li>
+<li><strong data="opt_giiMode">Chế độ cho các khối Bluetooth</strong>. Usage mode of smart cube: In normal mode, you need to manually scramble the cube until it is consistent with the scrambled state; in training mode, after pressing the space (or touching the screen on the touch screen), the virtual cube will directly change to the scrambled state. You need to solve virtual cube partially (depends on scramble, e.g. permutation of last layer is not checked in oll training) instead of physical cube; In continuous training mode, in addition to training mode, once the virtual cube is solved, you will directly enter the next solve without pressing space. You can also press ESC (on a touch screen, hold the screen for 2 seconds) to exit the solve.</li>
+<li><strong data="opt_giiVRC">Hiển thị rubik bluetooth ảo</strong>. Show a virtual Rubik's cube in the main timer when connecting to a bluetooth cube.</li>
+<li><strong data="opt_giiSD">Xem như đã tráo rubik nếu đứng yên trong</strong>. For a bluetooth cube, csTimer cannot know whether a move is from for scrambling or solving.</li>
+<li><strong data="opt_giiSK">Xem như đã tráo bằng cách nhấn phím cách</strong>. When the space bar is pressed, the bluetooth cube is marked scrambled, any turns after that will treated as the start of timing.</li>
+<li><strong data="opt_giiSM">Xem như đã tráo bằng cách thực hiện</strong>. Use specific move sequences on the bluetooth cube to mark scrambled.</li>
+<li><strong data="opt_giiBS">Phát tiếng bíp khi tráo xong</strong>. Beep when some of scramble-finish signal is triggered.</li>
+<li><strong data="opt_giiRST">Khởi động lại rubik bluetooth khi kết nối</strong>. When connecting to a bluetooth cube, csTimer will detect whether it is solved, if not, there might be some hardware problems or the cube is really unsolved.</li>
+<li><strong data="opt_giiAED">Tự động phát hiện lỗi phần cứng</strong>. Some bluetooth cubes will loss some of moves due to hardware failure, csTimer will try to detect such case.</li>
+</ul>
+<h2>Tools detail</h2>
+<ul>
+<li><strong data="tool_scrgen">Scramble Generator</strong>. You are able to generate up to 999 scrambles with one click by this tool.</li>
+<li><strong data="tool_cfm">Xác nhận</strong>. Tool to view current solves with its comment, scramble, solving date and reconstruction if available, which is also the dialog when you click on a solve.</li>
+<li><strong data="tool_hugestats">Thống kê nhiều phiên</strong>. You are able to do cross-session statistics with this tool.</li>
+<li><strong data="tool_stats">Thống kê</strong>. Statistic table similar with the table in the list times panel.</li>
+<li><strong data="tool_distribution">Phân bố thời gian</strong>. Time distribution and stability analysis, &lt;X Y/Z means there are totally Z solves less than X seconds, and all of the latest Y solves are less than X seconds in the session.</li>
+<li><strong data="tool_trend">Xu hướng thời gian</strong>. Shows a trend curve of all solves in current session.</li>
+<li><strong data="tool_dlystat">Daily Statistics</strong>. Count number of solves each day/week/month/year.</li>
+<li><strong data="tool_image">vẽ scramble</strong>. Scramble image to verify a correct scramble, all WCA puzzles are supported.</li>
+<li><strong data="tool_roux1">Công cụ giải &gt; giải Roux S1</strong>. Roux 1st step solver, which solves a 1x2x3 block.</li>
+<li><strong data="tool_eoline">Công cụ giải &gt; giải EOLine</strong>. EO line solver, which solves orientations of all 12 edges, and positions of DF and DB edges.</li>
+<li><strong data="tool_cross">Công cụ giải &gt; giải cross</strong>. Cross solver, which solve DF, DL, DR, DB edges.</li>
+<li><strong data="tool_222face">Công cụ giải &gt; 2x2x2 face</strong>. 2x2x2 face solver, which solves a face of 2x2x2 cube.</li>
+<li><strong data="tool_333cf">Công cụ giải &gt; Cross + F2L</strong>. Cross and F2L solver, which solves Cross and 4 F2Ls with computer search, so the solution might be far from human solutions.</li>
+<li><strong data="tool_333roux">Công cụ giải &gt; Roux S1 + S2</strong>. Roux 1st and 2nd step solver, which firstly solves a 1x2x3 block on the left face and then expend another 1x2x3 block on the right face with R, M, r, U.</li>
+<li><strong data="tool_333petrus">Công cụ giải &gt; 2x2x2 + 2x2x3</strong>. Petrus 1st and 2nd step solver, which firstly solves an 2x2x2 block on the left and then expend it to a 2x2x3 on the left.</li>
+<li><strong data="tool_333zz">Công cụ giải &gt; EOLine + ZZF2L</strong>. Eoline and ZZF2L solver, which firstly solves the EOLine and then solve one of left 1x2x3 or right 1x2x3 and the solve the other 2x2x3.</li>
+<li><strong data="tool_sq1cs">Công cụ giải &gt; SQ1 S1 + S2</strong>. SQ1 1st and 2nd step solver, which firstly solves the shape of SQ1 and then split U pieces and D pieces.</li>
+<li><strong data="tool_pyrv">Công cụ giải &gt; Pyraminx V</strong>. Pyraminx V solver, which solves three corners and two edges to shape into a 'V' pattern for pyraminx.</li>
+<li><strong data="tool_skbl1">Công cụ giải &gt; Skewb Face</strong>. Skewb face solver, which solves a layer of skewb, more specifically, 1 center and 4 neighbor corners.</li>
+<li><strong data="tool_giikerutil">Rubik có kết nối Bluetooth</strong>. Auxiliary tool for bluetooth cube, which is able to show current state, battery power, real-time reconstruction etc.</li>
+<li><strong data="tool_mtrnm">Đếm nhịp</strong>. Metronome, besides beeping at specific frequency, you make it beep at specific time after starting solve as well.</li>
+<li><strong data="tool_syncseed">Common Scramble</strong>. Using same scrambles with friends by setting a common seed.</li>
+<li><strong data="tool_stackmatutil">stackmat</strong>. Auxiliary tool for Stackmat, which is able to view the status, power and noise level of the signal, etc.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a class="click" href="https://cubingchina.com/" title="">Cubing China</a></li>
+<li><a class="click" href="/new/" title="">csTimer beta version</a></li>
+<li><a class="click" href="/src/" title="">csTimer beta version with uncompressed files</a></li>
+<li><a class="click" href="https://github.com/cs0x7f/cstimer" title="">csTimer source code</a></li>
+<li><a class="click" href="/2019.12.24/" title="">csTimer version 2019.12.24</a></li>
+<li><a class="click" href="/2018.11.05/" title="">csTimer version 2018.11.05</a></li>
+<li><a class="click" href="/2015.12.12/" title="">csTimer version 2015.12.12</a></li>
+<li><a class="click" href="/2012.03.15/" title="">csTimer version 2012.03.15</a></li>
+<li><a class="click" href="/2012.02.29/" title="">csTimer version 2012.02.29</a></li>
+</ul>
+<h2>Color schemes</h2>
+<ul style="font-family: monospace; padding-left:0;">
+<li><a class="click" href="#000#efc#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#fff#000#555#888#aaa#000#aaa"></a></li>
+<li><a class="click" href="#9aa#023#034#b80#28d#678#034"></a></li>
+<li><a class="click" href="#fff#000#000#000#fff#fff#000"></a></li>
+<li><a class="click" href="#000#fff#ccc#ddd#555#fff#888"></a></li>
+<li><a class="click" href="#000#ffe#ff9#ff0#00f#fa0#000"></a></li>
+<li><a class="click" href="#fff#600#668#408#ccf#0ff#000"></a></li>
+<li><a class="click" href="#678#ffe#eed#ffe#28d#678#eed"></a></li>
+<li><a class="click" href="#fff#227#9c3#563#580#dad#000"></a></li>
+<li><a class="click" href="#000#0ff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#af0#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#cff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#fd8#fb6#fa5#734#000#fb6"></a></li>
+<li><a class="click" href="#000#fff#fff#fff#00f#ff0#000"></a></li>
+<li><a class="click" href="#0f0#000#333#666#ccc#0f0#333"></a></li>
+<li><a class="click" href="#0ff#000#000#000#0ff#0ff#000"></a></li>
+<li><a class="click" href="#555#bba#ddc#edc#750#761#ddc"></a></li>
+<li><a class="click" href="#99a#203#304#70b#82d#508#204"></a></li>
+<li><a class="click" href="#e80#111#517#406#fff#fff#111"></a></li>
+<li><a class="click" href="#fc4#023#034#c32#28d#000#034"></a></li>
+<li><a class="click" href="#fff#000#444#e31#fe4#18f#fff"></a></li>
+<li><a class="click" href="#fff#09d#06a#f70#fff#fff#000"></a></li>
+<li><a class="click" href="#fff#69c#235#47b#fff#fff#124"></a></li>
+<li><a class="click" href="#fff#922#374#922#000#000#eb4"></a></li>
+<li><a class="click" href="#19b#bff#cff#aef#3ce#19b#cff"></a></li>
+<li><a class="click" href="#fff#000#000#666#fff#fff#000"></a></li>
+<li><a class="click" href="#9aa#023#034#157#169#678#034"></a></li>
+<li><a class="click" href="#584#cba#ddc#edc#750#761#edc"></a></li>
+<li><a class="click" href="#888#000#000#333#ccc#7d4#000"></a></li>
+<li><a class="click" href="#b00#000#000#000#c00#c00#000"></a></li>
+</ul>
+<div class="donate helptable" style="line-height:1.5em;">
+<h2>Hardware compatible with csTimer</h2>
+<p>In addition to timing by keyboard, csTimer also supports Bluetooth Smart Cubes and Smart Timers.</p>
+<p>If you use a smart cube, csTimer will record the detailed solution of each of your solves and provide more statistics and practice functions (e.g. CFOP automatic segmentation, etc.)</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0CGDHVJBL?tag=cstimer-20#" title="">Gan 12 ui FreePlay</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B083TW9WFT?tag=cstimer-20#" title="">Gan Halo Bluetooth Timer</a></li>
+</ul>
+<h2>Recommended products</h2>
+<p>Here are some professional cubes or hardwares.</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0182KR2LO?tag=cstimer-20#" title="">G5 Stackmat</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B086PNKX2P?tag=cstimer-20#" title="">Gan 356 M</a></li>
+</ul>
+<h2>Donate directly</h2>
+<p>Thank you for your willingness to support csTimer! Your donation will be used to support our development and maintenance costs.</p>
+<p>If you would like to offer us a donation through PayPal, please click the button below or through <a class="click" href="https://www.paypal.me/cs0x7f" title="">PayPal.me</a>.</p>
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="NW25HME3QUEZY">
+<input type="image" src="data:image/gif;base64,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" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+</form>
+<p>You can also fund us by Alipay, scan the next two-dimensional code or please pay to the account: cs0x7f@gmail.com</p>
+<p><img style="display:inline-block; width:10em; height:10em;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAIAAAAABMCaAAABoklEQVR42u3aUY6DMAwFQO5/6e0JViq1XwjO5LOqIAxSHJ5z/RnlcSGACHEk4hUY/974i/9/83vlXl3PBREixPmIpYX25oNVrl95GV3PBREixLMQ05OuXD9RoG5fByJEiBCfnDREiBAhDkashAulTTJEiBAhbhJAJIKM41IciBAhLkOMNHQ2+P313T6IECEuQ9z60FBTcYjMDSJEiCMRKx//K4tMYvNcOkwAESLEoxBXNukTwW1XKAsRIsRzEZ9CqUAkClQpxYEIEeIYxApo1+b2qeK2xRcLRIgQH0dMLPaVSVeg080piBAhzkdMB59dQWn6BTxWnSFChLgtYrqAlCYdPmwVCWUhQoQ4HjFRZBIHCBIbeIgQIUJs/WhPLPDhxhlEiBDPQkyPdIFKo99OtiFChPhqxHRzZ+Xho3SwAhEixLMQ0wt/2wOEN+dtoSxEiBDHIO7QhFrZtLr94iFChAgx1AzqKmgrwwiIECFC7ERMh69dG2yIECFCXBFAVIpAegP/mhQHIkSIUcSVjar0hjkeJEOECHEkovFjIUUAEeKU8QE0apeVMce/LwAAAABJRU5ErkJggg=="></p>
+<p>Thank you again for your donation!</p>
+</div>
+<div class="instruction">
+<p><strong>In case of failure check that Bluetooth is enabled on your system!</strong></p>
+<p>Browser you are using must support Web Bluetooth API. Consider using compatible browser, the best choice is:</p>
+<ul>
+<li>Chrome on macOS, Linux, Android or Windows</li>
+<li>Bluefy on iOS</li>
+</ul>
+<p>Also you can check complete list of <a class="click" href="https://github.com/WebBluetoothCG/web-bluetooth/blob/main/implementation-status.md" title="">supported browsers</a>.</p>
+<p>For some bluetooth cubes, we need you to provide the MAC address of your cube to decrypt the data. <strong>csTimer is able to automatically read MAC address of the cube if you properly setup your browser:</strong></p>
+<ul>
+<li>Chrome: enable chrome://flags/#enable-experimental-web-platform-features flag in browser settings.</li>
+<li>Bluefy: turn on Enable BLE Advertisements option in browser settings.</li>
+</ul>
+<p>If you have difficulties with cube MAC address, you may read <a class="click" href="https://gist.github.com/afedotov/52057533a8b27a0277598160c384ae71" title="">GAN Smart Cubes MAC address FAQ</a>.</p>
+</div></div>
+<table id="timer" border="0"><tbody>
+<tr><td id="container">
+<div id="lcd"></div>
+<div id="avgstr"></div>
+</td></tr>
+</tbody></table>
+<table id="rtimer" border="0" style="position:absolute; right:0%; height:100%;"><tbody>
+<tr><td id="multiphase"></td></tr>
+</tbody></table>
+</body></html>

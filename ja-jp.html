@@ -1,0 +1,1007 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+ <head>
+<script>(function(){var l=new URLSearchParams(location.search).get('lang');var a=["ar-sa", "bn-bd", "ca-es", "cs-cz", "da-dk", "de-de", "el-gr", "en-us", "es-es", "fa-ir", "fi-fi", "fr-fr", "he-il", "hi-in", "hr-hr", "hu-hu", "it-it", "ja-jp", "ko-kr", "lv-lv", "nl-nl", "no-no", "pl-pl", "pt-pt", "ro-ro", "ru-ru", "sk-sk", "sl-si", "sr-sp", "sv-se", "tr-tr", "uk-ua", "vi-vn", "zh-cn", "zh-tw"];if(a.indexOf(l)>=0){var f=l==='en-us'?'index.html':l+'.html';location.replace(f);}})();</script>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+  <link rel="apple-touch-icon" href="cstimer512x512.png">
+  
+  <meta name="keywords" content="タイマー, cstimer, ルービックキューブタイマー, オンラインタイマー, webタイマー">
+  <title> csTimer - ルービックキューブのスピードキュービング/トレーニング用タイマー </title>
+  <script type="text/javascript">
+var CSTIMER_VERSION = '2026.12.17 + Square-0';
+var LANG_SET = '|en-us|ar-sa|bn-bd|ca-es|cs-cz|da-dk|de-de|el-gr|es-es|fa-ir|fi-fi|fr-fr|he-il|hi-in|hr-hr|hu-hu|it-it|ja-jp|ko-kr|lv-lv|nl-nl|no-no|pl-pl|pt-pt|ro-ro|ru-ru|sk-sk|sl-si|sr-sp|sv-se|tr-tr|uk-ua|vi-vn|zh-cn|zh-tw';
+var LANG_STR = 'English|العربية|বাংলা|Català|Čeština|Dansk|Deutsch|Ελληνικά|Español|فارسی|Suomi|Français|עברית|हिन्दी|Hrvatski|Magyar|Italiano|日本語|한국어|Latviešu|Nederlands|Norsk|Polski|Português|Română|Русский|Slovenčina|Slovenski|Српски|Svenska|Türkçe|Українська|Tiếng Việt|简体中文|繁體中文';
+var LANG_CUR = 'ja-jp';
+var OK_LANG = 'OK';
+var CANCEL_LANG = 'キャンセル';
+var RESET_LANG = 'リセット';
+var ABOUT_LANG = '概要';
+var ZOOM_LANG = '拡大';
+var COPY_LANG = 'Copy';
+var BUTTON_TIME_LIST = 'タイム<br>一覧';
+var BUTTON_OPTIONS = 'オプション';
+var BUTTON_EXPORT = 'エクスポート';
+var BUTTON_DONATE = '寄付';
+var PROPERTY_SR = 'セッションごと';
+var PROPERTY_USEINS = 'WCA インスペクションの使用';
+var PROPERTY_USEINS_STR = 'Always (down)|Always (up)|Except BLD (down)|Except BLD (up)|Never';
+var PROPERTY_SHOWINS = 'インスペクション中にアイコンを表示する';
+var PROPERTY_VOICEINS = 'WCA インスペクションの音声警告';
+var PROPERTY_VOICEINS_STR = '利用しない|男性の声|女性の声';
+var PROPERTY_VOICEVOL = '音量';
+var PROPERTY_PHASES = 'マルチフェイズ';
+var PROPERTY_TIMERSIZE = 'タイマー サイズ';
+var PROPERTY_USEMILLI = 'ミリ秒を使用';
+var PROPERTY_SMALLADP = '小数点の後に小さいフォントを使用する';
+var PROPERTY_SCRSIZE = 'スクランブルサイズ';
+var PROPERTY_SCRMONO = '等幅スクランブル';
+var PROPERTY_SCRLIM = 'スクランブル領域の高さ制限';
+var PROPERTY_SCRALIGN = 'スクランブルエリアの左右配置';
+var PROPERTY_SCRALIGN_STR = '中央|左|右';
+var PROPERTY_SCRWRAP = 'Scramble wrap';
+var PROPERTY_SCRWRAP_STR = 'Balanced|Normal';
+var PROPERTY_SCRNEUT = 'Color neutral';
+var PROPERTY_SCRNEUT_STR = 'None|Single face|Double faces|Six faces';
+var PROPERTY_SCREQPR = 'Probabilities for training-scramble states';
+var PROPERTY_SCREQPR_STR = 'Actual|Equal|Random order';
+var PROPERTY_SCRFAST = '4x4x4の高速スクランブルを利用する(非公式)';
+var PROPERTY_SCRKEYM = 'スクランブルの主要な動きにラベルをつける';
+var PROPERTY_SCRCLK = 'スクランブルをクリックしたときの動作';
+var PROPERTY_SCRCLK_STR = '何もしない|コピー|次のスクランブル';
+var PROPERTY_WNDSCR = 'スクランブルパネルの表示スタイル';
+var PROPERTY_WNDSTAT = '統計パネルの表示スタイル';
+var PROPERTY_WNDTOOL = 'ツールパネルの表示スタイル';
+var PROPERTY_WND_STR = '通常|フラット';
+var EXPORT_DATAEXPORT = 'データのインポート/エクスポート';
+var EXPORT_TOFILE = 'ファイルにエクスポート';
+var EXPORT_FROMFILE = 'ファイルからインポート';
+var EXPORT_TOSERV = 'サーバーにエクスポート';
+var EXPORT_FROMSERV = 'サーバーからインポート';
+var EXPORT_FROMOTHER = '他のタイマーからセッションをインポート';
+var EXPORT_USERID = 'あなたのアカウントを入力してください(英数字のみ)';
+var EXPORT_INVID = '入力は英数字のみです！';
+var EXPORT_ERROR = 'エラーが発生しました。';
+var EXPORT_NODATA = 'あなたのアカウントにはデータがありません。';
+var EXPORT_UPLOADED = 'アップロードに成功しました。';
+var EXPORT_CODEPROMPT = 'このコードを保存するか、保存したインポートコードを入力してください。';
+var EXPORT_ONLYOPT = 'オプションのみエクスポート/インポート';
+var EXPORT_ACCOUNT = 'アカウントのエクスポート';
+var EXPORT_LOGINGGL = 'Googleアカウントでログイン';
+var EXPORT_LOGINWCA = 'WCAアカウントでログイン';
+var EXPORT_LOGOUTCFM = 'ログアウトしてもよいですか？';
+var EXPORT_LOGINAUTHED = '認可されました。|データ取得中...';
+var EXPORT_AEXPALERT = 'More than %d solves since last backup';
+var EXPORT_WHICH = 'You have %d file(s), which one should be imported?';
+var EXPORT_WHICH_ITEM = '%s solve(s), uploaded at %t';
+var IMPORT_FINAL_CONFIRM = 'この操作はローカルデータを上書きします！ %d 個のセッションが変更され、少なくとも %a 個のソルブが追加され %r 個のソルブが削除されます。 インポートを実行しますか？';
+var BUTTON_SCRAMBLE = 'スクラ-<br>ンブル';
+var BUTTON_TOOLS = 'ツール';
+var IMAGE_UNAVAILABLE = 'このスクランブルタイプでは利用できません';
+var TOOLS_SELECTFUNC = '機能';
+var TOOLS_CROSS = 'クロスソルブ';
+var TOOLS_EOLINE = 'EOLineソルブ';
+var TOOLS_ROUX1 = 'Roux S1 ソルブ';
+var TOOLS_222FACE = '2x2x2 一面ソルブ';
+var TOOLS_GIIKER = 'Giiker キューブ';
+var TOOLS_IMAGE = 'スクランブルの描画';
+var TOOLS_STATS = '統計情報';
+var TOOLS_HUGESTATS = 'クロスセッションの統計情報';
+var TOOLS_DISTRIBUTION = 'タイム分布';
+var TOOLS_TREND = 'タイムトレンド';
+var TOOLS_METRONOME = 'メトロノーム';
+var TOOLS_RECONS = 'Reconstruct';
+var TOOLS_RECONS_NODATA = '解法が見つかりませんでした。';
+var TOOLS_RECONS_TITLE = 'insp|exec|turn|tps';
+var TOOLS_TRAINSTAT = 'トレーニング統計';
+var TOOLS_TRAINSTAT_UNSUPPORTED = 'Please select a supported training scramble type';
+var TOOLS_TRAINSTAT_AUTO = 'Auto';
+var TOOLS_BLDHELPER = 'BLDヘルパー';
+var TOOLS_CFMTIME = 'タイム確認';
+var TOOLS_SOLVERS = 'ソルバー';
+var TOOLS_DLYSTAT = '日別の統計';
+var TOOLS_DLYHEAT_CURSESSION = 'Current Session';
+var TOOLS_DLYHEAT_ALLSESSION = 'All Sessions';
+var TOOLS_DLYSTAT1 = '期間|開始日|週';
+var TOOLS_DLYSTAT_OPT1 = '日|週|月|年';
+var TOOLS_DLYSTAT_OPT2 = '日|月|火|水|木|金|土';
+var TOOLS_SYNCSEED = '共通スクランブル';
+var TOOLS_SYNCSEED_SEED = 'シード値';
+var TOOLS_SYNCSEED_INPUT = 'シード値の入力';
+var TOOLS_SYNCSEED_30S = '30秒シード値の利用';
+var TOOLS_SYNCSEED_HELP = '有効な場合、スクランブルはシードとスクランブル設定のみに依存します。';
+var TOOLS_SYNCSEED_DISABLE = '現在のシード値を無効にしますか？';
+var TOOLS_SYNCSEED_INPUTA = 'シード値の値 (a-zA-Z0-9) を入力';
+var TOOLS_BATTLE = 'オンライン対戦';
+var TOOLS_BATTLE_HEAD = 'ルーム|ルームに参加';
+var TOOLS_BATTLE_TITLE = '順位|状態|タイム';
+var TOOLS_BATTLE_STATUS = '準備完了|インスペクション|ソルブ中|ソルブ完了|切断';
+var TOOLS_BATTLE_INFO = '友達と同じルームに参加し、対戦することができます。';
+var TOOLS_BATTLE_JOINALERT = 'ルームIDを入力してください';
+var TOOLS_BATTLE_LEAVEALERT = '現在のルームを離れる';
+var OLCOMP_UPDATELIST = '大会リストの更新';
+var OLCOMP_VIEWRESULT = '結果表示';
+var OLCOMP_VIEWMYRESULT = '履歴';
+var OLCOMP_START = 'スタート!';
+var OLCOMP_SUBMIT = '送信!';
+var OLCOMP_SUBMITAS = 'ユーザー名を指定して送信';
+var OLCOMP_WCANOTICE = 'WCAアカウントとして送信 (動作しない場合は再ログインしてください)';
+var OLCOMP_OLCOMP = 'オンライン大会';
+var OLCOMP_ANONYM = '匿名';
+var OLCOMP_ME = '自分';
+var OLCOMP_WCAACCOUNT = 'WCAアカウント';
+var OLCOMP_ABORT = '大会を中止して結果を表示しますか？';
+var OLCOMP_WITHANONYM = '匿名';
+var PROPERTY_IMGSIZE = 'スクランブルのイメージサイズ';
+var PROPERTY_IMGREP = 'Show virtual cube animation when clicking scramble image';
+var TIMER_INSPECT = 'インスペクション';
+var TIMER_SOLVE = '計測中';
+var PROPERTY_USEMOUSE = 'マウスタイマーの使用';
+var PROPERTY_TIMEU = 'タイマー更新間隔';
+var PROPERTY_TIMEU_STR = '随時|0.1s|秒|インスペクション|なし';
+var PROPERTY_PRETIME = 'スペースキーを押し続ける時間(秒)';
+var PROPERTY_STOPKEY = 'Stop/step timer by';
+var PROPERTY_STOPKEY_STR = 'Any key|Spacebar or letters|Spacebar';
+var PROPERTY_PHASEBEEP = 'Beep when recording phase times';
+var PROPERTY_ENTERING = 'タイム入力方法';
+var PROPERTY_ENTERING_STR = 'タイマー|タイピング|スタックマット|MoyuTimer|バーチャル|Bluetooth Cube|qCube|Bluetooth Timer|last layer training';
+var PROPERTY_INTUNIT = '整数を入力するときの単位';
+var PROPERTY_INTUNIT_STR = '1秒|1/100秒|ミリ秒';
+var PROPERTY_COLOR = 'カラーテーマの選択';
+var PROPERTY_COLORS = '文字|背景|ボード|ボタン|リンク|ロゴ|ロゴ背景';
+var PROPERTY_VIEW = 'UIスタイル';
+var PROPERTY_VIEW_STR = '自動|モバイル|デスクトップ';
+var PROPERTY_UIDESIGN = 'UIデザイン';
+var PROPERTY_UIDESIGN_STR = '通常|マテリアルデザイン|通常（影なし）|マテリアルデザイン（影なし）';
+var COLOR_EXPORT = 'インポート用にこの文字列を保存してください。';
+var COLOR_IMPORT = 'エクスポートされた文字列を入力してください。';
+var COLOR_FAIL = '不正データです。インポートに失敗しました。';
+var PROPERTY_FONTCOLOR_STR = '黒|白';
+var PROPERTY_COLOR_STR = '手動|インポート/エクスポート|ランダム|スタイル1|スタイル2|スタイル3|黒|白|スタイル6|ソラリゼーション ダーク|ソラリゼーション ライト';
+var PROPERTY_FONT = 'タイマーフォントの選択';
+var PROPERTY_FONT_STR = 'ランダムデジタル|通常|デジタル1|デジタル2|デジタル3|デジタル4|デジタル5';
+var PROPERTY_FORMAT = '時間形式';
+var PROPERTY_USEKSC = 'キーボードショートカットを有効にする';
+var PROPERTY_USEGES = 'Use gesture control';
+var PROPERTY_NTOOLS = 'ツール表示数';
+var PROPERTY_AHIDE = '記録中はすべての要素を非表示にする';
+var SCRAMBLE_LAST = '前';
+var SCRAMBLE_NEXT = '次';
+var SCRAMBLE_SCRAMBLE = 'スクランブル';
+var SCRAMBLE_SCRAMBLING = 'スクランブル';
+var SCRAMBLE_LENGTH = '長さ';
+var SCRAMBLE_INPUT = 'スクランブルの入力';
+var SCRAMBLE_INPUTTYPE = 'Scramble type';
+var PROPERTY_VRCSPEED = 'VRCの基本速度(tps)';
+var PROPERTY_VRCORI = 'Virtual cube orientation';
+var PROPERTY_VRCMP = 'マルチフェイズ';
+var PROPERTY_VRCMPS = 'なし|CFOP|CF+OP|CFFFFOP|CFFFFOOPP|Roux';
+var PROPERTY_GIIKERVRC = '仮想Giikerキューブの表示';
+var PROPERTY_GIISOK_DELAY = '時間経過でスクランブル状態とみなす';
+var PROPERTY_GIISOK_DELAYS = '2秒|3秒|4秒|5秒|行わない|正しくスクランブルされた時';
+var PROPERTY_GIISOK_KEY = 'スペースバーでスクランブルとみなす';
+var PROPERTY_GIISOK_MOVE = 'スクランブルとみなす条件';
+var PROPERTY_GIISOK_MOVES = 'U4, R4, など|(U U\')2, (U\' U)2, など|行わない';
+var PROPERTY_GIISBEEP = 'スクランブルされたときにビープ音を鳴らす';
+var PROPERTY_GIIRST = '接続時にGiikerキューブをリセットする';
+var PROPERTY_GIIRSTS = '常に|プロンプトを表示|行わない';
+var PROPERTY_GIIMODE = 'Bluetoothキューブモード';
+var PROPERTY_GIIMODES = 'Normal|Training|Continuous training';
+var PROPERTY_VRCAH = '巨大なキューブにおける重要でないパーツ';
+var PROPERTY_VRCAHS = '隠す|ボーダー|色|表示';
+var CONFIRM_GIIRST = 'Giikerキューブをソルブ状態にリセットしますか？';
+var PROPERTY_GIIAED = 'ハードウェアエラーの自動検知';
+var scrdata = [
+	['WCA', [
+		['3x3x3', "333", 0],
+		['2x2x2', "222so", 0],
+		['4x4x4', "444wca", -40],
+		['5x5x5', "555wca", -60],
+		['6x6x6', "666wca", -80],
+		['7x7x7', "777wca", -100],
+		['3x3目隠し', "333ni", 0],
+		['3x3最少手数', "333fm", 0],
+		['3x3片手', "333oh", 0],
+		['クロック', "clkwca", 0],
+		['メガミンクス', "mgmp", -70],
+		['ピラミンクス', "pyrso", -10],
+		['スキューブ', "skbso", 0],
+		['FTO', "ftoso", 0],
+		['スクエア１', "sqrs", 0],
+		['4x4目隠し', "444bld", -40],
+		['5x5目隠し', "555bld", -60],
+		['3x3複数目隠し', "r3ni", 5]
+	]],
+	['入力', [
+		['外部', "input", 0],
+		['大会', "remoteComp", 0],
+		['オンライン対戦', "remoteBattle", 0],
+		['Remote', "remoteOther", 0]
+	]],
+	['===WCA===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3', [
+		["ランダム状態 (WCA)", "333", 0],
+		['ランダムムーブ', "333o", 25],
+		['3x3x3 for noobs', "333noob", 25],
+		['エッジのみ', "edges", 0],
+		['コーナーのみ', "corners", 0],
+		['BLDヘルパー', "nocache_333bldspec", 0],
+		['Pattern Tool', "nocache_333patspec", 0],
+		['3x3足', "333ft", 0],
+		['カスタム', "333custom", 0]
+	]],
+	['3x3x3 CFOP', [
+		['PLL', "pll", 0],
+		['OLL', "oll", 0],
+		['last slot + last layer', "lsll2", 0],
+		['last layer', "ll", 0],
+		['ZBLL', "zbll", 0],
+		['ZBLLx2', "zbllx2", 0],
+		['COLL', "coll", 0],
+		['CLL', "cll", 0],
+		['ELL', "ell", 0],
+		['2GLL', "2gll", 0],
+		['ZZLL', "zzll", 0],
+		['ZBLS', "zbls", 0],
+		['EOLS', "eols", 0],
+		['WVLS', "wvls", 0],
+		['VLS', "vls", 0],
+		['cross solved', "f2l", 0],
+		['EOLine', "eoline", 0],
+		['EO Cross', "eocross", 0],
+		['easy cross', "easyc", 3],
+		['easy xcross', "easyxc", 4]
+	]],
+	['3x3x3 Roux', [
+		['2nd Block', "sbrx", 0],
+		['CMLL', "cmll", 0],
+		['LSE', "lse", 0],
+		['LSE &lt;M, U&gt;', "lsemu", 0]
+	]],
+	['3x3x3 Mehta', [
+		['3QB', "mt3qb", 0],
+		['EOLE', "mteole", 0],
+		['TDR', "mttdr", 0],
+		['6CP', "mt6cp", 0],
+		['CDRLL', "mtcdrll", 0],
+		['L5EP', "mtl5ep", 0],
+		['TTLL', "ttll", 0]
+	]],
+	['2x2x2', [
+		["ランダム状態 (WCA)", "222so", 0],
+		['最適', "222o", 0],
+		['3-gen', "2223", 25],
+		['EG', "222eg", 0],
+		['CLL', "222eg0", 0],
+		['EG1', "222eg1", 0],
+		['EG2', "222eg2", 0],
+		['TCLL+', "222tcp", 0],
+		['TCLL-', "222tcn", 0],
+		['TCLL', "222tc", 0],
+		['LS', "222lsall", 0],
+		['No Bar', "222nb", 0],
+		['Easy', "222easy", 4]
+	]],
+	['4x4x4', [
+		["WCA", "444wca", -40],
+		['random move', "444m", 40],
+		['SiGN', "444", 40],
+		['YJ', "444yj", 40],
+		['4x4x4 edges', "4edge", 0],
+		['R,r,U,u', "RrUu", 40],
+		['Last layer', "444ll", 0],
+		['ELL', "444ell", 0],
+		['Edge only', "444edo", 0],
+		['Center only', "444cto", 0]
+	]],
+	['4x4x4 Yau/Hoya', [
+		['UD center solved', "444ctud", 0],
+		['UD+3E solved', "444ud3c", 0],
+		['Last 8 dedges', "444l8e", 0],
+		['RL center solved', "444ctrl", 0],
+		['RLDX center solved', "444rlda", 0],
+		['RLDX cross solved', "444rlca", 0],
+		['POLL', "444poll", 0],
+		['PPLL', "444ppll", 0]
+	]],
+	['5x5x5', [
+		["WCA", "555wca", 60],
+		['SiGN', "555", 60],
+		['5x5x5 edges', "5edge", 8]
+	]],
+	['6x6x6', [
+		["WCA", "666wca", 80],
+		['SiGN', "666si", 80],
+		['prefix', "666p", 80],
+		['suffix', "666s", 80],
+		['6x6x6 edges', "6edge", 8]
+	]],
+	['7x7x7', [
+		["WCA", "777wca", 100],
+		['SiGN', "777si", 100],
+		['prefix', "777p", 100],
+		['suffix', "777s", 100],
+		['7x7x7 edges', "7edge", 8]
+	]],
+	['クロック', [
+		['WCA', "clkwca", 0],
+		['wca (old)', "clkwcab", 0],
+		['WCA w/o y2', "clknf", 0],
+		['jaap', "clk", 0],
+		['最適', "clko", 0],
+		['concise', "clkc", 0],
+		['efficient pin order', "clke", 0]
+	]],
+	['メガミンクス', [
+		["WCA", "mgmp", 70],
+		['Carrot', "mgmc", 70],
+		['old style', "mgmo", 70],
+		['2-generator R,U', "minx2g", 30],
+		['last slot + last layer', "mlsll", 0],
+		['ランダム状態', "mgmso", 0],
+		['PLL', "mgmpll", 0],
+		['Last Layer', "mgmll", 0],
+		['S2L', "mgms2l", 48]
+	]],
+	['ピラミンクス', [
+		["ランダム状態 (WCA)", "pyrso", 10],
+		['最適', "pyro", 0],
+		['ランダムムーブ', "pyrm", 25],
+		['L4E', "pyrl4e", 0],
+		['Top first', "pyrtop", 0],
+		['4 tips', "pyr4c", 0],
+		['No bar', "pyrnb", 0]
+	]],
+	['スキューブ', [
+		["ランダム状態 (WCA)", "skbso", 0],
+		['最適', "skbo", 0],
+		['ランダムムーブ', "skb", 25],
+		['No bar', "skbnb", 0],
+		['last layer', "skbll", 0]
+	]],
+	['スクエア１', [
+		["ランダム状態 (WCA)", "sqrs", 0],
+		["CSP", "sqrcsp", 0],
+		["PLL", "sq1pll", 0],
+		['face turn metric', "sq1h", 40],
+		['twist metric', "sq1t", 20]
+	]],
+	['FTO (Face-Turning Octahedron)', [
+		['ランダム状態', "ftoso", 0],
+		['ランダムムーブ', "fto", 30],
+		['L3T', "ftol3t", 0],
+		['L3T+LBT', "ftol4t", 0],
+		['TCP', "ftotcp", 0],
+		['edges only', "ftoedge", 0],
+		['centers only', "ftocent", 0],
+		['corners only', "ftocorn", 0],
+		['Diamond ランダム状態', "dmdso", 0]
+	]],
+	['===その他===', [
+		['--', "blank", 0]
+	]],
+	['15 puzzle', [
+		['ランダム状態 URLD', "15prp", 0],
+		['ランダム状態 ^<>v', "15prap", 0],
+		['ランダム状態 Blank', "15prmp", 0],
+		['ランダムムーブ URLD', "15p", 80],
+		['ランダムムーブ ^<>v', "15pat", 80],
+		['ランダムムーブ Blank', "15pm", 80]
+	]],
+	['8 puzzle', [
+		['ランダム状態 URLD', "8prp", 0],
+		['ランダム状態 ^<>v', "8prap", 0],
+		['ランダム状態 Blank', "8prmp", 0]
+	]],
+	['LxMxN', [
+		['1x3x3 (Floppy Cube)', "133", 0],
+		['2x2x3 (Tower Cube)', "223", 0],
+		['2x3x3 (Domino)', "233", 25],
+		['3x3x4', "334", 40],
+		['3x3x5', "335", 25],
+		['3x3x6', "336", 40],
+		['3x3x7', "337", 40],
+		['8x8x8', "888", 120],
+		['9x9x9', "999", 120],
+		['10x10x10', "101010", 120],
+		['11x11x11', "111111", 120],
+		['NxNxN', "cubennn", 12],
+		['Mirror Blocks', "mrbl", 0]
+	]],
+	['Gear Cube', [
+		['ランダム状態', "gearso", 0],
+		['最適', "gearo", 0],
+		['ランダムムーブ', "gear", 10]
+	]],
+	['Kilominx', [
+		['ランダム状態', "klmso", 0],
+		['Pochmann', "klmp", 30]
+	]],
+	['ギガミンクス', [
+		['Pochmann', "giga", 300]
+	]],
+	['Crazy Puzzle', [
+		['Crazy 3x3x3', "crz3a", 30]
+	]],
+	['Cmetrick', [
+		['Cmetrick', "cm3", 25],
+		['Cmetrick Mini', "cm2", 25]
+	]],
+	['Helicopter Cube', [
+		['Heli copter', "heli", 40],
+		['Curvy copter', "helicv", 40],
+		['2x2 Heli random move', "heli2x2", 70],
+		['2x2 Heli by group', "heli2x2g", 5]
+	]],
+	['Redi Cube', [
+		['ランダム状態', "rediso", 0],
+		['MoYu', "redim", 8],
+		['ランダムムーブ', "redi", 20]
+	]],
+	['Dino Cube', [
+		['ランダム状態', "dinoso", 0],
+		['最適', "dinoo", 0]
+	]],
+	['アイビーキューブ', [
+		['ランダム状態', "ivyso", 0],
+		['最適', "ivyo", 0],
+		['ランダムムーブ', "ivy", 10]
+	]],
+	['Master Pyraminx', [
+		['ランダム状態', "mpyrso", 0],
+		['ランダムムーブ', "mpyr", 42]
+	]],
+	['Pyraminx Crystal', [
+		['Pochmann', "prcp", 70],
+		['old style', "prco", 70]
+	]],
+	['Siamese Cube', [
+		['1x1x3 block', "sia113", 25],
+		['1x2x3 block', "sia123", 25],
+		['2x2x2 block', "sia222", 25]
+	]],
+	['Square', [
+		['Square-2', "sq2", 20],
+		['Super Square-1', "ssq1t", 20]
+	]],
+	['Super Floppy', [
+		[' ', "sfl", 25]
+	]],
+	['UFO', [
+		['Jaap style', "ufo", 25]
+	]],
+	['Icosahedron', [
+		['Icosamate ランダムムーブ', "ctico", 60]
+	]],
+	['===SPECIAL===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3 subsets', [
+		['2-generator R,U', "2gen", 0],
+		['2-generator L,U', "2genl", 0],
+		['Roux-generator M,U', "roux", 0],
+		['3-generator F,R,U', "3gen_F", 0],
+		['3-generator R,U,L', "3gen_L", 0],
+		['3-generator R,r,U', "RrU", 0],
+		['Domino Subgroup', "333drud", 0],
+		['half turns only', "half", 0],
+		['last slot + last layer (old)', "lsll", 15]
+	]],
+	['Bandaged Cube', [
+		['Bicube', "bic", 30],
+		['Square-1 /,(1,0)', "bsq", 25]
+	]],
+	['Relays', [
+		['lots of 3x3x3s', "r3", 5],
+		['234 relay', "r234", 0],
+		['2345 relay', "r2345", 0],
+		['23456 relay', "r23456", 0],
+		['234567 relay', "r234567", 0],
+		['234 relay (WCA)', "r234w", 0],
+		['2345 relay (WCA)', "r2345w", 0],
+		['23456 relay (WCA)', "r23456w", 0],
+		['234567 relay (WCA)', "r234567w", 0],
+		['Mini Guildford', "rmngf", 0]
+	]],
+	['===JOKES===', [
+		['--', "blank", 0]
+	]],
+	['1x1x1', [
+		['x y z', "111", 25]
+	]],
+	['-1x-1x-1', [
+		[' ', "-1", 25]
+	]],
+	['1x1x2', [
+		[' ', "112", 25]
+	]],
+	['LOL', [
+		[' ', "lol", 25]
+	]],
+	['Derrick Eide', [
+		[' ', "eide", 25]
+	]],
+ ["Square-0", [["Random state (15 STM)", "sq0rs", 0]]]
+];
+var SCRAMBLE_NOOBST = [
+	['turn the top face', 'turn the bottom face'],
+	['turn the right face', 'turn the left face'],
+	['turn the front face', 'turn the back face']
+];
+var SCRAMBLE_NOOBSS = ' clockwise by 90 degrees,| counterclockwise by 90 degrees,| by 180 degrees,';
+var SCROPT_TITLE = 'スクランブル設定';
+var SCROPT_BTNALL = '全選択';
+var SCROPT_BTNNONE = '選択解除';
+var SCROPT_EMPTYALT = '少なくとも1つのケースを選択してください';
+var STATS_CFM_RESET = 'このセッションの全タイムをリセットしますか？';
+var STATS_CFM_DELSS = 'セッション [%s] を削除しますか？';
+var STATS_CFM_DELMUL = '現在のインデックスから削除する値の個数は？';
+var STATS_CFM_DELETE = 'このタイムを削除しますか？';
+var STATS_COMMENT = 'コメント';
+var STATS_REVIEW = 'レビュー';
+var STATS_DATE = '日時';
+var STATS_SSSTAT = '単発の統計';
+var STATS_SSRETRY = 'Retry';
+var STATS_CURROUND = '現在のラウンドの統計情報';
+var STATS_CURSESSION = '現在のセッションの統計情報';
+var STATS_CURSPLIT = '現在のセッションのフェイズ %d の統計情報';
+var STATS_EXPORTCSV = 'CSVでエクスポート';
+var STATS_SSMGR_TITLE = 'セッションマネージャー';
+var STATS_SSMGR_NAME = '名前';
+var STATS_SSMGR_DETAIL = 'セッション詳細';
+var STATS_SSMGR_OPS = '名前変更|作成|分割|マージ|削除|Sort|Merge&Dedupe';
+var STATS_SSMGR_ORDER = 'スクランブル順に並べる';
+var STATS_SSMGR_ODCFM = 'すべてのセッションをスクランブル順に並べますか？';
+var STATS_SSMGR_SORTCFM = '%d 回のソルブを並び替えます、よろしいですか？';
+var STATS_ALERTMG = 'セッション [%f] のすべてのタイムをセッション [%t] の最後にマージしますか？';
+var STATS_PROMPTSPL = 'セッション [%s] から分割する最新のタイム数';
+var STATS_ALERTSPL = '少なくとも１つのタイムを残すか、分割する必要があります';
+var STATS_AVG = '平均';
+var STATS_SUM = '合計';
+var STATS_SOLVE = 'ソルブ';
+var STATS_TIME = 'タイム';
+var STATS_SESSION = 'セッション';
+var STATS_SESSION_NAME = 'セッション名の編集';
+var STATS_SESSION_NAMEC = '新しいセッションの名前';
+var STATS_STRING = 'ベスト|現在|ワースト|csTimerによって %Y-%M-%D に生成|ソルブ数/合計: %d|single|mean of %mk|avg of %mk|Average: %v{ (σ = %sgm)}|Mean: %v|タイム一覧:|%s から %e までのソルブ|総経過時間: %d|target';
+var STATS_PREC = 'タイム分布の精度';
+var STATS_PREC_STR = '自動|0.1秒|0.2秒|0.5秒|1秒|2秒|5秒|10秒|20秒|50秒|100秒';
+var STATS_TYPELEN = 'リスト %d の種類|リスト %d の長さ|average|mean';
+var STATS_STATCLR = 'セッションを空にすることを許可';
+var STATS_ABSIDX = '統計報告に絶対指数を表示';
+var STATS_XSESSION_DATE = '全期間|24時間|7日|30日|365日';
+var STATS_XSESSION_NAME = '全セッション';
+var STATS_XSESSION_SCR = '全スクランブル';
+var STATS_XSESSION_CALC = '計算';
+var STATS_RSFORSS = 'ソルブ番号をクリックしたときに統計を表示';
+var PROPERTY_PRINTSCR = '統計情報にスクランブルを表示';
+var PROPERTY_PRINTCOMM = 'Print comment(s) in statistics';
+var PROPERTY_PRINTDATE = '統計情報にソルブ日時を表示';
+var PROPERTY_SUMMARY = 'タイム一覧の前にサマリーを表示';
+var PROPERTY_IMRENAME = 'セッション作成後すぐに名前を変更する';
+var PROPERTY_SCR2SS = 'スクランブルのタイプを変更したとき新しいセッションを作成';
+var PROPERTY_SS2SCR = 'セッションを切り替えたときスクランブルを元に戻す';
+var PROPERTY_SS2PHASES = 'セッションを切り替えたときマルチフェイズの記録を元に戻す';
+var PROPERTY_STATINV = '逆順のタイム一覧';
+var PROPERTY_STATSSUM = 'タイム一覧に合計を表示';
+var PROPERTY_STATTHRES = 'セッションベスト記録のための目標タイムを表示';
+var PROPERTY_STATBPA = 'Show best possible average (BPA)';
+var PROPERTY_STATWPA = 'Show worst possible average (WPA)';
+var PROPERTY_STATAL = '統計指標';
+var PROPERTY_STATALU = 'カスタム統計指標';
+var PROPERTY_HLPBS = 'Highlight PBs';
+var PROPERTY_HLPBS_STR = 'Dark orange as WCA|As link color|Bolder|None';
+var PROPERTY_DELMUL = '複数削除を有効にする';
+var PROPERTY_TOOLSFUNC = '機能選択';
+var PROPERTY_TRIM = '片側で除外するソルブ数';
+var PROPERTY_TRIMR = 'ワースト記録側から除外するソルブ数';
+var PROPERTY_TRIM_MED = '中央値';
+var PROPERTY_STKHEAD = 'スタックマットのステータス情報を利用する';
+var PROPERTY_TOOLPOS = 'ツールパネルの位置';
+var PROPERTY_TOOLPOS_STR = '下|フロート|上';
+var PROPERTY_HIDEFULLSOL = '解法を段階的に表示';
+var PROPERTY_IMPPREV = '最新でないデータをインポート';
+var PROPERTY_AUTOEXP = 'オートエクスポート (100ソルブごと)';
+var PROPERTY_AUTOEXP_OPT = '保存しない|ファイルに保存|csTimer IDに保存|WCAアカウントに保存|Googleアカウントに保存|Alert Only';
+var PROPERTY_SCRASIZE = '自動スクランブルのサイズ';
+var MODULE_NAMES = {
+	"kernel": 'グローバル',
+	"ui": '表示',
+	"color": '色',
+	"timer": 'タイマー',
+	"scramble": 'スクランブル',
+	"stats": '統計情報',
+	"tools": 'ツール',
+	"vrc": '仮想・<br>Giiker'
+};
+var BGIMAGE_URL = '画像のURLを入力してください。';
+var BGIMAGE_INVALID = '無効なURL';
+var BGIMAGE_OPACITY = '背景画像の透過度';
+var BGIMAGE_IMAGE = '背景画像';
+var BGIMAGE_IMAGE_STR = 'なし|マニュアル|CCT';
+var SHOW_AVG_LABEL = 'アベレージのラベルを表示';
+var SHOW_DIFF_LABEL = '差分のラベルを表示';
+var SHOW_DIFF_LABEL_STR = '-緑+赤|-赤+緑|通常|なし';
+var USE_LOGOHINT = 'ロゴにメッセージヒントを表示';
+var TOOLS_SCRGEN = 'スクランブルジェネレーター';
+var SCRGEN_NSCR = 'スクランブル数';
+var SCRGEN_PRE = 'プレフィクス';
+var SCRGEN_GEN = 'スクランブル生成！';
+var VRCREPLAY_TITLE = '仮想リプレイ';
+var VRCREPLAY_ORI = '元の向き|自動の向き';
+var VRCREPLAY_SHARE = 'リンクを共有';
+var GIIKER_CONNECT = 'クリックして接続';
+var GIIKER_RESET = 'リセット (ソルブ済み)';
+var GIIKER_REQMACMSG = 'Please enter the MAC address of your smart hardware (xx:xx:xx:xx:xx:xx). You can find the MAC address through chrome://bluetooth-internals/#devices, or modify following options to let csTimer automatically obtain it:\nChrome: Turn on chrome://flags/#enable-experimental-web-platform-features\nBluefy: Turn on Enable BLE Advertisements';
+var GIIKER_NOBLEMSG = 'Bluetooth API is not available. Ensure https access, check bluetooth is enabled on your device, and try chrome with chrome://flags/#enable-experimental-web-platform-features enabled';
+var PROPERTY_SHOWAD = '広告を表示 (リロード後に有効)';
+var PROPERTY_GIIORI = 'キューブの向き';
+var LGHINT_INVALID = 'Invalid value!';
+var LGHINT_NETERR = 'Network error!';
+var LGHINT_SERVERR = 'Server error!';
+var LGHINT_SUBMITED = 'Submitted';
+var LGHINT_SSBEST = 'Session best %s!';
+var LGHINT_SCRCOPY = 'Scramble copied';
+var LGHINT_LINKCOPY = 'Share link copied';
+var LGHINT_SOLVCOPY = 'Solve copied';
+var LGHINT_SORT0 = 'Already sorted';
+var LGHINT_IMPORTED = 'Import %d session(s)';
+var LGHINT_IMPORT0 = 'No session imported';
+var LGHINT_BTCONSUC = 'Bluetooth successfully connected';
+var LGHINT_BTDISCON = 'Bluetooth disconnected';
+var LGHINT_BTNOTSUP = 'Not support your smart cube';
+var LGHINT_BTINVMAC = 'Not a valid mac address, cannot connect to your smart cube';
+var LGHINT_AEXPABT = 'Auto export abort';
+var LGHINT_AEXPSUC = 'Auto export success';
+var LGHINT_AEXPFAL = 'Auto export failed';
+var EASY_SCRAMBLE_HINT = 'Change the length to set the upper bound of the solution length; enter 2 digits to limit both the lower (<= 8) and upper bound';
+var EXPORT_INFO = 'Name|Email';
+var EXPORT_BTN = 'Check File List...|Import Data...|Create File...|Uploading Data...';
+var EXPORT_TIMEOUT = 'Timeout';
+var EXPORT_RELOGIN = 'Please re-login';
+var EXPORT_LOGINFIRST = 'Please login with WCA account in export panel first|Please login with Google account in export panel first';
+var STATS_FILTERPAT = 'Filter Pattern';
+var STATS_SOLVEHEAD = 'Solves No. %d|Comment for solve No. %d';
+var STATS_BROWSER = 'Your browser is not supported!';
+var STATS_STATALUS = 'Statistics Details';
+var TOOLS_RECONS_CASESSTAT = 'Cases Stats';
+var TOOLS_333ROUX = 'Roux S1 + S2';
+var TOOLS_PYRV = 'Pyraminx V';
+var TOOLS_PYRT = 'Pyraminx Top';
+var TOOLS_SKBL1 = 'Skewb Face';
+var TOOLS_333UDF = '3x3x3 General';
+var TOOLS_333KOC = '3x3x3 TwoPhase';
+var TOOLS_333PATS = '3x3x3 Pattern';
+var TOOLS_RECONS_SUB = 'step|cases|scatter';
+var STACKMAT_CONNECT = 'Stackmat Connect|Press OK to connect to Stackmat';
+var BT_CONNECT_TITLE = 'Bluetooth Connect|Bluetooth Timer';
+var BT_CONNECT_MSG = 'Press OK to connect to Bluetooth cube|Press OK to connect to Bluetooth timer';
+var STACKMAT_DBG = 'Stackmat Debug|Sample!|Device|unknown';
+var STACKMAT_DBG_FIELDS = 'status|noise|power|header|pad|running';
+var STACKMAT_DBG_VALS = 'on|off|yes|no';
+var STACKMAT_MIC = 'microphone';
+var GIIKER_DBG = 'Bluetooth Debug|Disconnect?';
+var GIIKER_RAWPRETTY = 'Raw|Pretty';
+var CONFIRM_RESETOPT = 'Are you sure to reset all options?';
+var CONFIRM_TRANSLATE = 'Press OK to redirect to crowdin for translating cstimer';
+var CONFIRM_COLORSCHEME = 'Change color scheme?';
+var LGHINT_UNSAFE = 'Your access to csTimer is unsafe. Press OK for safe access.';
+var LGHINT_COPYFAIL = 'Copy Failed';
+var LGHINT_USEDEFAULT = 'Use default value {0}';
+var LGHINT_POPUPBLOCK = 'Popup dialog blocked, reclick to use default';
+var VRC_KEYLAYOUT = 'select layout|Layout';
+var TOOLS_MTRNM_UI = 'BPM|Vol';
+var TOOLS_MTRNM_BTN = 'Start!|Stop!';
+var TOOLS_MTRNM_BEEPAT = 'Beep at';
+var TOOLS_BLDHELPER_SCR = 'Scrambler';
+var GSOLVER_SQ1 = 'Shape|Color';
+var GSOLVER_NOSOLNMOVES = 'no solution found in %d moves';
+  </script>
+  <link rel='stylesheet' type='text/css' href='css/style.css'>
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+  <script type="text/javascript" src="js/cstimer.js"></script>
+
+</head>
+<body>
+<div id="leftbar">
+  <div class="mybutton c1"><div><span></span><span class="icon">&#59796;</span></div></div>
+  <div class="mybutton c2"><div><span></span><span class="icon">&#59846;</span></div></div>
+  <div class="mybutton c3"><div><span></span><span class="icon">&#59648;</span></div></div>
+  <div id="logo" class="mybutton"><div><span>csTimer SQ0</span></div></div>
+  <div class="mybutton c4"><div><span></span><span class="icon">&#59835;</span></div></div>
+  <div class="mybutton c5"><div><span></span><span class="icon">&#59710;</span></div></div>
+  <div class="mybutton c6"><div><span></span><span class="icon">&#59795;</span></div></div>
+</div>
+<div id="gray"></div>
+<div><img id="bgImage"></div>
+<div id="about" style="display:none;">
+<h1>csTimer version Unspecified - スピードキューブ練習用タイマー</h1>
+<p>Language: <select onchange="javascript:location.href=this.value;"><option value="#">&#127760;</option><option value="?lang=en-us">English</option>
+<option value="?lang=ar-sa">العربية</option>
+<option value="?lang=bn-bd">বাংলা</option>
+<option value="?lang=ca-es">Català</option>
+<option value="?lang=cs-cz">Čeština</option>
+<option value="?lang=da-dk">Dansk</option>
+<option value="?lang=de-de">Deutsch</option>
+<option value="?lang=el-gr">Ελληνικά</option>
+<option value="?lang=es-es">Español</option>
+<option value="?lang=fa-ir">فارسی</option>
+<option value="?lang=fi-fi">Suomi</option>
+<option value="?lang=fr-fr">Français</option>
+<option value="?lang=he-il">עברית</option>
+<option value="?lang=hi-in">हिन्दी</option>
+<option value="?lang=hr-hr">Hrvatski</option>
+<option value="?lang=hu-hu">Magyar</option>
+<option value="?lang=it-it">Italiano</option>
+<option value="?lang=ja-jp">日本語</option>
+<option value="?lang=ko-kr">한국어</option>
+<option value="?lang=lv-lv">Latviešu</option>
+<option value="?lang=nl-nl">Nederlands</option>
+<option value="?lang=no-no">Norsk</option>
+<option value="?lang=pl-pl">Polski</option>
+<option value="?lang=pt-pt">Português</option>
+<option value="?lang=ro-ro">Română</option>
+<option value="?lang=ru-ru">Русский</option>
+<option value="?lang=sk-sk">Slovenčina</option>
+<option value="?lang=sl-si">Slovenski</option>
+<option value="?lang=sr-sp">Српски</option>
+<option value="?lang=sv-se">Svenska</option>
+<option value="?lang=tr-tr">Türkçe</option>
+<option value="?lang=uk-ua">Українська</option>
+<option value="?lang=vi-vn">Tiếng Việt</option>
+<option value="?lang=zh-cn">简体中文</option>
+<option value="?lang=zh-tw">繁體中文</option>
+<option value="https://crowdin.com/project/cstimer">Help translation</option></select></p>
+<h2>説明</h2>
+<p>csTimerはスピードキューバーのために設計されたタイマーであり、以下のような機能を持ちます：</p>
+<ul>
+<li>多種多様なスクランブルアルゴリズム：<strong>全てのWCA公式種目</strong>、その他の回転パズル、特定のサブステップに対する<strong>練習用スクランブル</strong>(例：<strong>F2L, OLL, PLL, ZBLL</strong>。ケースの絞り込みも可能)など。</li>
+<li>豊富な統計機能：<strong>スプリットタイム計測</strong>、<strong>任意個のセッション作成</strong>、セッションの分割/マージなど。</li>
+<li>多くのソルバー：<strong>クロス、X-Cross、2x2x2の一面、スキューブの一面、スクエア1の成形</strong>などのサブステップの学習／練習に利用できます。</li>
+<li>その他の補助ツール：スクランブル描画、インスペクションタイムの(音声による)8秒のコール、メトロノーム、スクランブルジェネレーターなど。</li>
+<li>バックアップ機能：データの消失を防ぐために、ソルブ情報をローカルファイルに保存したり、csTimerのサーバーやGoogle ストレージにアップロードできます。</li>
+</ul>
+<p>csTimerはモダンなデスクトップブラウザのほとんどをサポートしています。スマートフォンやタブレットPCでは、csTimerをホームスクリーンに追加することで、ネイティブアプリと同様に使用できます。</p>
+<p>csTimerはブラウザキャッシュを利用しています。そのため、初回起動時のみ通信が必要ですが、それ以降はネット接続なしで使用することが可能です。(バックアップ機能などを除く)</p>
+<h3>コピーライト</h3>
+<p>csTimerはGPLv3に準拠するオープンソースソフトウェアです。 csTimerに対する提案や意見などは、<a class="click" href="https://github.com/cs0x7f/cstimer/issues" title="">こちら</a>にお寄せください。</p>
+<p>作者：<a href="mailto:cs0x7f@gmail.com">Shuang Chen (cs0x7f@gmail.com)</a></p>
+<p>UIデザイン：<a href="mailto:liebe7@126.com">Yue Zhang (liebe7@126.com)</a></p>
+<h2>基本機能</h2>
+<ul>
+<li><strong>タイマーをスタートさせる</strong> - スペースバー(または左右両方のCtrlキー、またはモバイル端末のタッチスクリーン)を、タイマーが緑色になるまで押さえてください。スペースバーを離すと同時に計測が始まり、任意のキーが押されたときに計測が終了され、タイムが記録されます。</li>
+<li><strong>UIの説明</strong> - csTimerのロゴの周りに6つのボタンがあります：オプション、エクスポート、スクランブル、タイム一覧、寄付、ツール。<strong>スクランブル</strong>、<strong>タイム一覧</strong>、<strong>ツール</strong>を押すと、それに対応するパネルが開きます。</li>
+<li><strong>スクランブルパネル</strong> - スクランブルパネルでは、スクランブルの種類を選んだり、(可能ならば)スクランブルの長さやケースを指定したり、前のスクランブルを見返したり、次のスクランブルを生成したりできます。</li>
+<li><strong>タイム一覧パネル</strong> - タイム一覧パネルでは、"セッション"を押してセッションマネージャーを開き、セッションの選択/追加/削除が行えます。セッションを選択すると、現在の単発/平均記録と、ベスト単発/平均記録、そしてすべてのタイムを参照できます。</li>
+<li><strong>ツールパネル</strong> - ツールパネルで機能を選択すると、スクランブル描画、スクランブル生成、ソルバー、統計情報などが利用できます。</li>
+</ul>
+<h2>キーボードショートカット</h2>
+<table class="table" style="display: inline-block;">
+<tr><th>Key</th><td>Function</td></tr>
+<tr><th>Alt + 1</th><td>Scramble type to Square-1</td></tr>
+<tr><th>Alt + 2 ~ 7</th><td>Scramble type to 2x2x2~7x7x7</td></tr>
+<tr><th>Alt + p/m/c/s/f</th><td>Scramble type to pyra/megaminx/clock/skewb/FTO</td></tr>
+<tr><th>Alt + i</th><td>Scramble type to input</td></tr>
+<tr><th>Alt + d</th><td>Remove all solves in current session</td></tr>
+<tr><th>Ctrl/Alt + z</th><td>Remove the latest solve</td></tr>
+<tr><th>Alt + up/down</th><td>To next/last session</td></tr>
+<tr><th>Alt + left/right</th><td>Display last/next scramble</td></tr>
+<tr><th>Ctrl + 1/2/3</th><td>The latest solve is OK/+2/DNF</td></tr>
+<tr><th>Ctrl + Alt + t/i/s/v/g/q/b/l</th><td>Entering in times with timer/typing/stackmat/virtual/bluetooth cube/qcube/bluetooth timer/last layer</td></tr>
+</table>
+
+<table class="table" style="display: inline-block;">
+<tr><th>Gesture</th><td>Function</td></tr>
+<tr><th>Up left</th><td>The latest solve is DNF</td></tr>
+<tr><th>Up</th><td>The latest solve is +2</td></tr>
+<tr><th>Up right</th><td>The latest solve is OK</td></tr>
+<tr><th>Left</th><td>Last scramble</td></tr>
+<tr><th>Right</th><td>Next scramble</td></tr>
+<tr><th>Down left</th><td>Add comment to the latest solve</td></tr>
+<tr><th>Down</th><td>Remove the latest solve</td></tr>
+<tr><th>Down right</th><td>Check the latest solve</td></tr>
+</table>
+
+<table class="table" id="vrckey" style="display: inline-block;">
+<tr><th colspan=10>仮想キューブのキー割り当て</th></tr>
+</table>
+
+<h2>オプションの詳細</h2>
+<ul>
+<li><strong data="opt_ahide">記録中はすべての要素を非表示にする</strong>. 計測中にロゴとすべてのパネルを非表示にします。</li>
+<li><strong data="opt_useMilli">ミリ秒を使用</strong>. ミリ秒まで表示を行います。このオプションに関係なく、csTimerの計測は内部的には1ミリ秒単位で行われます。</li>
+<li><strong data="opt_timeFormat">時間形式</strong>. タイムの表示形式を指定します。</li>
+<li><strong data="opt_atexpa">オートエクスポート (100ソルブごと)</strong>. これが有効な場合、csTimerは100ソルブごとに自動的に指定された場所(ローカルファイル、サーバー、Google ストレージ)にエクスポートを行います。</li>
+<li><strong data="opt_expp">最新でないデータをインポート</strong>. エクスポートを複数回行っている場合、直近10個のバックアップから好きなものを選んでインポートできます。間違ったデータをアップロードしたとき、このオプションがデータを復元する助けになるでしょう。</li>
+<li><strong data="opt_useLogo">ロゴにメッセージヒントを表示</strong>. csTimerのロゴ部分にさまざまな情報が表示されるようになります(PBの更新など)。</li>
+<li><strong data="opt_showAvg">アベレージのラベルを表示</strong>. タイマーの下に現在の平均記録を2つ表示します。デフォルトではao5とao12を表示します。</li>
+<li><strong data="opt_zoom">拡大</strong>. すべての要素の表示サイズを調節します。</li>
+<li><strong data="opt_font">タイマーフォントの選択</strong>. タイマーのフォントを指定します。</li>
+<li><strong data="opt_uidesign">UIデザイン</strong>. UI表示をマテリアルデザインにするか、影を表示するかを切り替えます。</li>
+<li><strong data="opt_view">UIスタイル</strong>. デスクトップ表示とモバイル表示を切り替えます。</li>
+<li><strong data="opt_wndScr">スクランブルパネルの表示スタイル</strong>. スクランブルパネルをフラット表示にします。</li>
+<li><strong data="opt_wndStat">統計パネルの表示スタイル</strong>. タイム一覧パネルをフラット表示にします。</li>
+<li><strong data="opt_wndTool">ツールパネルの表示スタイル</strong>. ツールパネルをフラット表示にします。</li>
+<li><strong data="opt_bgImgO">背景画像の透過度</strong>. 背景の透過度を指定します。</li>
+<li><strong data="opt_bgImgS">背景画像</strong>. 背景画像を指定します。ブラウザのセキュリティ的制約により、httpsで始まるURLのみが指定可能です。</li>
+<li><strong data="opt_timerSize">タイマー サイズ</strong>. タイマーの大きさを指定します。</li>
+<li><strong data="opt_smallADP">小数点の後に小さいフォントを使用する</strong>. タイマーの小数点より後ろの数字を小さくします。</li>
+<li><strong data="opt_color">カラーテーマの選択</strong>. Select color schemes of csTimer. Click csTimer's logo to show more color schemes.</li>
+<li><strong data="opt_useMouse">マウスタイマーの使用</strong>. マウスでタイマースタートを行います。キーボードによる操作も可能なままになります。</li>
+<li><strong data="opt_useIns">WCA インスペクションの使用</strong>. WCA形式のインスペクションタイムを有効にします。15秒のカウントダウンおよび、15秒超過ペナルティの+2/DNFの付与を自動的に行います。</li>
+<li><strong data="opt_voiceIns">WCA インスペクションの音声警告</strong>. WCA公式大会のジャッジと同様に、8秒/12秒のコールを音声で行います。</li>
+<li><strong data="opt_voiceVol">音量</strong>. 上述のコールの音量を指定します。</li>
+<li><strong data="opt_input">タイム入力方法</strong>. csTimerにソルブを追加する方法を指定します。キーボードによる計測の他に、手動入力、スタックマットタイマーからの自動入力、Blueetothスマートキューブや仮想キューブが使えます。</li>
+<li><strong data="opt_intUN">整数を入力するときの単位</strong>. タイム入力欄にXXXという数を入力したとき、それを秒単位か、0.01秒単位か、0.001秒単位として認識するかを指定します。</li>
+<li><strong data="opt_timeU">タイマー更新間隔</strong>. 計測中にタイマーを更新する頻度を指定します。</li>
+<li><strong data="opt_preTime">スペースキーを押し続ける時間(秒)</strong>. スペースバーをどれだけ押し続けたらタイマーを緑色にするかを指定します。</li>
+<li><strong data="opt_phases">マルチフェイズ</strong>. フェーズ数を設定します。計測中に任意のキーを押すことで、スプリットタイムを記録できます。</li>
+<li><strong data="opt_stkHead">スタックマットのステータス情報を利用する</strong>. スタックマットは、左と右のどちらのセンサーが押されているか等の情報を出力しています。csTimerはそのような情報も取得できますが、データ読み取りにエラーが生じると予期せぬ動作を招く可能性があります。</li>
+<li><strong data="opt_scrSize">スクランブルサイズ</strong>. スクランブルの表示サイズを指定します。</li>
+<li><strong data="opt_scrASize">自動スクランブルのサイズ</strong>. スクランブルの長さに応じて表示サイズを調整します。このオプションは上述のサイズ指定と連動します。</li>
+<li><strong data="opt_scrMono">等幅スクランブル</strong>. スクランブルを等幅フォントで表示します。</li>
+<li><strong data="opt_scrLim">スクランブル領域の高さ制限</strong>. 長いスクランブルを表示する際に、スクランブルパネルが大きくなりすぎないようにスクロールバーを表示します。</li>
+<li><strong data="opt_scrAlign">スクランブルエリアの左右配置</strong>. スクランブルパネルの(セレクタを含んだ)文字寄せ位置を指定します。</li>
+<li><strong data="opt_preScr">pre-scramble</strong>. スクランブルの前に行う回転を指定します。このオプションは仮想キューブとスクランブル描画に適用されます。</li>
+<li><strong data="opt_scrNeut">Color neutral</strong>. If turned on, the position/first-layer color of some training scrambles will be random.</li>
+<li><strong data="opt_scrEqPr">Probabilities for training-scramble states</strong>. For training scrambles, the probability of each case can be set to: follow the probability of the actual solving process; or let all cases appear with equal probability; or let all cases appear randomly in sequence (that is, to ensure that all N cases appear at least once in the next 2 N scrambles).</li>
+<li><strong data="opt_scrFast">4x4x4の高速スクランブルを利用する(非公式)</strong>. WCA公式の4x4x4スクランブルは計算コストが高いため、このオプションを設定してランダムムーブでスクランブルを生成させることができます。</li>
+<li><strong data="opt_scrKeyM">スクランブルの主要な動きにラベルをつける</strong>. スクランブルの重要な部分に印を付けます。例えば、スクエア1のスクランブル中で長方形が崩れるような部分です。</li>
+<li><strong data="opt_scrClk">スクランブルをクリックしたときの動作</strong>. スクランブル表示をクリックしたとき、スクランブルをコピーするか、次のスクランブルを生成するか指定します。</li>
+<li><strong data="opt_trim">片側で除外するソルブ数</strong>. 平均を計算するとき、上下何%を除外するかを指定します。</li>
+<li><strong data="opt_statsum">タイム一覧の前にサマリーを表示</strong>. タイム一覧の前に統計テーブルを表示します。</li>
+<li><strong data="opt_statthres">セッションベスト記録のための目標タイムを表示</strong>. In the statistics table, the time required to refresh personal best after next solve is displayed. "N/A" means the next solve will not refresh PB no matter how fast it is, "&#8734;" means any time except DNF will refresh PB.</li>
+<li><strong data="opt_printScr">統計情報にスクランブルを表示</strong>. 統計情報ダイアログにスクランブルを表示します。</li>
+<li><strong data="opt_printDate">統計情報にソルブ日時を表示</strong>. 統計情報ダイアログにソルブ日時を表示します。</li>
+<li><strong data="opt_imrename">セッション作成後すぐに名前を変更する</strong>. セッション作成直後に名前変更を行います。</li>
+<li><strong data="opt_scr2ss">スクランブルのタイプを変更したとき新しいセッションを作成</strong>. スクランブルの種類を変更したとき、新しいセッションを作成します。</li>
+<li><strong data="opt_statinv">逆順のタイム一覧</strong>. タイム一覧を反転させます。つまり、最後のソルブがリストの一番下に表示されます。</li>
+<li><strong data="opt_statclr">セッションを空にすることを許可</strong>. このオプションが無効な場合、セッション選択画面の'X'ボタンが'+'ボタン(セッション作成)に置き換わります。つまり、セッションを削除する代わりに空のセッションを作成するようになります。</li>
+<li><strong data="opt_absidx">統計報告に絶対指数を表示</strong>. 統計情報ダイアログで、1から始まる番号(例：mo3なら1/2/3)の代わりに、ソルブ自体の番号を表示します。</li>
+<li><strong data="opt_rsfor1s">ソルブ番号をクリックしたときに統計を表示</strong>. タイム一覧の最初の列をクリックしたとき、そのソルブの統計情報を表示します。</li>
+<li><strong data="opt_statal">統計指標</strong>. タイム一覧に表示する統計指標をカスタマイズします。aoXとmoXが指定できます。</li>
+<li><strong data="opt_delmul">複数削除を有効にする</strong>. ソルブを複数削除できるようにします。操作ミスを防ぐため、選択されたソルブが削除されるソルブのうち最も古いものとして処理されます。</li>
+<li><strong data="opt_disPrec">タイム分布の精度</strong>. タイム分布ツールのタイムの区切り方を指定します。</li>
+<li><strong data="opt_solSpl">解法を段階的に表示</strong>. 有効な場合、ソルバーはまず手数のみを表示し、解法を1手ずつ見られるようになります。無効な場合、最初から解法全体が表示されます。</li>
+<li><strong data="opt_imgSize">スクランブルのイメージサイズ</strong>. スクランブル描画のサイズを指定します。</li>
+<li><strong data="opt_NTools">ツール表示数</strong>. csTimerは最大4つのツールを同時に表示できます。</li>
+<li><strong data="opt_useKSC">キーボードショートカットを有効にする</strong>. Use keyboard shortcut to switch scramble type, generate next scramble, switch between sessions. Click csTimer's logo to show details.</li>
+<li><strong data="opt_useGES">Use gesture control</strong>. Use gestures (swiping in different directions) to switch OK/+2/DNF, add comments, generate next scramble, etc. Also available on non-touch screen devices when mouse timer is enabled. Click csTimer's logo to show details.</li>
+<li><strong data="opt_vrcSpeed">VRCの基本速度(tps)</strong>. 仮想キューブの表示速度を指定します。回転が累積されてくると、速度は上がります。</li>
+<li><strong data="opt_vrcMP">マルチフェイズ</strong>. 仮想キューブやスマートキューブ使用時に、フェーズごとのスプリットタイム測定を自動で行います。</li>
+<li><strong data="opt_giiMode">Bluetoothキューブモード</strong>. Usage mode of smart cube: In normal mode, you need to manually scramble the cube until it is consistent with the scrambled state; in training mode, after pressing the space (or touching the screen on the touch screen), the virtual cube will directly change to the scrambled state. You need to solve virtual cube partially (depends on scramble, e.g. permutation of last layer is not checked in oll training) instead of physical cube; In continuous training mode, in addition to training mode, once the virtual cube is solved, you will directly enter the next solve without pressing space. You can also press ESC (on a touch screen, hold the screen for 2 seconds) to exit the solve.</li>
+<li><strong data="opt_giiVRC">仮想Giikerキューブの表示</strong>. スマートキューブ接続時に、メイン画面に仮想キューブを表示します。</li>
+<li><strong data="opt_giiSD">時間経過でスクランブル状態とみなす</strong>. スマートキューブ接続時に、csTimerはある回転がスクランブルによるものかソルブによるものか特定できません。</li>
+<li><strong data="opt_giiSK">スペースバーでスクランブルとみなす</strong>. スペースキーを押すと、スマートキューブをスクランブル済とみなし、回転と同時に計測を開始するようになります。</li>
+<li><strong data="opt_giiSM">スクランブルとみなす条件</strong>. スマートキューブのスクランブル完了を示すために、特定の手順を使うようにします。</li>
+<li><strong data="opt_giiBS">スクランブルされたときにビープ音を鳴らす</strong>. スクランブル完了時にビープ音を鳴らします。</li>
+<li><strong data="opt_giiRST">接続時にGiikerキューブをリセットする</strong>. スマートキューブ接続時に、キューブがソルブ済であるかをcsTimerが確認します。ソルブ済でない場合は、ハードウェア的な問題があるか、キューブが本当にソルブされていない可能性があります。</li>
+<li><strong data="opt_giiAED">ハードウェアエラーの自動検知</strong>. スマートキューブの中には、ハードウェア的な問題により回転が抜け落ちてしまうものがあります。csTimerはそのような問題を検出しようと試みます。</li>
+</ul>
+<h2>ツールの詳細</h2>
+<ul>
+<li><strong data="tool_scrgen">スクランブルジェネレーター</strong>. ワンクリックで最大999個のスクランブルを生成できます。</li>
+<li><strong data="tool_cfm">タイム確認</strong>. 現在のソルブのコメント、スクランブル、ソルブ日時、(可能であれば)reconstructionを表示します。ソルブをクリックしても同じものが表示されます。</li>
+<li><strong data="tool_hugestats">クロスセッションの統計情報</strong>. 複数セッションにわたる統計情報を確認します。</li>
+<li><strong data="tool_stats">統計情報</strong>. タイム一覧に表示されるものと同様の統計情報を表示します。</li>
+<li><strong data="tool_distribution">タイム分布</strong>. タイム分布と安定性分析を表示します。&lt;X Y/Zという表示は、X秒未満のソルブがY個存在し、直近Z個のソルブがすべてX秒未満であるということを意味します。</li>
+<li><strong data="tool_trend">タイムトレンド</strong>. 現在のセッションのトレンド曲線を表示します。</li>
+<li><strong data="tool_dlystat">日別の統計</strong>. 日/週/月/年ごとのソルブ回数を表示します。</li>
+<li><strong data="tool_image">スクランブルの描画</strong>. スクランブルが正しいか確認するためのスクランブル描画を表示します。全WCA種目に対応しています。</li>
+<li><strong data="tool_roux1">ソルバー &gt; Roux S1 ソルブ</strong>. RouxのFirst Blockソルバーです。1x2x3ブロックを作ります。</li>
+<li><strong data="tool_eoline">ソルバー &gt; EOLineソルブ</strong>. EOLineソルバーです。エッジ12個全てのEOが正しく、DFエッジとDBエッジの位置が正しい状態を作ります。</li>
+<li><strong data="tool_cross">ソルバー &gt; クロスソルブ</strong>. クロスソルバーです。DF, DL, DR, DBエッジを解きます。</li>
+<li><strong data="tool_222face">ソルバー &gt; 2x2x2 一面ソルブ</strong>. 2x2x2一面ソルバーです。2x2x2の一面を作ります。</li>
+<li><strong data="tool_333cf">ソルバー &gt; Cross + F2L</strong>. クロスとF2Lのソルバーです。クロスと4つのF2Lをコンピュータ探索で行うため、人間の解き方とは異なる場合があります。</li>
+<li><strong data="tool_333roux">ソルバー &gt; Roux S1 + S2</strong>. RouxのFirst BlockおよびSecond Blockのソルバーです。まず1x2x3ブロックをL面に作り、R, M, r, Uを用いてR面にもう一つの1x2x3ブロックを作ります。</li>
+<li><strong data="tool_333petrus">ソルバー &gt; 2x2x2 + 2x2x3</strong>. Petrusメソッドの第1ステップと第2ステップのソルバーです。まず左側に2x2x2ブロックを作り、それを2x2x3に拡張します。</li>
+<li><strong data="tool_333zz">ソルバー &gt; EOLine + ZZF2L</strong>. EOLineとZZF2Lのソルバーです。まずEOLineを解いて、左側か右側に1x2x3ブロックを作り、それを2x2x3に拡張します。</li>
+<li><strong data="tool_sq1cs">ソルバー &gt; SQ1 S1 + S2</strong>. スクエア1の第1ステップと第2ステップのソルバーです。まず成形を行い、U面とD面の色を揃えます。</li>
+<li><strong data="tool_pyrv">ソルバー &gt; Pyraminx V</strong>. ピラミンクスのVソルバーです。3つのコーナーと2つのエッジを解き、'V'のパターンを作ります。</li>
+<li><strong data="tool_skbl1">ソルバー &gt; Skewb Face</strong>. スキューブの一面ソルバーです。具体的には、1つのセンターとそれに対応する4つのコーナーを揃えます。</li>
+<li><strong data="tool_giikerutil">Giiker キューブ</strong>. スマートキューブの補助ツールです。現在の状態や、バッテリー残量や、リアルタイムのreconstructionなどを表示します。</li>
+<li><strong data="tool_mtrnm">メトロノーム</strong>. 特定の周期で音を鳴らすメトロノームです。ソルブ開始から特定の時間が経過したときにも音を鳴らせます。</li>
+<li><strong data="tool_syncseed">共通スクランブル</strong>. 共通のシードを設定して友達と同じスクランブルを使用します。</li>
+<li><strong data="tool_stackmatutil">stackmat</strong>. スタックタイマーの補助ツールです。接続状態を確認したり、信号強度やノイズレベルなどを表示できます。</li>
+</ul>
+<h2>リンク</h2>
+<ul>
+<li><a class="click" href="https://cubingchina.com/" title="">Cubing China</a></li>
+<li><a class="click" href="/new/" title="">csTimer ベータ版</a></li>
+<li><a class="click" href="/src/" title="">csTimer ベータ版(未圧縮)</a></li>
+<li><a class="click" href="https://github.com/cs0x7f/cstimer" title="">csTimer ソースコード</a></li>
+<li><a class="click" href="/2019.12.24/" title="">csTimer version 2019.12.24</a></li>
+<li><a class="click" href="/2018.11.05/" title="">csTimer version 2018.11.05</a></li>
+<li><a class="click" href="/2015.12.12/" title="">csTimer version 2015.12.12</a></li>
+<li><a class="click" href="/2012.03.15/" title="">csTimer version 2012.03.15</a></li>
+<li><a class="click" href="/2012.02.29/" title="">csTimer version 2012.02.29</a></li>
+</ul>
+<h2>配色</h2>
+<ul style="font-family: monospace; padding-left:0;">
+<li><a class="click" href="#000#efc#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#fff#000#555#888#aaa#000#aaa"></a></li>
+<li><a class="click" href="#9aa#023#034#b80#28d#678#034"></a></li>
+<li><a class="click" href="#fff#000#000#000#fff#fff#000"></a></li>
+<li><a class="click" href="#000#fff#ccc#ddd#555#fff#888"></a></li>
+<li><a class="click" href="#000#ffe#ff9#ff0#00f#fa0#000"></a></li>
+<li><a class="click" href="#fff#600#668#408#ccf#0ff#000"></a></li>
+<li><a class="click" href="#678#ffe#eed#ffe#28d#678#eed"></a></li>
+<li><a class="click" href="#fff#227#9c3#563#580#dad#000"></a></li>
+<li><a class="click" href="#000#0ff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#af0#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#cff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#fd8#fb6#fa5#734#000#fb6"></a></li>
+<li><a class="click" href="#000#fff#fff#fff#00f#ff0#000"></a></li>
+<li><a class="click" href="#0f0#000#333#666#ccc#0f0#333"></a></li>
+<li><a class="click" href="#0ff#000#000#000#0ff#0ff#000"></a></li>
+<li><a class="click" href="#555#bba#ddc#edc#750#761#ddc"></a></li>
+<li><a class="click" href="#99a#203#304#70b#82d#508#204"></a></li>
+<li><a class="click" href="#e80#111#517#406#fff#fff#111"></a></li>
+<li><a class="click" href="#fc4#023#034#c32#28d#000#034"></a></li>
+<li><a class="click" href="#fff#000#444#e31#fe4#18f#fff"></a></li>
+<li><a class="click" href="#fff#09d#06a#f70#fff#fff#000"></a></li>
+<li><a class="click" href="#fff#69c#235#47b#fff#fff#124"></a></li>
+<li><a class="click" href="#fff#922#374#922#000#000#eb4"></a></li>
+<li><a class="click" href="#19b#bff#cff#aef#3ce#19b#cff"></a></li>
+<li><a class="click" href="#fff#000#000#666#fff#fff#000"></a></li>
+<li><a class="click" href="#9aa#023#034#157#169#678#034"></a></li>
+<li><a class="click" href="#584#cba#ddc#edc#750#761#edc"></a></li>
+<li><a class="click" href="#888#000#000#333#ccc#7d4#000"></a></li>
+<li><a class="click" href="#b00#000#000#000#c00#c00#000"></a></li>
+</ul>
+<div class="donate helptable" style="line-height:1.5em;">
+<h2>Hardware compatible with csTimer</h2>
+<p>In addition to timing by keyboard, csTimer also supports Bluetooth Smart Cubes and Smart Timers.</p>
+<p>If you use a smart cube, csTimer will record the detailed solution of each of your solves and provide more statistics and practice functions (e.g. CFOP automatic segmentation, etc.)</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0CGDHVJBL?tag=cstimer-20#" title="">Gan 12 ui FreePlay</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B083TW9WFT?tag=cstimer-20#" title="">Gan Halo Bluetooth Timer</a></li>
+</ul>
+<h2>Recommended products</h2>
+<p>Here are some professional cubes or hardwares.</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0182KR2LO?tag=cstimer-20#" title="">G5 Stackmat</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B086PNKX2P?tag=cstimer-20#" title="">Gan 356 M</a></li>
+</ul>
+<h2>Donate directly</h2>
+<p>csTimerをサポートいただきありがとうございます！あなたの寄付は、開発・保守に必要なコストの補填に活用されます。</p>
+<p>PayPal経由で寄付していただくには、下記のボタンをクリックするか、<a class="click" href="https://www.paypal.me/cs0x7f" title="">PayPal.me</a>を経由してください。</p>
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="NW25HME3QUEZY">
+<input type="image" src="data:image/gif;base64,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" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+</form>
+<p>Alipayを用いた寄付も可能です。下記の2次元コードを読み取るか、次のアカウントにお支払いください： cs0x7f@gmail.com</p>
+<p><img style="display:inline-block; width:10em; height:10em;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAIAAAAABMCaAAABoklEQVR42u3aUY6DMAwFQO5/6e0JViq1XwjO5LOqIAxSHJ5z/RnlcSGACHEk4hUY/974i/9/83vlXl3PBREixPmIpYX25oNVrl95GV3PBREixLMQ05OuXD9RoG5fByJEiBCfnDREiBAhDkashAulTTJEiBAhbhJAJIKM41IciBAhLkOMNHQ2+P313T6IECEuQ9z60FBTcYjMDSJEiCMRKx//K4tMYvNcOkwAESLEoxBXNukTwW1XKAsRIsRzEZ9CqUAkClQpxYEIEeIYxApo1+b2qeK2xRcLRIgQH0dMLPaVSVeg080piBAhzkdMB59dQWn6BTxWnSFChLgtYrqAlCYdPmwVCWUhQoQ4HjFRZBIHCBIbeIgQIUJs/WhPLPDhxhlEiBDPQkyPdIFKo99OtiFChPhqxHRzZ+Xho3SwAhEixLMQ0wt/2wOEN+dtoSxEiBDHIO7QhFrZtLr94iFChAgx1AzqKmgrwwiIECFC7ERMh69dG2yIECFCXBFAVIpAegP/mhQHIkSIUcSVjar0hjkeJEOECHEkovFjIUUAEeKU8QE0apeVMce/LwAAAABJRU5ErkJggg=="></p>
+<p>ご寄付いただきありがとうございます！</p>
+</div>
+<div class="instruction">
+<p><strong>接続ができない場合、お使いのシステムでBluetoothが有効になっていることを確認してください！</strong></p>
+<p>お使いのブラウザがWeb Bluetooth APIをサポートしている必要があります。下記のような互換性のあるブラウザを使用してください。</p>
+<ul>
+<li>Chrome (macOS, Linux, Android, Windowsの場合)</li>
+<li>Bluefy (iOSの場合)</li>
+</ul>
+<p>Also you can check complete list of <a class="click" href="https://github.com/WebBluetoothCG/web-bluetooth/blob/main/implementation-status.md" title="">supported browsers</a>.</p>
+<p>For some bluetooth cubes, we need you to provide the MAC address of your cube to decrypt the data. <strong>csTimer is able to automatically read MAC address of the cube if you properly setup your browser:</strong></p>
+<ul>
+<li>Chrome: enable chrome://flags/#enable-experimental-web-platform-features flag in browser settings.</li>
+<li>Bluefy: turn on Enable BLE Advertisements option in browser settings.</li>
+</ul>
+<p>If you have difficulties with cube MAC address, you may read <a class="click" href="https://gist.github.com/afedotov/52057533a8b27a0277598160c384ae71" title="">GAN Smart Cubes MAC address FAQ</a>.</p>
+</div></div>
+<table id="timer" border="0"><tbody>
+<tr><td id="container">
+<div id="lcd"></div>
+<div id="avgstr"></div>
+</td></tr>
+</tbody></table>
+<table id="rtimer" border="0" style="position:absolute; right:0%; height:100%;"><tbody>
+<tr><td id="multiphase"></td></tr>
+</tbody></table>
+</body></html>

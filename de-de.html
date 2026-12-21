@@ -1,0 +1,1007 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+ <head>
+<script>(function(){var l=new URLSearchParams(location.search).get('lang');var a=["ar-sa", "bn-bd", "ca-es", "cs-cz", "da-dk", "de-de", "el-gr", "en-us", "es-es", "fa-ir", "fi-fi", "fr-fr", "he-il", "hi-in", "hr-hr", "hu-hu", "it-it", "ja-jp", "ko-kr", "lv-lv", "nl-nl", "no-no", "pl-pl", "pt-pt", "ro-ro", "ru-ru", "sk-sk", "sl-si", "sr-sp", "sv-se", "tr-tr", "uk-ua", "vi-vn", "zh-cn", "zh-tw"];if(a.indexOf(l)>=0){var f=l==='en-us'?'index.html':l+'.html';location.replace(f);}})();</script>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+  <link rel="apple-touch-icon" href="cstimer512x512.png">
+  
+  <meta name="keywords" content="Timer, cstimer, Rubiks-Würfel-Timer, Online-Timer, Web-Timer">
+  <title> csTimer - Professioneller Rubik's Cube Speedsolving/Training Timer </title>
+  <script type="text/javascript">
+var CSTIMER_VERSION = '2026.12.17 + Square-0';
+var LANG_SET = '|en-us|ar-sa|bn-bd|ca-es|cs-cz|da-dk|de-de|el-gr|es-es|fa-ir|fi-fi|fr-fr|he-il|hi-in|hr-hr|hu-hu|it-it|ja-jp|ko-kr|lv-lv|nl-nl|no-no|pl-pl|pt-pt|ro-ro|ru-ru|sk-sk|sl-si|sr-sp|sv-se|tr-tr|uk-ua|vi-vn|zh-cn|zh-tw';
+var LANG_STR = 'English|العربية|বাংলা|Català|Čeština|Dansk|Deutsch|Ελληνικά|Español|فارسی|Suomi|Français|עברית|हिन्दी|Hrvatski|Magyar|Italiano|日本語|한국어|Latviešu|Nederlands|Norsk|Polski|Português|Română|Русский|Slovenčina|Slovenski|Српски|Svenska|Türkçe|Українська|Tiếng Việt|简体中文|繁體中文';
+var LANG_CUR = 'de-de';
+var OK_LANG = 'OK';
+var CANCEL_LANG = 'Abbrechen';
+var RESET_LANG = 'Zurücksetzen';
+var ABOUT_LANG = 'Über uns';
+var ZOOM_LANG = 'Vergrößerung';
+var COPY_LANG = 'Kopieren';
+var BUTTON_TIME_LIST = 'Liste der<br>Zeiten';
+var BUTTON_OPTIONS = 'Optionen';
+var BUTTON_EXPORT = 'Export';
+var BUTTON_DONATE = 'Spenden';
+var PROPERTY_SR = 'Mit Sitzung';
+var PROPERTY_USEINS = 'WCA-Inspektion benutzen';
+var PROPERTY_USEINS_STR = 'Immer (unten)|Immer (oben)|Ausgenommen blind (unten)|Ausgenommen blind (oben)|Nie';
+var PROPERTY_SHOWINS = 'Symbol anzeigen, wenn Inspektion aktiviert ist';
+var PROPERTY_VOICEINS = 'Sprachansage für WCA-Inspektion';
+var PROPERTY_VOICEINS_STR = 'keine|männliche Stimme|weibliche Stimme';
+var PROPERTY_VOICEVOL = 'Sprachlautstärke';
+var PROPERTY_PHASES = 'Multi-Phase';
+var PROPERTY_TIMERSIZE = 'Timer-Größe';
+var PROPERTY_USEMILLI = 'Millisekunden benutzen';
+var PROPERTY_SMALLADP = 'kleine Schrift nach dem Komma benutzen';
+var PROPERTY_SCRSIZE = 'Scramble-Größe';
+var PROPERTY_SCRMONO = 'Monospace-Scramble';
+var PROPERTY_SCRLIM = 'Die Höhe des Scramble-Bereichs begrenzen';
+var PROPERTY_SCRALIGN = 'Ausrichtung des Scramble-Bereichs';
+var PROPERTY_SCRALIGN_STR = 'mittig|links|rechts';
+var PROPERTY_SCRWRAP = 'Scramble-Umbruch';
+var PROPERTY_SCRWRAP_STR = 'Ausgeglichen|Normal';
+var PROPERTY_SCRNEUT = 'Farbneutral';
+var PROPERTY_SCRNEUT_STR = 'None|Single face|Double faces|Six faces';
+var PROPERTY_SCREQPR = 'Wahrscheinlichkeiten für Training-Scrambles';
+var PROPERTY_SCREQPR_STR = 'Aktuelle|Gleiche|Zufällige Reihenfolge';
+var PROPERTY_SCRFAST = 'schnellen Scramble für 4x4x4 verwenden (inoffiziell)';
+var PROPERTY_SCRKEYM = 'Schlüssel-Züge im Scramble hervorheben';
+var PROPERTY_SCRCLK = 'Aktion beim klicken des scrambles';
+var PROPERTY_SCRCLK_STR = 'Nichts|Kopieren|nächster Scramble';
+var PROPERTY_WNDSCR = 'Scramble-Panel Anzeige-Stil';
+var PROPERTY_WNDSTAT = 'Statistik-Panel Anzeige-Stil';
+var PROPERTY_WNDTOOL = 'Werkzeug-Panel Anzeige-Stil';
+var PROPERTY_WND_STR = 'Normal|Flach';
+var EXPORT_DATAEXPORT = 'Daten-Import/Export';
+var EXPORT_TOFILE = 'in Datei exportieren';
+var EXPORT_FROMFILE = 'von Datei importieren';
+var EXPORT_TOSERV = 'auf Server exportieren';
+var EXPORT_FROMSERV = 'von Server importieren';
+var EXPORT_FROMOTHER = 'Sitzung(en) von anderen Timern importieren';
+var EXPORT_USERID = 'Bitte trage deinen Account ein (nur Buchstaben und Zahlen)';
+var EXPORT_INVID = 'Nur Buchstaben und Zahlen sind erlaubt!';
+var EXPORT_ERROR = 'Ein Fehler ist aufgetreten.';
+var EXPORT_NODATA = 'Für deinen Account wurden keine Daten gefunden.';
+var EXPORT_UPLOADED = 'Erfolgreich hochgeladen';
+var EXPORT_CODEPROMPT = 'Speichere diesen Code, oder schreibe einen gespeicherten Code um zu importieren';
+var EXPORT_ONLYOPT = 'nur Export/Import Optionen';
+var EXPORT_ACCOUNT = 'Konten exportieren';
+var EXPORT_LOGINGGL = 'Mit Google-Konto einloggen';
+var EXPORT_LOGINWCA = 'Mit WCA-Konto einloggen';
+var EXPORT_LOGOUTCFM = 'Bestätige Abmeldung?';
+var EXPORT_LOGINAUTHED = 'Autorisiert|Daten werden geladen...';
+var EXPORT_AEXPALERT = 'Mehr als %d Solves seit dem letzten Backup';
+var EXPORT_WHICH = 'Es gibt %d Datei(en), welche soll(en) importiert werden?';
+var EXPORT_WHICH_ITEM = '%s Solve(s), hochgeladen um %t';
+var IMPORT_FINAL_CONFIRM = 'Dadurch werden alle lokale Daten überschrieben! Es werden %d Sitzungen geändert, mindestens %a hinzugefügt und %r Lösungen entfernt. Datenimport bestätigen?';
+var BUTTON_SCRAMBLE = 'SCRA<br>MBLE';
+var BUTTON_TOOLS = 'Werkzeuge';
+var IMAGE_UNAVAILABLE = 'Für diesen Scramble-Typ nicht verfügbar';
+var TOOLS_SELECTFUNC = 'Funktion';
+var TOOLS_CROSS = 'Kreuz lösen';
+var TOOLS_EOLINE = 'EOLine Lösen';
+var TOOLS_ROUX1 = 'Roux ersten Block lösen';
+var TOOLS_222FACE = '2x2x2 Würfel';
+var TOOLS_GIIKER = 'Giiker Cube';
+var TOOLS_IMAGE = 'Scramble zeichnen';
+var TOOLS_STATS = 'Statistiken';
+var TOOLS_HUGESTATS = 'sitzungsübergreifende Statistiken';
+var TOOLS_DISTRIBUTION = 'Zeitverteilung';
+var TOOLS_TREND = 'Zeit-Trend';
+var TOOLS_METRONOME = 'Metronom';
+var TOOLS_RECONS = 'Rekonstruieren';
+var TOOLS_RECONS_NODATA = 'Keine Lösung gefunden.';
+var TOOLS_RECONS_TITLE = 'insp|exec|turns|tps';
+var TOOLS_TRAINSTAT = 'Trainingsstatistik';
+var TOOLS_TRAINSTAT_UNSUPPORTED = 'Please select a supported training scramble type';
+var TOOLS_TRAINSTAT_AUTO = 'Auto';
+var TOOLS_BLDHELPER = 'BLD-Helfer';
+var TOOLS_CFMTIME = 'Zeit bestätigen';
+var TOOLS_SOLVERS = 'Löser';
+var TOOLS_DLYSTAT = 'Tägliche Statistik';
+var TOOLS_DLYHEAT_CURSESSION = 'Current Session';
+var TOOLS_DLYHEAT_ALLSESSION = 'All Sessions';
+var TOOLS_DLYSTAT1 = 'Zeitraum|Anfang des/der Tages|Woche';
+var TOOLS_DLYSTAT_OPT1 = 'Tag|Woche|Monat|Jahr';
+var TOOLS_DLYSTAT_OPT2 = 'So|Mo|Di|Mi|Do|Fr|Sa';
+var TOOLS_SYNCSEED = 'Gemeinsamen Scramble';
+var TOOLS_SYNCSEED_SEED = 'Seed';
+var TOOLS_SYNCSEED_INPUT = 'Eingabe Seed';
+var TOOLS_SYNCSEED_30S = '30s Seed benutzen';
+var TOOLS_SYNCSEED_HELP = 'Wenn aktiviert, hängt Scramble nur von den Seed- und Scramble-Einstellungen ab.';
+var TOOLS_SYNCSEED_DISABLE = 'Aktuellen Seed deaktivieren?';
+var TOOLS_SYNCSEED_INPUTA = 'Gib einen Wert (a-zA-Z0-9) als Seed ein';
+var TOOLS_BATTLE = 'Online-Kampf';
+var TOOLS_BATTLE_HEAD = 'Raum|Raum beitreten';
+var TOOLS_BATTLE_TITLE = 'Rang|Status|Zeit';
+var TOOLS_BATTLE_STATUS = 'Bereit|Inspektion|Lösen|Gelöst|Verloren';
+var TOOLS_BATTLE_INFO = 'Trete einem Battle-Room mit deinem Freund bei, um gegen ihn anzutreten.';
+var TOOLS_BATTLE_JOINALERT = 'Bitte die Raum-ID eingeben';
+var TOOLS_BATTLE_LEAVEALERT = 'Aktuellen Raum verlassen';
+var OLCOMP_UPDATELIST = 'Wettbewerbsliste aktualisieren';
+var OLCOMP_VIEWRESULT = 'Ergebnisse betrachten';
+var OLCOMP_VIEWMYRESULT = 'Verlauf';
+var OLCOMP_START = 'Start!';
+var OLCOMP_SUBMIT = 'Senden!';
+var OLCOMP_SUBMITAS = 'Absenden als';
+var OLCOMP_WCANOTICE = 'Als Ihr WCA-Konto absenden? (Erneut anmelden, wenn es nach dem Absenden nicht erkannt wurde)';
+var OLCOMP_OLCOMP = 'Online Competition';
+var OLCOMP_ANONYM = 'Anonym';
+var OLCOMP_ME = 'Ich';
+var OLCOMP_WCAACCOUNT = 'WCA Account';
+var OLCOMP_ABORT = 'Wettbewerb abbrechen und Ergebnisse zeigen?';
+var OLCOMP_WITHANONYM = 'Mit Anonymität';
+var PROPERTY_IMGSIZE = 'Scramble-Bild Größe';
+var PROPERTY_IMGREP = 'virtuelle Cube-Animation beim Klicken auf die Scramble-Abbildung anzeigen';
+var TIMER_INSPECT = 'Inspektion';
+var TIMER_SOLVE = 'Lösen';
+var PROPERTY_USEMOUSE = 'Maus-Timer verwenden';
+var PROPERTY_TIMEU = 'Timer-Update ist';
+var PROPERTY_TIMEU_STR = 'Update|0.1s|Sekunden|Inspektion|keine';
+var PROPERTY_PRETIME = 'wie lange die Leertaste drücken (Sekunde(n))';
+var PROPERTY_STOPKEY = 'Stop/step timer by';
+var PROPERTY_STOPKEY_STR = 'Any key|Spacebar or letters|Spacebar';
+var PROPERTY_PHASEBEEP = 'Beep when recording phase times';
+var PROPERTY_ENTERING = 'Zeiten eintragen mit';
+var PROPERTY_ENTERING_STR = 'Timer|Tippen|Stackmat|MoYuTimer|virtuell|Bluetooth Cube|qCube|Bluetooth Timer|Last-Layer-Training';
+var PROPERTY_INTUNIT = 'Einheit bei der Eingabe einer Zahl';
+var PROPERTY_INTUNIT_STR = 'Sekunde|Hundertstelsekunde|Millisekunde';
+var PROPERTY_COLOR = 'Farbschema wählen';
+var PROPERTY_COLORS = 'Schriftfarbe|Hintergrundfarbe|Panelfarbe|Knopffarbe|Linkfarbe|Logofarbe|Logo-Hintergrund';
+var PROPERTY_VIEW = 'Stil der Benutzeroberfläche';
+var PROPERTY_VIEW_STR = 'Auto|Mobile|Desktop';
+var PROPERTY_UIDESIGN = 'Design der Benutzeroberfläche';
+var PROPERTY_UIDESIGN_STR = 'Normal|Material design|Normal w/o shadows|Material design w/o shadows';
+var COLOR_EXPORT = 'Bitte den Text für den Import speichern';
+var COLOR_IMPORT = 'Bitte den exportierten Text einfügen';
+var COLOR_FAIL = 'Falsche Daten, Import fehlgeschlagen';
+var PROPERTY_FONTCOLOR_STR = 'schwarz|weiß';
+var PROPERTY_COLOR_STR = 'manuell|Import/Export...|zufällig|Stil 1|Stil 2|Stil 3|schwarz|weiß|Stil 6|solarized dark|solarized light';
+var PROPERTY_FONT = 'Timer-Schriftart wählen';
+var PROPERTY_FONT_STR = 'zufällig digital|normal|digital 1|digital 2|digital 3|digital 4|digital 5';
+var PROPERTY_FORMAT = 'Zeitformat';
+var PROPERTY_USEKSC = 'Tastenkombinationen benutzen';
+var PROPERTY_USEGES = 'Gestensteuerung benutzen';
+var PROPERTY_NTOOLS = 'Anzahl der Werkzeuge';
+var PROPERTY_AHIDE = 'Alle Elemente während des Timens verstecken';
+var SCRAMBLE_LAST = 'letzter';
+var SCRAMBLE_NEXT = 'nächster';
+var SCRAMBLE_SCRAMBLE = 'Scramble';
+var SCRAMBLE_SCRAMBLING = 'Scrambling';
+var SCRAMBLE_LENGTH = 'Länge';
+var SCRAMBLE_INPUT = 'Scramble(s) eingeben';
+var SCRAMBLE_INPUTTYPE = 'Scramble-Art';
+var PROPERTY_VRCSPEED = 'VRC Grundgeschwindigkeit (TPS)';
+var PROPERTY_VRCORI = 'Ausrichtung virtueller Cube';
+var PROPERTY_VRCMP = 'Multi-Phase';
+var PROPERTY_VRCMPS = 'Keine|CFOP|CF+OP|CFFFFOP|CFFFFOOPP|Roux';
+var PROPERTY_GIIKERVRC = 'Virtuellen Giiker Cube zeigen';
+var PROPERTY_GIISOK_DELAY = 'Ende des Scrambles durch Warten anzeigen';
+var PROPERTY_GIISOK_DELAYS = '2s|3s|4s|5s|Nie|korrekt gescramblet';
+var PROPERTY_GIISOK_KEY = 'Ende des Scrambles mit Leertaste anzeigen';
+var PROPERTY_GIISOK_MOVE = 'Ende des Scrambles anzeigen mit';
+var PROPERTY_GIISOK_MOVES = 'U4, R4 usw.|(U U\')2, (U\' U)2 usw.|Nie';
+var PROPERTY_GIISBEEP = 'Beep am Ende des Scrambles';
+var PROPERTY_GIIRST = 'Giiker Cube bei Verbindung zurück setzen';
+var PROPERTY_GIIRSTS = 'Immer|Nachfragen|Nie';
+var PROPERTY_GIIMODE = 'Bluetooth Würfel-Modus';
+var PROPERTY_GIIMODES = 'Normal|Training|Kontinuierliches Training';
+var PROPERTY_VRCAH = 'Nutzlose Steine in großem Würfel';
+var PROPERTY_VRCAHS = 'Verbergen|Rahmen|Farbe|Anzeigen';
+var CONFIRM_GIIRST = 'Giiker Cube als gelöst zurück setzen?';
+var PROPERTY_GIIAED = 'Automatische Hardware-Fehler-Erkennung';
+var scrdata = [
+	['WCA', [
+		['3x3x3', "333", 0],
+		['2x2x2', "222so", 0],
+		['4x4x4', "444wca", -40],
+		['5x5x5', "555wca", -60],
+		['6x6x6', "666wca", -80],
+		['7x7x7', "777wca", -100],
+		['3x3 blind', "333ni", 0],
+		['3x3 Fewest Moves', "333fm", 0],
+		['3x3 einhändig', "333oh", 0],
+		['Clock', "clkwca", 0],
+		['Megaminx', "mgmp", -70],
+		['Pyraminx', "pyrso", -10],
+		['Skewb', "skbso", 0],
+		['FTO', "ftoso", 0],
+		['Square-1', "sqrs", 0],
+		['4x4 blind', "444bld", -40],
+		['5x5 blind', "555bld", -60],
+		['3x3 Multiblind', "r3ni", 5]
+	]],
+	['Eingabe', [
+		['Extern', "input", 0],
+		['Competition', "remoteComp", 0],
+		['Online-Kampf', "remoteBattle", 0],
+		['Remote', "remoteOther", 0]
+	]],
+	['===WCA===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3', [
+		["zufälliger Status (WCA)", "333", 0],
+		['zufällige Bewegung', "333o", 25],
+		['3x3x3 für Anfänger', "333noob", 25],
+		['nur Kanten', "edges", 0],
+		['nur Ecken', "corners", 0],
+		['BLD-Helfer', "nocache_333bldspec", 0],
+		['Pattern Tool', "nocache_333patspec", 0],
+		['3x3 mit Füßen', "333ft", 0],
+		['Angepasst', "333custom", 0]
+	]],
+	['3x3x3 CFOP', [
+		['PLL', "pll", 0],
+		['OLL', "oll", 0],
+		['letzter Slot + letzte Schicht', "lsll2", 0],
+		['letze Schicht', "ll", 0],
+		['ZBLL', "zbll", 0],
+		['ZBLLx2', "zbllx2", 0],
+		['COLL', "coll", 0],
+		['CLL', "cll", 0],
+		['ELL', "ell", 0],
+		['2GLL', "2gll", 0],
+		['ZZLL', "zzll", 0],
+		['ZBLS', "zbls", 0],
+		['EOLS', "eols", 0],
+		['WVLS', "wvls", 0],
+		['VLS', "vls", 0],
+		['Kreuz gelöst', "f2l", 0],
+		['EOLine', "eoline", 0],
+		['EO Cross', "eocross", 0],
+		['einfaches Kreuz', "easyc", 3],
+		['Einfaches X-Cross', "easyxc", 4]
+	]],
+	['3x3x3 Roux', [
+		['2nd Block', "sbrx", 0],
+		['CMLL', "cmll", 0],
+		['LSE', "lse", 0],
+		['LSE &lt;M, U&gt;', "lsemu", 0]
+	]],
+	['3x3x3 Mehta', [
+		['3QB', "mt3qb", 0],
+		['EOLE', "mteole", 0],
+		['TDR', "mttdr", 0],
+		['6CP', "mt6cp", 0],
+		['CDRLL', "mtcdrll", 0],
+		['L5EP', "mtl5ep", 0],
+		['TTLL', "ttll", 0]
+	]],
+	['2x2x2', [
+		["zufälliger Status (WCA)", "222so", 0],
+		['optimal', "222o", 0],
+		['3-gen', "2223", 25],
+		['EG', "222eg", 0],
+		['CLL', "222eg0", 0],
+		['EG1', "222eg1", 0],
+		['EG2', "222eg2", 0],
+		['TCLL+', "222tcp", 0],
+		['TCLL-', "222tcn", 0],
+		['TCLL', "222tc", 0],
+		['LS', "222lsall", 0],
+		['Keine Bar', "222nb", 0],
+		['Easy', "222easy", 4]
+	]],
+	['4x4x4', [
+		["WCA", "444wca", -40],
+		['Zufalls-Zugfolge', "444m", 40],
+		['SiGN', "444", 40],
+		['YJ', "444yj", 40],
+		['4x4x4 Kanten', "4edge", 0],
+		['R,r,U,u', "RrUu", 40],
+		['Last layer', "444ll", 0],
+		['ELL', "444ell", 0],
+		['Edge only', "444edo", 0],
+		['Center only', "444cto", 0]
+	]],
+	['4x4x4 Yau/Hoya', [
+		['UD center solved', "444ctud", 0],
+		['UD+3E solved', "444ud3c", 0],
+		['Last 8 dedges', "444l8e", 0],
+		['RL center solved', "444ctrl", 0],
+		['RLDX center solved', "444rlda", 0],
+		['RLDX cross solved', "444rlca", 0],
+		['POLL', "444poll", 0],
+		['PPLL', "444ppll", 0]
+	]],
+	['5x5x5', [
+		["WCA", "555wca", 60],
+		['SiGN', "555", 60],
+		['5x5x5 Kanten', "5edge", 8]
+	]],
+	['6x6x6', [
+		["WCA", "666wca", 80],
+		['SiGN', "666si", 80],
+		['Präfix', "666p", 80],
+		['Suffix', "666s", 80],
+		['6x6x6 Kanten', "6edge", 8]
+	]],
+	['7x7x7', [
+		["WCA", "777wca", 100],
+		['SiGN', "777si", 100],
+		['Präfix', "777p", 100],
+		['Suffix', "777s", 100],
+		['7x7x7 Kanten', "7edge", 8]
+	]],
+	['Clock', [
+		['WCA', "clkwca", 0],
+		['WCA (old)', "clkwcab", 0],
+		['WCA w/o y2', "clknf", 0],
+		['jaap', "clk", 0],
+		['optimal', "clko", 0],
+		['präzise', "clkc", 0],
+		['effiziente Pin-Reihenfolge', "clke", 0]
+	]],
+	['Megaminx', [
+		["WCA", "mgmp", 70],
+		['Karott', "mgmc", 70],
+		['alter Stil', "mgmo", 70],
+		['2-generator R,U', "minx2g", 30],
+		['letzer Slot + letzte Schicht', "mlsll", 0],
+		['zufälliger Status', "mgmso", 0],
+		['PLL', "mgmpll", 0],
+		['Last Layer', "mgmll", 0],
+		['S2L', "mgms2l", 48]
+	]],
+	['Pyraminx', [
+		["zufälliger Status (WCA)", "pyrso", 10],
+		['optimal', "pyro", 0],
+		['zufällige Bewegung', "pyrm", 25],
+		['L4E', "pyrl4e", 0],
+		['Top first', "pyrtop", 0],
+		['4 tips', "pyr4c", 0],
+		['No bar', "pyrnb", 0]
+	]],
+	['Skewb', [
+		["zufälliger Status (WCA)", "skbso", 0],
+		['optimal', "skbo", 0],
+		['zufällige Bewegung', "skb", 25],
+		['No bar', "skbnb", 0],
+		['letze Schicht', "skbll", 0]
+	]],
+	['Square-1', [
+		["zufälliger Status (WCA)", "sqrs", 0],
+		["CSP", "sqrcsp", 0],
+		["PLL", "sq1pll", 0],
+		['Flächen-Zug-Metrik', "sq1h", 40],
+		['Zug-Metrik', "sq1t", 20]
+	]],
+	['FTO (Face-Turning Octahedron)', [
+		['zufälliger Status', "ftoso", 0],
+		['zufällige Bewegung', "fto", 30],
+		['L3T', "ftol3t", 0],
+		['L3T+LBT', "ftol4t", 0],
+		['TCP', "ftotcp", 0],
+		['edges only', "ftoedge", 0],
+		['centers only', "ftocent", 0],
+		['corners only', "ftocorn", 0],
+		['Diamond zufälliger Status', "dmdso", 0]
+	]],
+	['===Andere===', [
+		['--', "blank", 0]
+	]],
+	['15-Puzzle', [
+		['zufälliger Status URLD', "15prp", 0],
+		['zufälliger Status ^<>v', "15prap", 0],
+		['zufälliger Status Blank', "15prmp", 0],
+		['zufällige Bewegung URLD', "15p", 80],
+		['zufällige Bewegung ^<>v', "15pat", 80],
+		['zufällige Bewegung Blank', "15pm", 80]
+	]],
+	['8 puzzle', [
+		['zufälliger Status URLD', "8prp", 0],
+		['zufälliger Status ^<>v', "8prap", 0],
+		['zufälliger Status Blank', "8prmp", 0]
+	]],
+	['LxMxN', [
+		['1x3x3 (Floppy Cube)', "133", 0],
+		['2x2x3 (Tower Cube)', "223", 0],
+		['2x3x3 (Domino)', "233", 25],
+		['3x3x4', "334", 40],
+		['3x3x5', "335", 25],
+		['3x3x6', "336", 40],
+		['3x3x7', "337", 40],
+		['8x8x8', "888", 120],
+		['9x9x9', "999", 120],
+		['10x10x10', "101010", 120],
+		['11x11x11', "111111", 120],
+		['NxNxN', "cubennn", 12],
+		['Mirror Blocks', "mrbl", 0]
+	]],
+	['Gear Cube', [
+		['zufälliger Status', "gearso", 0],
+		['optimal', "gearo", 0],
+		['zufällige Bewegung', "gear", 10]
+	]],
+	['Kilominx', [
+		['zufälliger Status', "klmso", 0],
+		['Pochmann', "klmp", 30]
+	]],
+	['Gigaminx', [
+		['Pochmann', "giga", 300]
+	]],
+	['Crazy Puzzle', [
+		['Crazy 3x3x3', "crz3a", 30]
+	]],
+	['Cmetrick', [
+		['Cmetrick', "cm3", 25],
+		['Cmetrick Mini', "cm2", 25]
+	]],
+	['Helicopter Cube', [
+		['Heli copter', "heli", 40],
+		['Curvy copter', "helicv", 40],
+		['2x2 Heli random move', "heli2x2", 70],
+		['2x2 Heli by group', "heli2x2g", 5]
+	]],
+	['c', [
+		['zufälliger Status', "rediso", 0],
+		['MoYu', "redim", 8],
+		['zufällige Bewegung', "redi", 20]
+	]],
+	['Dino Cube', [
+		['zufälliger Status', "dinoso", 0],
+		['optimal', "dinoo", 0]
+	]],
+	['Ivy cube', [
+		['zufälliger Status', "ivyso", 0],
+		['optimal', "ivyo", 0],
+		['zufällige Bewegung', "ivy", 10]
+	]],
+	['Master Pyraminx', [
+		['zufälliger Status', "mpyrso", 0],
+		['zufällige Bewegung', "mpyr", 42]
+	]],
+	['Pyraminx Crystal', [
+		['Pochmann', "prcp", 70],
+		['alter Stil', "prco", 70]
+	]],
+	['Siamesischer Cube', [
+		['1x1x3 Block', "sia113", 25],
+		['1x2x3 Block', "sia123", 25],
+		['2x2x2 Block', "sia222", 25]
+	]],
+	['Square', [
+		['Square-2', "sq2", 20],
+		['Super Square-1', "ssq1t", 20]
+	]],
+	['Super Floppy', [
+		[' ', "sfl", 25]
+	]],
+	['UFO', [
+		['Jaap Stil', "ufo", 25]
+	]],
+	['Icosahedron', [
+		['Icosamate zufällige Bewegung', "ctico", 60]
+	]],
+	['===Spezial===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3 Teilmengen', [
+		['2-generator R,U', "2gen", 0],
+		['2-generator L,U', "2genl", 0],
+		['Roux-generator M,U', "roux", 0],
+		['3-generator F,R,U', "3gen_F", 0],
+		['3-generator R,U,L', "3gen_L", 0],
+		['3-generator R,r,U', "RrU", 0],
+		['Domino Subgroup', "333drud", 0],
+		['nur 180°-Drehungen', "half", 0],
+		['letzter Slot + letzte Schicht (alt)', "lsll", 15]
+	]],
+	['Bandagierter Cube', [
+		['Bicube', "bic", 30],
+		['Square-1 /,(1,0)', "bsq", 25]
+	]],
+	['Staffeln', [
+		['viele 3x3x3', "r3", 5],
+		['234 Staffel', "r234", 0],
+		['2345 Staffel', "r2345", 0],
+		['23456 Staffel', "r23456", 0],
+		['234567 Staffel', "r234567", 0],
+		['234 Staffel (WCA)', "r234w", 0],
+		['2345 Staffel (WCA)', "r2345w", 0],
+		['23456 Staffel (WCA)', "r23456w", 0],
+		['234567 Staffel (WCA)', "r234567w", 0],
+		['Mini Guildford', "rmngf", 0]
+	]],
+	['===Witze===', [
+		['--', "blank", 0]
+	]],
+	['1x1x1', [
+		['x y z', "111", 25]
+	]],
+	['-1x-1x-1', [
+		[' ', "-1", 25]
+	]],
+	['1x1x2', [
+		[' ', "112", 25]
+	]],
+	['LOL', [
+		[' ', "lol", 25]
+	]],
+	['Derrick Eide', [
+		[' ', "eide", 25]
+	]],
+ ["Square-0", [["Random state (15 STM)", "sq0rs", 0]]]
+];
+var SCRAMBLE_NOOBST = [
+	['drehe die obere Fläche', 'drehe die untere Fläche'],
+	['drehe die rechte Fläche', 'drehe die linke Fläche'],
+	['drehe die vordere Fläche', 'drehe die hintere Fläche']
+];
+var SCRAMBLE_NOOBSS = 'um 90° im Uhrzeigersinn, |um 90° gegen den Uhrzeigersinn, | um 180°';
+var SCROPT_TITLE = 'Scramble Optionen';
+var SCROPT_BTNALL = 'Voll';
+var SCROPT_BTNNONE = 'Zurücksetzen';
+var SCROPT_EMPTYALT = 'Bitte wählen Sie mindestens eine Option aus';
+var STATS_CFM_RESET = 'alle zeiten in dieser Sitzung zurück setzen?';
+var STATS_CFM_DELSS = 'Sitzung [%s] löschen?';
+var STATS_CFM_DELMUL = 'Anzahl der zu löschenden Einträge ab aktuellem Index?';
+var STATS_CFM_DELETE = 'diese Zeit löschen?';
+var STATS_COMMENT = 'Kommentar';
+var STATS_REVIEW = 'Überprüfen';
+var STATS_DATE = 'Datum';
+var STATS_SSSTAT = '1-Zeit Statistik';
+var STATS_SSRETRY = 'Erneut versuchen';
+var STATS_CURROUND = 'Statistiken der aktuellen Runde';
+var STATS_CURSESSION = 'Statistiken der aktuellen Sitzung';
+var STATS_CURSPLIT = 'Statistiken der Phase %d der aktuellen Sitzung';
+var STATS_EXPORTCSV = 'CSV exportieren';
+var STATS_SSMGR_TITLE = 'Sitzungs-Manager';
+var STATS_SSMGR_NAME = 'Name';
+var STATS_SSMGR_DETAIL = 'Sitzungs-Details';
+var STATS_SSMGR_OPS = 'Umbenennen|Erstellen|Aufteilen|Vereinigen|Löschen|Sortieren|Merge&Dedupe';
+var STATS_SSMGR_ORDER = 'Nach Scramble sortieren';
+var STATS_SSMGR_ODCFM = 'Alle Sitzungen nach Scramble sortieren?';
+var STATS_SSMGR_SORTCFM = '%d Zeit(en) werden neu angeordnet, bestätigen?';
+var STATS_ALERTMG = 'Alle Zeiten der Sitzung [%f] an das Ende von Sitzung [%t] anfügen?';
+var STATS_PROMPTSPL = 'Nummer des neuesten Zeit-Splits der Sitzung [%s]?';
+var STATS_ALERTSPL = 'Soll geteilt werden, oder mindestens eine Zeit übrig lassen';
+var STATS_AVG = 'Mittelwert';
+var STATS_SUM = 'Summe';
+var STATS_SOLVE = 'Versuch';
+var STATS_TIME = 'Zeit';
+var STATS_SESSION = 'Sitzung';
+var STATS_SESSION_NAME = 'Sitzungsnamen ändern';
+var STATS_SESSION_NAMEC = 'Name der neuen Sitzung';
+var STATS_STRING = 'bester|aktueller|schlechtester|generiert durch csTimer am %D.%M.%Y|Versuch/Total: %d|Single|Mittelwert von %mk|Durchschnitt von %mk|Durchschnitte: %v{ (σ = %sgm)}|Mittelwert: %v|Zeitenliste:|lösen von %s bis %e|Gesamtzeit: %d|target';
+var STATS_PREC = 'Genauigkeit des Histograms';
+var STATS_PREC_STR = 'automatisch|0.1s|0.2s|0.5s|1s|2s|5s|10s|20s|50s|100s';
+var STATS_TYPELEN = 'Liste %d Typ|Liste %d Länge|Durchschnitt|Mittelwert';
+var STATS_STATCLR = 'Leeren von Sitzungen zulassen';
+var STATS_ABSIDX = 'Absoluten Index im Statistik-Report anzeigen';
+var STATS_XSESSION_DATE = 'jedes Datum|letzten 24 Stunden|letzten 7 Tage|letzten 30 Tage|letzten 365 Tage';
+var STATS_XSESSION_NAME = 'jeder Name';
+var STATS_XSESSION_SCR = 'jeder Scramble';
+var STATS_XSESSION_CALC = 'Berechnen';
+var STATS_RSFORSS = 'Statistik anzeigen, wenn die Zeitnummer angeklickt wird';
+var PROPERTY_PRINTSCR = 'Scramble(s) in den Statistiken anzeigen';
+var PROPERTY_PRINTCOMM = 'Kommentare in den Statistiken anzeigen';
+var PROPERTY_PRINTDATE = 'Datum des Solves in den Statistiken anzeigen';
+var PROPERTY_SUMMARY = 'Zusammenfassung vor der Zeiten-Liste anzeigen';
+var PROPERTY_IMRENAME = 'Sitzung direkt nach der Erstellung umbenennen';
+var PROPERTY_SCR2SS = 'neue Sitzung erstellen, wenn Scramble-Typ gewechselt wird';
+var PROPERTY_SS2SCR = 'Scramble-Typ wiederherstellen wenn Sitzung gewechselt wird';
+var PROPERTY_SS2PHASES = 'Multi-Phase Timen wiederherstellen, wenn Sitzung gewechselt wird';
+var PROPERTY_STATINV = 'umgekehrte Zeitliste';
+var PROPERTY_STATSSUM = 'Summe in der Zeitliste anzeigen';
+var PROPERTY_STATTHRES = 'Zielzeit für das beste Ergebnis einer Session anzeigen';
+var PROPERTY_STATBPA = 'Bestmöglichen Durchschnitt (BPA) anzeigen';
+var PROPERTY_STATWPA = 'Schlechtesten möglichen Durchschnitt anzeigen (WPA)';
+var PROPERTY_STATAL = 'Statistische Indikatoren';
+var PROPERTY_STATALU = 'Angepasster statistischer Indikator';
+var PROPERTY_HLPBS = 'PBs hervorheben';
+var PROPERTY_HLPBS_STR = 'Dunkelorange wie WCA|Wie Link-Farbe|Fett|Ohne';
+var PROPERTY_DELMUL = 'Mehrfach-Löschung aktivieren';
+var PROPERTY_TOOLSFUNC = 'Ausgewählte Funktionen';
+var PROPERTY_TRIM = 'Anzahl der Versuche, die von der besseren Seite getrimmt werden';
+var PROPERTY_TRIMR = 'Anzahl der schlechtesten, entfernten Solves';
+var PROPERTY_TRIM_MED = 'Median';
+var PROPERTY_STKHEAD = 'Benutze die Stackmat Statusinformationen';
+var PROPERTY_TOOLPOS = 'Werkzeug-Panel Position';
+var PROPERTY_TOOLPOS_STR = 'Unten|Float|Oben';
+var PROPERTY_HIDEFULLSOL = 'Zeige die Lösungen schrittweise an';
+var PROPERTY_IMPPREV = 'Veraltete Daten importieren';
+var PROPERTY_AUTOEXP = 'Autoexport (alle 100 solves)';
+var PROPERTY_AUTOEXP_OPT = 'Nie|In Datei|Mit csTimer ID|Mit WCA Account|Mit Google Account|Alert Only';
+var PROPERTY_SCRASIZE = 'Automatische Scramble Größe';
+var MODULE_NAMES = {
+	"kernel": 'global',
+	"ui": 'Anzeige',
+	"color": 'Farbe',
+	"timer": 'Stoppuhr',
+	"scramble": 'Scramble',
+	"stats": 'Statistiken',
+	"tools": 'Werkzeuge',
+	"vrc": 'virtueller<br>Giiker'
+};
+var BGIMAGE_URL = 'Bitte Bild-URL eingeben';
+var BGIMAGE_INVALID = 'Ungültige URL';
+var BGIMAGE_OPACITY = 'Deckkraft des Hintergrundbilds';
+var BGIMAGE_IMAGE = 'Hintergrundbild';
+var BGIMAGE_IMAGE_STR = 'keine|manuell|CCT';
+var SHOW_AVG_LABEL = 'Durchschnitts-Label anzeigen';
+var SHOW_DIFF_LABEL = 'Differenzlabel anzeigen';
+var SHOW_DIFF_LABEL_STR = '-Grün +Rot|-Rot +Grün|Normal|Ohne';
+var USE_LOGOHINT = 'Hinweis-Meldungen im Logo';
+var TOOLS_SCRGEN = 'Scramble-Generator';
+var SCRGEN_NSCR = 'Anzahl der Scrambles';
+var SCRGEN_PRE = 'Präfix';
+var SCRGEN_GEN = 'Scrambles Generieren!';
+var VRCREPLAY_TITLE = 'Virtuelle Wiederholung';
+var VRCREPLAY_ORI = 'raw ori|automatische ori';
+var VRCREPLAY_SHARE = 'Link teilen';
+var GIIKER_CONNECT = 'Klicke zum Verbinden';
+var GIIKER_RESET = 'Zurücksetzen (als gelöst markieren)';
+var GIIKER_REQMACMSG = 'Bitte geben Sie die MAC-Adresse Ihres Smart-Geräts (xx:xx:xx:xx:xx:xx) ein. Die MAC-Adresse finden Sie unter chrome://bluetooth-internals/#devices. Alternativ können Sie die folgenden Einstellungen vornehmen, damit csTimer diese automatisch abrufen kann:\nChrome: Aktivieren Sie chrome://flags/#enable-experimental-web-platform-features\nBluefy: Aktivieren Sie "Enable BLE Advertisements" ("Aktiviere BLE Anzeigen")';
+var GIIKER_NOBLEMSG = 'Bluetooth-API ist nicht verfügbar. Stellen Sie sicher, dass die Seite über https aufgerufen wurde, überprüfen Sie, ob Bluetooth auf Ihrem Gerät aktiviert ist, und versuchen Sie, die Seite in Chrome mit der Einstellung chrome://flags/#enable-experimental-web-platform-features neu zu laden.';
+var PROPERTY_SHOWAD = 'Werbung anzeigen (wird nach erneutem Laden angewendet)';
+var PROPERTY_GIIORI = 'Cube-Ausrichtung';
+var LGHINT_INVALID = 'Ungültiger Wert!';
+var LGHINT_NETERR = 'Netzwerkfehler!';
+var LGHINT_SERVERR = 'Serverfehler!';
+var LGHINT_SUBMITED = 'Übertragen';
+var LGHINT_SSBEST = 'Beste/r %s der Sitzung';
+var LGHINT_SCRCOPY = 'Scramble kopiert';
+var LGHINT_LINKCOPY = 'Freigabelink wurde kopiert';
+var LGHINT_SOLVCOPY = 'Solve kopiert';
+var LGHINT_SORT0 = 'Bereits sortiert';
+var LGHINT_IMPORTED = '%d Sitzung(en) importiert';
+var LGHINT_IMPORT0 = 'Keine Sitzung importiert';
+var LGHINT_BTCONSUC = 'Bluetooth erfolgreich verbunden';
+var LGHINT_BTDISCON = 'Bluetooth-Verbindung getrennt';
+var LGHINT_BTNOTSUP = 'Der Smart-Cube wird nicht unterstützt';
+var LGHINT_BTINVMAC = 'Ungültige MAC-Adresse, es kann keine Verbindung zum Smart-Cube hergestellt werden';
+var LGHINT_AEXPABT = 'Automatischer Export abgebrochen';
+var LGHINT_AEXPSUC = 'Automatischer Export erfolgreich';
+var LGHINT_AEXPFAL = 'Automatischer Export fehlgeschlagen';
+var EASY_SCRAMBLE_HINT = 'Ändere die Länge, um die Lösungslänge nach oben zu begrenzen. Gebe 2 Ziffern ein um sowohl die untere (<= 8) als auch die obere Grenze festzulegen.';
+var EXPORT_INFO = 'Name|Email';
+var EXPORT_BTN = 'Check File List...|Import Data...|Create File...|Uploading Data...';
+var EXPORT_TIMEOUT = 'Timeout';
+var EXPORT_RELOGIN = 'Please re-login';
+var EXPORT_LOGINFIRST = 'Please login with WCA account in export panel first|Please login with Google account in export panel first';
+var STATS_FILTERPAT = 'Filter Pattern';
+var STATS_SOLVEHEAD = 'Solves No. %d|Comment for solve No. %d';
+var STATS_BROWSER = 'Your browser is not supported!';
+var STATS_STATALUS = 'Statistics Details';
+var TOOLS_RECONS_CASESSTAT = 'Cases Stats';
+var TOOLS_333ROUX = 'Roux S1 + S2';
+var TOOLS_PYRV = 'Pyraminx V';
+var TOOLS_PYRT = 'Pyraminx Top';
+var TOOLS_SKBL1 = 'Skewb Face';
+var TOOLS_333UDF = '3x3x3 General';
+var TOOLS_333KOC = '3x3x3 TwoPhase';
+var TOOLS_333PATS = '3x3x3 Pattern';
+var TOOLS_RECONS_SUB = 'step|cases|scatter';
+var STACKMAT_CONNECT = 'Stackmat Connect|Press OK to connect to Stackmat';
+var BT_CONNECT_TITLE = 'Bluetooth Connect|Bluetooth Timer';
+var BT_CONNECT_MSG = 'Press OK to connect to Bluetooth cube|Press OK to connect to Bluetooth timer';
+var STACKMAT_DBG = 'Stackmat Debug|Sample!|Device|unknown';
+var STACKMAT_DBG_FIELDS = 'status|noise|power|header|pad|running';
+var STACKMAT_DBG_VALS = 'on|off|yes|no';
+var STACKMAT_MIC = 'microphone';
+var GIIKER_DBG = 'Bluetooth Debug|Disconnect?';
+var GIIKER_RAWPRETTY = 'Raw|Pretty';
+var CONFIRM_RESETOPT = 'Are you sure to reset all options?';
+var CONFIRM_TRANSLATE = 'Press OK to redirect to crowdin for translating cstimer';
+var CONFIRM_COLORSCHEME = 'Change color scheme?';
+var LGHINT_UNSAFE = 'Your access to csTimer is unsafe. Press OK for safe access.';
+var LGHINT_COPYFAIL = 'Copy Failed';
+var LGHINT_USEDEFAULT = 'Use default value {0}';
+var LGHINT_POPUPBLOCK = 'Popup dialog blocked, reclick to use default';
+var VRC_KEYLAYOUT = 'select layout|Layout';
+var TOOLS_MTRNM_UI = 'BPM|Vol';
+var TOOLS_MTRNM_BTN = 'Start!|Stop!';
+var TOOLS_MTRNM_BEEPAT = 'Beep at';
+var TOOLS_BLDHELPER_SCR = 'Scrambler';
+var GSOLVER_SQ1 = 'Shape|Color';
+var GSOLVER_NOSOLNMOVES = 'no solution found in %d moves';
+  </script>
+  <link rel='stylesheet' type='text/css' href='css/style.css'>
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+  <script type="text/javascript" src="js/cstimer.js"></script>
+
+</head>
+<body>
+<div id="leftbar">
+  <div class="mybutton c1"><div><span></span><span class="icon">&#59796;</span></div></div>
+  <div class="mybutton c2"><div><span></span><span class="icon">&#59846;</span></div></div>
+  <div class="mybutton c3"><div><span></span><span class="icon">&#59648;</span></div></div>
+  <div id="logo" class="mybutton"><div><span>csTimer SQ0</span></div></div>
+  <div class="mybutton c4"><div><span></span><span class="icon">&#59835;</span></div></div>
+  <div class="mybutton c5"><div><span></span><span class="icon">&#59710;</span></div></div>
+  <div class="mybutton c6"><div><span></span><span class="icon">&#59795;</span></div></div>
+</div>
+<div id="gray"></div>
+<div><img id="bgImage"></div>
+<div id="about" style="display:none;">
+<h1>csTimer Version Unspecified - Professioneller Speedcubing/Training Timer</h1>
+<p>Language: <select onchange="javascript:location.href=this.value;"><option value="#">&#127760;</option><option value="?lang=en-us">English</option>
+<option value="?lang=ar-sa">العربية</option>
+<option value="?lang=bn-bd">বাংলা</option>
+<option value="?lang=ca-es">Català</option>
+<option value="?lang=cs-cz">Čeština</option>
+<option value="?lang=da-dk">Dansk</option>
+<option value="?lang=de-de">Deutsch</option>
+<option value="?lang=el-gr">Ελληνικά</option>
+<option value="?lang=es-es">Español</option>
+<option value="?lang=fa-ir">فارسی</option>
+<option value="?lang=fi-fi">Suomi</option>
+<option value="?lang=fr-fr">Français</option>
+<option value="?lang=he-il">עברית</option>
+<option value="?lang=hi-in">हिन्दी</option>
+<option value="?lang=hr-hr">Hrvatski</option>
+<option value="?lang=hu-hu">Magyar</option>
+<option value="?lang=it-it">Italiano</option>
+<option value="?lang=ja-jp">日本語</option>
+<option value="?lang=ko-kr">한국어</option>
+<option value="?lang=lv-lv">Latviešu</option>
+<option value="?lang=nl-nl">Nederlands</option>
+<option value="?lang=no-no">Norsk</option>
+<option value="?lang=pl-pl">Polski</option>
+<option value="?lang=pt-pt">Português</option>
+<option value="?lang=ro-ro">Română</option>
+<option value="?lang=ru-ru">Русский</option>
+<option value="?lang=sk-sk">Slovenčina</option>
+<option value="?lang=sl-si">Slovenski</option>
+<option value="?lang=sr-sp">Српски</option>
+<option value="?lang=sv-se">Svenska</option>
+<option value="?lang=tr-tr">Türkçe</option>
+<option value="?lang=uk-ua">Українська</option>
+<option value="?lang=vi-vn">Tiếng Việt</option>
+<option value="?lang=zh-cn">简体中文</option>
+<option value="?lang=zh-tw">繁體中文</option>
+<option value="https://crowdin.com/project/cstimer">Help translation</option></select></p>
+<h2>Einführung</h2>
+<p>csTimer ist ein professionelles Timingprogramm für Rubik's cube Speedsolver, es enthält:</p>
+<ul>
+<li>Eine große Anzahl an scramble Algorithmen, einschließlich <strong>aller offizieller WCA Events</strong>, verschiedener Rätsel, <strong>Übungs Scrambles</strong> für spezielle Unterschritte (z.B. <strong>F2L, OLL, PLL, ZBLL</strong>, außerdem kann es Fälle filtern), usw</li>
+<li>Viele Statistikfunktionen, es unterstützt <strong>Zeitschaltuhren</strong>; <strong>beliebig viele Sitzungen</strong>, Sitzungen teilen/zusammenfügen, usw.</li>
+<li>Verschiedene Lösungen, wie <strong>Cross, Xcross, 2x2x2 face, Skewb Face, SQ1 shape</strong>, um diese Unterschritte zu erlernen oder zu trainieren.</li>
+<li>Andere Hilfswerkzeuge wie Scramble-Bilder, 8-Sekunden Inspektions (Stimmen-) Alarm, Metronom-, Stapel-Scramble Generator, usw.</li>
+<li>Backup-Funktion, um das Verlieren von Daten zu vermeiden, können sie Backups in ihren lokalen Dateien, auf den Servern von csTimer oder in den Google-Speichern speichern.</li>
+</ul>
+<p>csTimer unterstützt die meisten modernen Desktop-Browser, auf dem Handy und Tablet-PC. Sie können csTimer zu Ihrem Startbildschirm hinzufügen, wodurch es als normale App fungiert.</p>
+<p>csTimer nutzt den Browser-Cache, der den Traffic nur dann verbraucht, wenn Sie ihn zum ersten Mal öffnen. Danach kann csTimer ohne Netzwerkverbindung funktionieren (außer Funktionen wie Sicherungen)</p>
+<h3>Copyright</h3>
+<p>csTimer ist eine Open-Source-Software, die dem GPLv3 folgt. Wenn du Vorschläge oder Kommentare zu csTimer hast, sende es bitte <a class="click" href="https://github.com/cs0x7f/cstimer/issues" title="">hier</a></p>
+<p>Geschrieben von: <a href="mailto:cs0x7f@gmail.com"> Shuang Chen (cs0x7f@gmail.com) </a></p>
+<p>UI erstellt von: <a href="mailto:liebe7@126.com">Yue Zhang (liebe7@126.com)</a></p>
+<h2>Basicfunktionen</h2>
+<ul>
+<li><strong>Starten des Timers</strong> Halte die Leertaste (oder die linke und die rechte Strg-Taste oder den Bildschirm auf Mobilgeräten) gedrückt und warten Sie bis der Timer grün wird. Der Timer beginnt, sobald man die Tasten oder den Bildschirm loslässt. Zum Stoppen des Timers und Aufzeichnen der Zeit eine beliebige Taste drücken.</li>
+<li><strong>UI-Beschreibung</strong> - Es gibt 6 Tasten in der Nähe des Logos von csTimer: Optionen, exportieren, Scramble, Zeitliste, Spenden, Werkzeuge. Klicken Sie auf <strong>Scramble</strong>, <strong>Zeitliste</strong> oder <strong>Werkzeuge</strong> um das entsprechende Funktionsfenster zu öffnen.</li>
+<li><strong>Scramble Panel</strong> - Im Scramble Panel kannst du den Scramble-Typ wählen, setze Länge und Case Filter fest (falls verfügbar), zeige den vorherigen Scramble oder generiere den nächsten Scramble.</li>
+<li><strong>Zeitliste</strong> - Im Zeitlistenfenster können Sie den Sitzungsmanager öffnen, indem sie auf "Sitzungen" klicken. Hier können Sie durch die drei Punkte Rechts Sitzungen wählen, hinzufügen oder löschen. Hier können sie auch die aktuellen single/averages, die besten single/averages und die volle Zeitliste einsehen.</li>
+<li><strong>Werkzeuge-Panel</strong> - Im Werkzeugfenster können sie spezielle Hilfsfunktionen wie Scramble-Bilder, Scramble Generatoren, Solver und viele andere Arten von Statistiken auswählen.</li>
+</ul>
+<h2>Tastenkombinationen</h2>
+<table class="table" style="display: inline-block;">
+<tr><th>Taste(n)</th><td>Funktion</td></tr>
+<tr><th>Alt + 1</th><td>Scramble-Art zu Square-1</td></tr>
+<tr><th>Alt + 2 ~ 7</th><td>Scramble-Art zu 2x2x2~7x7x7</td></tr>
+<tr><th>Alt + p/m/c/s/f</th><td>Scramble-Art zu Pyraminx/Megaminx/Clock/Skweb/FTO</td></tr>
+<tr><th>Alt + i</th><td>Scramble-Art zu Eingabe</td></tr>
+<tr><th>Alt + d</th><td>Entfernt alle Solves aus der aktuellen Sitzung</td></tr>
+<tr><th>Ctrl/Alt + z</th><td>Entfernt den letzten Solve</td></tr>
+<tr><th>Alt + nach oben/unten</th><td>Zur nächsten/vorherigen Sitzung</td></tr>
+<tr><th>Alt + links/rechts</th><td>Vorheriges/Nächstes Scramble anzeigen</td></tr>
+<tr><th>Ctrl + 1/2/3</th><td>Der letzte Solve ist OK/+2/DNF</td></tr>
+<tr><th>Ctrl + Alt + t/i/s/v/g/q/b/l</th><td>Zeiten mit Timer/Tastatur/Stackmat/virtuellem Cube/Bluetooth Cube/qcube/Bluetooth Timer/last layer eingeben</td></tr>
+</table>
+
+<table class="table" style="display: inline-block;">
+<tr><th>Geste</th><td>Funktion</td></tr>
+<tr><th>Nach oben links</th><td>Der letzte Solve ist ein DNF</td></tr>
+<tr><th>Nach oben</th><td>Der letzte Solve ist +2</td></tr>
+<tr><th>Nach oben rechts</th><td>Der letzte Solve ist OK</td></tr>
+<tr><th>Nach links</th><td>Letztes Scramble</td></tr>
+<tr><th>Nach rechts</th><td>Nächstes Scramble</td></tr>
+<tr><th>Nach unten links</th><td>Kommentar zum letzten Solve hinzufügen</td></tr>
+<tr><th>Nach unten</th><td>Entferne den letzten Solve</td></tr>
+<tr><th>Nach unten rechts</th><td>Überprüfe den letzten Solve</td></tr>
+</table>
+
+<table class="table" id="vrckey" style="display: inline-block;">
+<tr><th colspan=10>Virtuelle Cube Key Map</th></tr>
+</table>
+
+<h2>Optionsdetails</h2>
+<ul>
+<li><strong data="opt_ahide">Alle Elemente während des Timens verstecken</strong>. Logo und alle Panele beim Timing ausblenden.</li>
+<li><strong data="opt_useMilli">Millisekunden benutzen</strong>. Zeigt die Millisekunden, unabhängig davon ob sie aktiviert ist, an. Die Timinggenauigkeit von csTimer beträgt 1 Millisekunde.</li>
+<li><strong data="opt_timeFormat">Zeitformat</strong>. Zeitformat zum Anzeigen.</li>
+<li><strong data="opt_atexpa">Autoexport (alle 100 solves)</strong>. Falls angekreuzt wird der csTimer automatisch nach 100 Solves die Solves zum eigens ausgewählten Ort (Lokale Datei, csTimer Server, Google Speicher) exportieren.</li>
+<li><strong data="opt_expp">Veraltete Daten importieren</strong>. Sollten Sie mehrere Sicherungen hochgeladen haben, können Sie eines der 10 neuesten Sicherungen importieren. Sollten Sie aus Versehen eine leere Sicherung hochgeladen haben, hilft Ihnen diese Option beim Abrufen der Lösungen.</li>
+<li><strong data="opt_useLogo">Hinweis-Meldungen im Logo</strong>. csTimers Logo wird Ihnen als eine Informationsanzeige dienen, welche Ihnen eine Vielzahl von Informationen ausgibt, die Sie interessieren, zB. wie bricht man seinen persönlichen Rekord.</li>
+<li><strong data="opt_showAvg">Durchschnitts-Label anzeigen</strong>. Es werden Ihnen zwei Informationen unter dem Haupt-Timer ausgegeben, die aktuellen Durchschnittswerte, ao5 und ao12 im Normalfall.</li>
+<li><strong data="opt_zoom">Vergrößerung</strong>. Sie können mit dieser Option die Größen aller Elemente anpassen.</li>
+<li><strong data="opt_font">Timer-Schriftart wählen</strong>. Schriftart des Haupt-Timers.</li>
+<li><strong data="opt_uidesign">Design der Benutzeroberfläche</strong>. Sie können das UI-Design auf material-ähnlich wechseln, oder die Schatten verstecken.</li>
+<li><strong data="opt_view">Stil der Benutzeroberfläche</strong>. Wechseln Sie zwischen der Desktop- und der mobilen Ansicht.</li>
+<li><strong data="opt_wndScr">Scramble-Panel Anzeige-Stil</strong>. Scramble-Panel in den Hintergrund einbetten.</li>
+<li><strong data="opt_wndStat">Statistik-Panel Anzeige-Stil</strong>. Betten sie die Listenzeiten in den Hintergrund ein.</li>
+<li><strong data="opt_wndTool">Werkzeug-Panel Anzeige-Stil</strong>. Werkzeug-Panel in den Hintergrund einbetten.</li>
+<li><strong data="opt_bgImgO">Deckkraft des Hintergrundbilds</strong>. Deckkraft des Hintergrundbilds.</li>
+<li><strong data="opt_bgImgS">Hintergrundbild</strong>. Sie können Ihr eigenes Bild als Hintergrundbild auswählen. Aufgrund der Sicherheitsbeschränkung des Browsers sind jedoch nur http-Urls verfügbar.</li>
+<li><strong data="opt_timerSize">Timer-Größe</strong>. Legen Sie die Größe des Haupt-Timers fest.</li>
+<li><strong data="opt_smallADP">kleine Schrift nach dem Komma benutzen</strong>. Verwenden sie eine kleinere Schriftgröße nach dem Dezimalpunkt im Haupt-Timer.</li>
+<li><strong data="opt_color">Farbschema wählen</strong>. Farbschema für csTimer auswählen Auf das csTimer-Logo klicken, um weitere Farbschemata anzuzeigen.</li>
+<li><strong data="opt_useMouse">Maus-Timer verwenden</strong>. Starten Sie den Timer mit der Maus oder der Tastatur.</li>
+<li><strong data="opt_useIns">WCA-Inspektion benutzen</strong>. Aktiviere einen WCA Inspektor, welcher ein 15 sec Countdown ist. Es werden automatisch +2 sec/DNF-Strafen aktiviert, wenn sie mehr als 15 sekunden Inspizieren.</li>
+<li><strong data="opt_voiceIns">Sprachansage für WCA-Inspektion</strong>. Hinweis nach 8s/12s Inspektionszeit, ähnlich wie bei einem WCA-Wettbewerb</li>
+<li><strong data="opt_voiceVol">Sprachlautstärke</strong>. Lautstärke des obigen Hinweises</li>
+<li><strong data="opt_input">Zeiten eintragen mit</strong>. csTimer unterstützt verschiedene Wege, Solves hinzuzfügen, darunter, neben Tastaturgesteuerter Messung: manuelles Eintragen, automatische Messung mit stackmat-Timer, Bluetooth-Smart-Cubes oder virtueller Würfel</li>
+<li><strong data="opt_intUN">Einheit bei der Eingabe einer Zahl</strong>. Eingabe einer Dreistelligen Zahl in Sekunden, Centisekunden oder Millisekunden?</li>
+<li><strong data="opt_timeU">Timer-Update ist</strong>. Wie der Timer beim Stoppen aktualisiert wird.</li>
+<li><strong data="opt_preTime">wie lange die Leertaste drücken (Sekunde(n))</strong>. Wie lange die Leertaste gedückt werden muss bevor der Timer grün wird.</li>
+<li><strong data="opt_phases">Multi-Phase</strong>. Anzahl der Phasen, die beim Stoppen durch einen Tastendruck getrennt werden können.</li>
+<li><strong data="opt_stkHead">Benutze die Stackmat Statusinformationen</strong>. Stackmat meldet seinen Status, z.B. ob der Bereich links oder rechts berührt wird, sodass diese Informationen verwendet werden können. Es können jedoch Datenfehler auftreten und unerwartetes Verhalten verursachen.</li>
+<li><strong data="opt_scrSize">Scramble-Größe</strong>. Größe des Scramble-Textes</li>
+<li><strong data="opt_scrASize">Automatische Scramble Größe</strong>. Die Größe des Scramble-Textes wird automatisch an die Länge angepasst, was mit der vorigen Option kompatibel ist.</li>
+<li><strong data="opt_scrMono">Monospace-Scramble</strong>. Monospace-Schrift für den Scramble-Text verwenden</li>
+<li><strong data="opt_scrLim">Die Höhe des Scramble-Bereichs begrenzen</strong>. Wenn der Scramble-Bereich zu groß wird, erscheint eine Scrollbar um eine weitere Vergrößerung zu vermeiden.</li>
+<li><strong data="opt_scrAlign">Ausrichtung des Scramble-Bereichs</strong>. Ausrichtung des gesamten Scramble-Bereiches, inklusive Scamble-Typ-Auswahl</li>
+<li><strong data="opt_preScr">pre-scramble</strong>. Moves vor dem eigentlichen Scramble, welche für den virtuellen Cube und Scramble-Bilder verwendet werden</li>
+<li><strong data="opt_scrNeut">Farbneutral</strong>. Wenn aktiviert, wird die Positions-/first-layer-Farbe einiger Trainings-Scrambls zufällig sein.</li>
+<li><strong data="opt_scrEqPr">Wahrscheinlichkeiten für Training-Scrambles</strong>. For training scrambles, the probability of each case can be set to: follow the probability of the actual solving process; or let all cases appear with equal probability; or let all cases appear randomly in sequence (that is, to ensure that all N cases appear at least once in the next 2 N scrambles).</li>
+<li><strong data="opt_scrFast">schnellen Scramble für 4x4x4 verwenden (inoffiziell)</strong>. Offizielle WCA 4x4x4-Scrambles benötigen große Mengen an Rechenleistung, wählen Sie diese Option um stattdessen zufällig generierte Scrambles zu verwenden</li>
+<li><strong data="opt_scrKeyM">Schlüssel-Züge im Scramble hervorheben</strong>. Markiere einen entscheidenden Move in dem Scramble, z. B. den Schritt, der die quadratische Form in SQ1-Scrambles zerstört</li>
+<li><strong data="opt_scrClk">Aktion beim klicken des scrambles</strong>. Verhalten beim anklicken des Scrambles, kopieren oder neu generieren</li>
+<li><strong data="opt_trim">Anzahl der Versuche, die von der besseren Seite getrimmt werden</strong>. Anzahl der besten und schlechtesten Zeiten die bei Durchschnitten ignoriert werden</li>
+<li><strong data="opt_statsum">Zusammenfassung vor der Zeiten-Liste anzeigen</strong>. Statistiken vor Zeiten anzeigen</li>
+<li><strong data="opt_statthres">Zielzeit für das beste Ergebnis einer Session anzeigen</strong>. In der Statistik-Tabelle wird die Zeit angezeigt, die benötigt wird, um im nächsten Solve eine neue persönliche Bestzeit zu erreichen. "N/A" bedeutet, das im nächsten Solve keine neue PB erreicht werden kann, "&#8734;" bedeutet, dass jede Zeit außer einem DNF zu einer neuen PB führt.</li>
+<li><strong data="opt_printScr">Scramble(s) in den Statistiken anzeigen</strong>. Scramble im runden Statistikdialog anzeigen.</li>
+<li><strong data="opt_printDate">Datum des Solves in den Statistiken anzeigen</strong>. Datum im runden Statistikdialog anzeigen.</li>
+<li><strong data="opt_imrename">Sitzung direkt nach der Erstellung umbenennen</strong>. Sitzung nach dem Erstellen sofort umbenennen.</li>
+<li><strong data="opt_scr2ss">neue Sitzung erstellen, wenn Scramble-Typ gewechselt wird</strong>. Beim wechseln des Scramble-Typs eine neue Sitzung erstellen.</li>
+<li><strong data="opt_statinv">umgekehrte Zeitliste</strong>. Zeitenliste umkehren, sodass die neusten Zeiten am Ende der Liste stehen</li>
+<li><strong data="opt_statclr">Leeren von Sitzungen zulassen</strong>. Wenn deaktiviert, wird ein "+"-Buttons (zum Erstellen einer Sitzung) anstelle des "X"-Buttons neben der Sitzungsauswahl angezeigt. So wird bei einem Klick eine neue Sitzung erstellt, anstatt die gesamte Sitzung zurückzusetzen.</li>
+<li><strong data="opt_absidx">Absoluten Index im Statistik-Report anzeigen</strong>. Zeige den absoluten Index in einer Session anstelle der Zahl von 1 bis zur gesamten Anzahl an Solves (z. B. 1/2/3 for mo3) in runden Statistiken.</li>
+<li><strong data="opt_rsfor1s">Statistik anzeigen, wenn die Zeitnummer angeklickt wird</strong>. Bei Klick auf die erste Zeile in der Zeitenliste, wird eine runde Statistik für einen einzlenen Solve angezeigt.</li>
+<li><strong data="opt_statal">Statistische Indikatoren</strong>. statistische Anzeige für die Statistik-Tabelle, wenn Anpassungen für aoX und moX zur Verfügung stehen</li>
+<li><strong data="opt_delmul">Mehrfach-Löschung aktivieren</strong>. Möglichkeit zum Löschen mehrerer Solves beginnend von einem ausgewählten Solve (der ausgewählte Solve ist der älteste zu löschende Solve)</li>
+<li><strong data="opt_disPrec">Genauigkeit des Histograms</strong>. Zeitintervall für das Zeitverteilungswerkzeug.</li>
+<li><strong data="opt_solSpl">Zeige die Lösungen schrittweise an</strong>. Wenn ausgewählt, wird nur die Länge der Lösung eines Solvers angezeigt und die Lösung kann Zug für Zug angezeigt werden. Ansonsten wird die gesamte Lösung angezeigt.</li>
+<li><strong data="opt_imgSize">Scramble-Bild Größe</strong>. Setzt die Größe der Scramble-Abbildung.</li>
+<li><strong data="opt_NTools">Anzahl der Werkzeuge</strong>. csTimer ist in der Lage, bis zu 4 Werkzeuge gleichzeitig zu zeigen.</li>
+<li><strong data="opt_useKSC">Tastenkombinationen benutzen</strong>. Tastenkombinationen verwenden, um den Scramble-Typ zu wechseln, das nächste Sramble zu generieren und zwischen verschiedenen Sessions zu wechseln. Für weitere Details auf das csTimer-Logo klicken.</li>
+<li><strong data="opt_useGES">Gestensteuerung benutzen</strong>. Gesten (Wischen in verschiedene Richtungen) zum Auswählen von OK/+2/DNF, dem Hinzufügen von Kommentaren, dem Generieren des nächsten Scrambles und weiterem verwenden. Auch auf Geräten ohne Touchscreen, wenn der Maus-Timer aktiviert ist. ​</li>
+<li><strong data="opt_vrcSpeed">VRC Grundgeschwindigkeit (TPS)</strong>. Basisgeschwindigkeit des virtuellen Cubes; die Geschwindigkeit wird bei mehreren nachzuholenden Zügen erhöht</li>
+<li><strong data="opt_vrcMP">Multi-Phase</strong>. Automatische Mehrphasen-Aufteilung für virtuelle und Bluetooth-Cubes.</li>
+<li><strong data="opt_giiMode">Bluetooth Würfel-Modus</strong>. Verwendung eines Smart Cubes: Im normalen Modus muss der Cube manuell nach dem vorgegebenen Scramble gescrambelt werden; im Trainingsmodus wird der Cube nach Drücken der Leertaste (oder dem Berühren des Bildschirms bei Touchscreens) direkt in den gescrambelten Zustand versetzt. Der virtuelle Cube muss im Gegensatz zu physischen Cubes teilweise gelöst sein (abhängig vom Scramble, z. B. wird PLL während OLL-Trainings nicht überprüft). Im fortlaufenden Trainingsmodus, als Erweiterung des normalen Trainingsmodus, wird nach dem Lösen des virtuellen Cubes direkt der nächste Solve begonnen. Sie können auch ESC drücken (oder auf einem Touchscreen den Bildschirm für zwei Sekunden berühren), um den Solve zu beenden.</li>
+<li><strong data="opt_giiVRC">Virtuellen Giiker Cube zeigen</strong>. Zeigt einen virtuellen Cube im Haupt-Timer während der Verbindung zu einem Bluetooth-Cube an.</li>
+<li><strong data="opt_giiSD">Ende des Scrambles durch Warten anzeigen</strong>. Bei Bluetooth-Cubes kann csTimer nicht wissen, ob ein Move zum Schrambling oder zum Lösen gehört</li>
+<li><strong data="opt_giiSK">Ende des Scrambles mit Leertaste anzeigen</strong>. Beim Drücken der Leertaste wird der Bluetooth-Cube als gescrambelt markiert, alle folgenden Züge starten den Timer.</li>
+<li><strong data="opt_giiSM">Ende des Scrambles anzeigen mit</strong>. Verwende bestimmte Zug-Sequenzen, um den Bluetooth-cube als gescrambelt zu markieren.</li>
+<li><strong data="opt_giiBS">Beep am Ende des Scrambles</strong>. Nach Abschluss des Scramblens piepen</li>
+<li><strong data="opt_giiRST">Giiker Cube bei Verbindung zurück setzen</strong>. Beim Verbinden eines Bluetooth-Cubes wird csTimer erkennen, ob dieser gelöst ist. Wenn nicht, gibt es entweder Hardware-Probleme oder der Würfel ist wirklich ungelöst.</li>
+<li><strong data="opt_giiAED">Automatische Hardware-Fehler-Erkennung</strong>. Einige Bluetooth-Würfel verlieren einige Schritte aufgrund von Hardware-Fehlern, csTimer wird versuchen, solche Fälle zu erkennen.</li>
+</ul>
+<h2>Werkzeug-Details</h2>
+<ul>
+<li><strong data="tool_scrgen">Scramble-Generator</strong>. Mit diesem Werkzeug können bis zu 999 Scrambles mit einem Klick generiert werden.</li>
+<li><strong data="tool_cfm">Zeit bestätigen</strong>. Werkzeug, um den aktuellen Solve mit zugehörigem Kommentar, Scramble, Datum und, falls verfügbar, Rekonstruktionsmöglichkeit anzuzeigen (gleicher Dialog wie beim Anklicken eines Solves).</li>
+<li><strong data="tool_hugestats">sitzungsübergreifende Statistiken</strong>. Mit diesem Werkzeug können sitzungsübergreifende Statistiken erstellt werden.</li>
+<li><strong data="tool_stats">Statistiken</strong>. Statistik-Tabelle, ähnlich zu der Tabelle in der Zeitenliste.</li>
+<li><strong data="tool_distribution">Zeitverteilung</strong>. Zeitverteilungs- und Kontinuitätsanalyse, &lt;X Y/Z bedeutet, dass es insgesamt Z Solves unter X Sekunden gibt, und alle der letzten Y Solves in der Session unter X Sekunden sind.</li>
+<li><strong data="tool_trend">Zeit-Trend</strong>. Zeigt eine Trendkurve aller Solves in der aktuellen Sitzung an.</li>
+<li><strong data="tool_dlystat">Tägliche Statistik</strong>. Zählt die Anzahl der Solves pro Tag/Woche/Monat/Jahr.</li>
+<li><strong data="tool_image">Scramble zeichnen</strong>. Scramble-Abbildung zur Überprüfung des korrekten Scrambles, alle WCA-Puzzles werden unterstützt</li>
+<li><strong data="tool_roux1">Löser &gt; Roux ersten Block lösen</strong>. Roux-1. Schritt-Löser, der einen 1x2x3 Block löst.</li>
+<li><strong data="tool_eoline">Löser &gt; EOLine Lösen</strong>. EO-Line-Löser, der die Ausrichtung aller 12 Kanten und die Positionen der DF- und DB-Kanten löst.</li>
+<li><strong data="tool_cross">Löser &gt; Kreuz lösen</strong>. Kreuz-Löser, der die DF-, DL-,DR und DB-Kante löst.</li>
+<li><strong data="tool_222face">Löser &gt; 2x2x2 Würfel</strong>. 2x2x2-Seiten-Löser, der eine Seite von einem 2x2x2-Würfel löst.</li>
+<li><strong data="tool_333cf">Löser &gt; Cross + F2L</strong>. Cross- und F2L-Solver, der Cross und 4 F2Ls mit Computersuche löst, so dass die Lösung weit von menschlichen Lösungen entfernt sein kann.</li>
+<li><strong data="tool_333roux">Löser &gt; Roux S1 + S2</strong>. Roux-1. und 2. Schritt-Löser, der zuerst einen 1x2x3-Block auf der linken Seite und dann einen weiteren 1x2x3-Block auf der rechten Seite mit R-, M, r- und U-Zügen löst.</li>
+<li><strong data="tool_333petrus">Löser &gt; 2x2x2 + 2x2x3</strong>. Petrus-1. und 2. Schritt-Löser, der zuerst einen 2x2x2-Block auf der linken Seiten löst und diesen dann zu einem 2x2x3-Block auf der linken Seite erweitert.</li>
+<li><strong data="tool_333zz">Löser &gt; EOLine + ZZF2L</strong>. EO-Line und ZZ-F2L-Löser, der zuerst die EO-Line, dann den linken 1x2x3-Block oder den rechten 1x2x3-Block löst und anschließend den anderen 1x2x3-Block löst.</li>
+<li><strong data="tool_sq1cs">Löser &gt; SQ1 S1 + S2</strong>. SQ1-1. und 2. Schritt-Löser, der zuerst die Form des SQ1 löst und dann die U- und D-Teile trennt.</li>
+<li><strong data="tool_pyrv">Löser &gt; Pyraminx V</strong>. Pyraminx-V-Löser, der drei Ecken und zwei Kanten löst, um V-Muster zu erzeugen.</li>
+<li><strong data="tool_skbl1">Löser &gt; Skewb Face</strong>. Skewb-1-Seite-Löser, der eine Ebene des Skewb's, also 1 Mitte und 4 benachbarte Ecken löst.</li>
+<li><strong data="tool_giikerutil">Giiker Cube</strong>. Zusatzwerkzeug für Bluetooth-Würfel, das den aktuellen Zustand, die Akkuladung, die Echtzeit-Rekonstruktion usw. anzeigen kann.</li>
+<li><strong data="tool_mtrnm">Metronom</strong>. Metronom: Piept in einem bestimmten Takt und/oder zu einer bestimmten Zeit nach dem Starten des Solves.</li>
+<li><strong data="tool_syncseed">Gemeinsamen Scramble</strong>. Benutze die gleichen Scrambles mit Freunden, indem gemeinsame "Seeds" verwendet werden.</li>
+<li><strong data="tool_stackmatutil">stackmat</strong>. Zusatzwerkzeug für Stackmat, das den Status, den Akkustand, den Geräuschpegel des Signals usw. anzeigen kann.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a class="click" href="https://cubingchina.com/" title="">Cubing China</a></li>
+<li><a class="click" href="/new/" title="">csTimer Beta Version</a></li>
+<li><a class="click" href="/src/" title="">csTimer Beta Version mit unkomprimierten Dateien</a></li>
+<li><a class="click" href="https://github.com/cs0x7f/cstimer" title="">csTimer-Quellcode</a></li>
+<li><a class="click" href="/2019.12.24/" title="">csTimer version 2019.12.24</a></li>
+<li><a class="click" href="/2018.11.05/" title="">csTimer version 2018.11.05</a></li>
+<li><a class="click" href="/2015.12.12/" title="">csTimer version 2015.12.12</a></li>
+<li><a class="click" href="/2012.03.15/" title="">csTimer version 2012.03.15</a></li>
+<li><a class="click" href="/2012.02.29/" title="">csTimer version 2012.02.29</a></li>
+</ul>
+<h2>Farbschemen</h2>
+<ul style="font-family: monospace; padding-left:0;">
+<li><a class="click" href="#000#efc#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#fff#000#555#888#aaa#000#aaa"></a></li>
+<li><a class="click" href="#9aa#023#034#b80#28d#678#034"></a></li>
+<li><a class="click" href="#fff#000#000#000#fff#fff#000"></a></li>
+<li><a class="click" href="#000#fff#ccc#ddd#555#fff#888"></a></li>
+<li><a class="click" href="#000#ffe#ff9#ff0#00f#fa0#000"></a></li>
+<li><a class="click" href="#fff#600#668#408#ccf#0ff#000"></a></li>
+<li><a class="click" href="#678#ffe#eed#ffe#28d#678#eed"></a></li>
+<li><a class="click" href="#fff#227#9c3#563#580#dad#000"></a></li>
+<li><a class="click" href="#000#0ff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#af0#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#cff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#fd8#fb6#fa5#734#000#fb6"></a></li>
+<li><a class="click" href="#000#fff#fff#fff#00f#ff0#000"></a></li>
+<li><a class="click" href="#0f0#000#333#666#ccc#0f0#333"></a></li>
+<li><a class="click" href="#0ff#000#000#000#0ff#0ff#000"></a></li>
+<li><a class="click" href="#555#bba#ddc#edc#750#761#ddc"></a></li>
+<li><a class="click" href="#99a#203#304#70b#82d#508#204"></a></li>
+<li><a class="click" href="#e80#111#517#406#fff#fff#111"></a></li>
+<li><a class="click" href="#fc4#023#034#c32#28d#000#034"></a></li>
+<li><a class="click" href="#fff#000#444#e31#fe4#18f#fff"></a></li>
+<li><a class="click" href="#fff#09d#06a#f70#fff#fff#000"></a></li>
+<li><a class="click" href="#fff#69c#235#47b#fff#fff#124"></a></li>
+<li><a class="click" href="#fff#922#374#922#000#000#eb4"></a></li>
+<li><a class="click" href="#19b#bff#cff#aef#3ce#19b#cff"></a></li>
+<li><a class="click" href="#fff#000#000#666#fff#fff#000"></a></li>
+<li><a class="click" href="#9aa#023#034#157#169#678#034"></a></li>
+<li><a class="click" href="#584#cba#ddc#edc#750#761#edc"></a></li>
+<li><a class="click" href="#888#000#000#333#ccc#7d4#000"></a></li>
+<li><a class="click" href="#b00#000#000#000#c00#c00#000"></a></li>
+</ul>
+<div class="donate helptable" style="line-height:1.5em;">
+<h2>mit csTimer kompatible Hardware</h2>
+<p>Neben der Tastatur unterstützt csTimer auch Bluetooth Smart-Cubes und Smart-Timers zum Stoppen von Zeiten.</p>
+<p>Bei der Nutzung eines Smart-Cubes zeichnet csTimer die detaillierte Lösung jedes Solves auf und stellt erweiterte Statistiken und praktische Funktionen wie beispielsweise automatische CFOP-Einteilung bereit</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0CGDHVJBL?tag=cstimer-20#" title="">Gan 12 ui FreePlay</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B083TW9WFT?tag=cstimer-20#" title="">Gan Halo Bluetooth Timer</a></li>
+</ul>
+<h2>Empfohlene Produkte</h2>
+<p>Hier sind einige professionelle Würfel und Zubehör</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0182KR2LO?tag=cstimer-20#" title="">G5 Stackmat</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B086PNKX2P?tag=cstimer-20#" title="">Gan 356 M</a></li>
+</ul>
+<h2>Direkt spenden</h2>
+<p>Danke für deinen Wunsch, csTimer zu unterstützen! Deine Spende wird verwendet werden, um Entwicklungs- und Instandhaltungskosten zu decken.</p>
+<p>Wenn du uns über PayPal unterstützen willst, klicke den folgenden Knopf oder gehe auf <a class="click" href="https://www.paypal.me/cs0x7f" title="">PayPal.me</a>.</p>
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="NW25HME3QUEZY">
+<input type="image" src="data:image/gif;base64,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" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+</form>
+<p>Du kannst uns auch auf Alipay unterstützen, scanne dazu den Code ein oder sende deine Spende an cs0x7f@gmail.com</p>
+<p><img style="display:inline-block; width:10em; height:10em;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAIAAAAABMCaAAABoklEQVR42u3aUY6DMAwFQO5/6e0JViq1XwjO5LOqIAxSHJ5z/RnlcSGACHEk4hUY/974i/9/83vlXl3PBREixPmIpYX25oNVrl95GV3PBREixLMQ05OuXD9RoG5fByJEiBCfnDREiBAhDkashAulTTJEiBAhbhJAJIKM41IciBAhLkOMNHQ2+P313T6IECEuQ9z60FBTcYjMDSJEiCMRKx//K4tMYvNcOkwAESLEoxBXNukTwW1XKAsRIsRzEZ9CqUAkClQpxYEIEeIYxApo1+b2qeK2xRcLRIgQH0dMLPaVSVeg080piBAhzkdMB59dQWn6BTxWnSFChLgtYrqAlCYdPmwVCWUhQoQ4HjFRZBIHCBIbeIgQIUJs/WhPLPDhxhlEiBDPQkyPdIFKo99OtiFChPhqxHRzZ+Xho3SwAhEixLMQ0wt/2wOEN+dtoSxEiBDHIO7QhFrZtLr94iFChAgx1AzqKmgrwwiIECFC7ERMh69dG2yIECFCXBFAVIpAegP/mhQHIkSIUcSVjar0hjkeJEOECHEkovFjIUUAEeKU8QE0apeVMce/LwAAAABJRU5ErkJggg=="></p>
+<p>Danke nochmals für deine Spende!</p>
+</div>
+<div class="instruction">
+<p><strong>Überprüfe im Fehlerfall, ob Bluetooth auf dem System aktiviert ist!</strong></p>
+<p>Der verwendete Browser muss die Web-Bluetooth-API unterstützen. Verwende bitte einen kompatiblen Browser, die beste Wahl ist:</p>
+<ul>
+<li>Chrome in macOS, Linux, Android oder Windows</li>
+<li>Bluefy in iOS</li>
+</ul>
+<p>Hier können sie eine vollständige Liste aller <a class="click" href="https://github.com/WebBluetoothCG/web-bluetooth/blob/main/implementation-status.md" title="">unterstützter Browser</a> abrufen.</p>
+<p>Für einige Bluetooth-Cubes muss zudem die MAC-Adresse angegeben werden, um die Daten zu entschlüsseln. <strong>csTimer kann diese bei richtigen Browser-Einstellungen automatisch auslesen.</strong> <strong>csTimer kann diese bei richtigen Browser-Einstellungen automatisch auslesen.</strong></p>
+<ul>
+<li>Chrome: aktiviere chrome://flags/#enable-experimental-web-platform-features in den Browsereinstellungen</li>
+<li>Bluefy: aktiviere die "Enable BLE Advertisements"-Option in den Browsereinstellungen</li>
+</ul>
+<p>Lesen Sie bei Schwierigkeiten mit der MAC-Adresse des Cubes bitte die <a class="click" href="https://gist.github.com/afedotov/52057533a8b27a0277598160c384ae71" title="">GAN Smart-Cubes MAC-Adresse FAQ</a></p>
+</div></div>
+<table id="timer" border="0"><tbody>
+<tr><td id="container">
+<div id="lcd"></div>
+<div id="avgstr"></div>
+</td></tr>
+</tbody></table>
+<table id="rtimer" border="0" style="position:absolute; right:0%; height:100%;"><tbody>
+<tr><td id="multiphase"></td></tr>
+</tbody></table>
+</body></html>

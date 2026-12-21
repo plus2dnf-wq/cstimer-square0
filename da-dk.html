@@ -1,0 +1,1007 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+ <head>
+<script>(function(){var l=new URLSearchParams(location.search).get('lang');var a=["ar-sa", "bn-bd", "ca-es", "cs-cz", "da-dk", "de-de", "el-gr", "en-us", "es-es", "fa-ir", "fi-fi", "fr-fr", "he-il", "hi-in", "hr-hr", "hu-hu", "it-it", "ja-jp", "ko-kr", "lv-lv", "nl-nl", "no-no", "pl-pl", "pt-pt", "ro-ro", "ru-ru", "sk-sk", "sl-si", "sr-sp", "sv-se", "tr-tr", "uk-ua", "vi-vn", "zh-cn", "zh-tw"];if(a.indexOf(l)>=0){var f=l==='en-us'?'index.html':l+'.html';location.replace(f);}})();</script>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+  <link rel="apple-touch-icon" href="cstimer512x512.png">
+  
+  <meta name="keywords" content="tidstager, stopur, cstimer, Rubiks terning-tidstager, online tidstager, web tidstager">
+  <title> csTimer - Professionel Rubik's Cube Speedsolving/Trænings Timer </title>
+  <script type="text/javascript">
+var CSTIMER_VERSION = '2026.12.17 + Square-0';
+var LANG_SET = '|en-us|ar-sa|bn-bd|ca-es|cs-cz|da-dk|de-de|el-gr|es-es|fa-ir|fi-fi|fr-fr|he-il|hi-in|hr-hr|hu-hu|it-it|ja-jp|ko-kr|lv-lv|nl-nl|no-no|pl-pl|pt-pt|ro-ro|ru-ru|sk-sk|sl-si|sr-sp|sv-se|tr-tr|uk-ua|vi-vn|zh-cn|zh-tw';
+var LANG_STR = 'English|العربية|বাংলা|Català|Čeština|Dansk|Deutsch|Ελληνικά|Español|فارسی|Suomi|Français|עברית|हिन्दी|Hrvatski|Magyar|Italiano|日本語|한국어|Latviešu|Nederlands|Norsk|Polski|Português|Română|Русский|Slovenčina|Slovenski|Српски|Svenska|Türkçe|Українська|Tiếng Việt|简体中文|繁體中文';
+var LANG_CUR = 'da-dk';
+var OK_LANG = 'OK';
+var CANCEL_LANG = 'Fortryd';
+var RESET_LANG = 'Nulstil';
+var ABOUT_LANG = 'Om';
+var ZOOM_LANG = 'Zoom';
+var COPY_LANG = 'Copy';
+var BUTTON_TIME_LIST = 'List tider';
+var BUTTON_OPTIONS = 'Indstillinger';
+var BUTTON_EXPORT = 'Eksportér';
+var BUTTON_DONATE = 'Doner';
+var PROPERTY_SR = 'Med session';
+var PROPERTY_USEINS = 'brug WCA inspektion';
+var PROPERTY_USEINS_STR = 'Always (down)|Always (up)|Except BLD (down)|Except BLD (up)|Never';
+var PROPERTY_SHOWINS = 'Vis et ikon når inspektion er aktiveret';
+var PROPERTY_VOICEINS = 'stemme advarsel af WCA inspektion';
+var PROPERTY_VOICEINS_STR = 'ingen|mandlig stemme|kvindelig stemme';
+var PROPERTY_VOICEVOL = 'Stemme lydstyrke';
+var PROPERTY_PHASES = 'multi-fase';
+var PROPERTY_TIMERSIZE = 'timer størrelse';
+var PROPERTY_USEMILLI = 'brug millisekunder';
+var PROPERTY_SMALLADP = 'brug lille font efter decimal punkt';
+var PROPERTY_SCRSIZE = 'blanding størrelse';
+var PROPERTY_SCRMONO = 'monospaced blanding';
+var PROPERTY_SCRLIM = 'Begræns højden af blandings området';
+var PROPERTY_SCRALIGN = 'Justering af blandings området';
+var PROPERTY_SCRALIGN_STR = 'centrum|venstre|højre';
+var PROPERTY_SCRWRAP = 'Scramble wrap';
+var PROPERTY_SCRWRAP_STR = 'Balanced|Normal';
+var PROPERTY_SCRNEUT = 'Color neutral';
+var PROPERTY_SCRNEUT_STR = 'None|Single face|Double faces|Six faces';
+var PROPERTY_SCREQPR = 'Probabilities for training-scramble states';
+var PROPERTY_SCREQPR_STR = 'Actual|Equal|Random order';
+var PROPERTY_SCRFAST = 'Brug hurtig blanding til 4x4x4 (ikke officiel)';
+var PROPERTY_SCRKEYM = 'Marker nøgle rotationer i blanding';
+var PROPERTY_SCRCLK = 'Handling ved klik på blanding';
+var PROPERTY_SCRCLK_STR = 'Ingen|Kopiér|Næste blanding';
+var PROPERTY_WNDSCR = 'Blandingspanel visuelle stil';
+var PROPERTY_WNDSTAT = 'Statistikpanel visuelle stil';
+var PROPERTY_WNDTOOL = 'Værktøjpanels visuelle stil';
+var PROPERTY_WND_STR = 'Normal|Flad';
+var EXPORT_DATAEXPORT = 'Import/eksport af data';
+var EXPORT_TOFILE = 'Export til fil';
+var EXPORT_FROMFILE = 'Import til fil';
+var EXPORT_TOSERV = 'Export til server';
+var EXPORT_FROMSERV = 'Import fra server';
+var EXPORT_FROMOTHER = 'Importer session(er) fra andre stopure';
+var EXPORT_USERID = 'Vær venlig og sæt din konto ind (kun alfabetisk eller nummere)';
+var EXPORT_INVID = 'Kun alfabetiks eller nummere er tilladt!';
+var EXPORT_ERROR = 'Nogle fejl opstod...';
+var EXPORT_NODATA = 'Ingen data fundet på din konto';
+var EXPORT_UPLOADED = 'Upload fuldført';
+var EXPORT_CODEPROMPT = 'Gem denne kode, eller indtast gemte kode for at importere';
+var EXPORT_ONLYOPT = 'Eksporter/Importer kun Valg';
+var EXPORT_ACCOUNT = 'Eksporter Konti';
+var EXPORT_LOGINGGL = 'Login med Google konto';
+var EXPORT_LOGINWCA = 'Login med WCA konto';
+var EXPORT_LOGOUTCFM = 'Bekræft for at logge ud?';
+var EXPORT_LOGINAUTHED = 'Autoriseret|Henter data...';
+var EXPORT_AEXPALERT = 'More than %d solves since last backup';
+var EXPORT_WHICH = 'You have %d file(s), which one should be imported?';
+var EXPORT_WHICH_ITEM = '%s solve(s), uploaded at %t';
+var IMPORT_FINAL_CONFIRM = 'Dette vil overstyre alle lokal data! Det vil ændre %d sessioner, tilføje %a og fjerne mindst %r løsninger. Bekræft for at importere data?';
+var BUTTON_SCRAMBLE = 'Blanding';
+var BUTTON_TOOLS = 'Værktøj';
+var IMAGE_UNAVAILABLE = 'Utilgængelig for denne blandings type';
+var TOOLS_SELECTFUNC = 'Funktion';
+var TOOLS_CROSS = 'løs kryds';
+var TOOLS_EOLINE = 'løs EOLine';
+var TOOLS_ROUX1 = 'løs Roux S1';
+var TOOLS_222FACE = '2x2x2 side';
+var TOOLS_GIIKER = 'Bluetooth Terning';
+var TOOLS_IMAGE = 'vis blanding';
+var TOOLS_STATS = 'Statistiker';
+var TOOLS_HUGESTATS = 'Krydssessions statistik';
+var TOOLS_DISTRIBUTION = 'Tidsfordeling';
+var TOOLS_TREND = 'Tidsudvikling';
+var TOOLS_METRONOME = 'metronom';
+var TOOLS_RECONS = 'Rekonstruer';
+var TOOLS_RECONS_NODATA = 'Ingen løsning fundet.';
+var TOOLS_RECONS_TITLE = 'inspektion|løsning|træk|tps';
+var TOOLS_TRAINSTAT = 'Træningsstatistik';
+var TOOLS_TRAINSTAT_UNSUPPORTED = 'Please select a supported training scramble type';
+var TOOLS_TRAINSTAT_AUTO = 'Auto';
+var TOOLS_BLDHELPER = 'BLD hjælper';
+var TOOLS_CFMTIME = 'Bekræft tid';
+var TOOLS_SOLVERS = 'Løsere';
+var TOOLS_DLYSTAT = 'Daglig statistik';
+var TOOLS_DLYHEAT_CURSESSION = 'Current Session';
+var TOOLS_DLYHEAT_ALLSESSION = 'All Sessions';
+var TOOLS_DLYSTAT1 = 'Periode|Start af dag|uge';
+var TOOLS_DLYSTAT_OPT1 = 'dag|uge|måned|år';
+var TOOLS_DLYSTAT_OPT2 = 'Søn|Man|Tir|Ons|Tor|Fre|Lør';
+var TOOLS_SYNCSEED = 'Regulær blanding';
+var TOOLS_SYNCSEED_SEED = 'Frø';
+var TOOLS_SYNCSEED_INPUT = 'Input frø';
+var TOOLS_SYNCSEED_30S = 'Brug 30s Frø';
+var TOOLS_SYNCSEED_HELP = 'Hvis aktiveret, vil blanding kun afhænge af seed og blandingsindstillinger.';
+var TOOLS_SYNCSEED_DISABLE = 'Deaktivér nuværende frø?';
+var TOOLS_SYNCSEED_INPUTA = 'Indtast en værdi ([a-z][A-Z][0-9]) som frø';
+var TOOLS_BATTLE = 'Online battle';
+var TOOLS_BATTLE_HEAD = 'Rum|Deltag i rum';
+var TOOLS_BATTLE_TITLE = 'Rang|Status|Tid';
+var TOOLS_BATTLE_STATUS = 'Klar|Inspicér|Løs|Løst|Tabt';
+var TOOLS_BATTLE_INFO = 'Deltag i et kamplokale med din ven, så kan i kæmpe sammen.';
+var TOOLS_BATTLE_JOINALERT = 'Angiv rum ID';
+var TOOLS_BATTLE_LEAVEALERT = 'Forlad nuværende rum';
+var OLCOMP_UPDATELIST = 'Opdater konkurrenceliste';
+var OLCOMP_VIEWRESULT = 'Vis Resultat';
+var OLCOMP_VIEWMYRESULT = 'Min Historik';
+var OLCOMP_START = 'Start!';
+var OLCOMP_SUBMIT = 'Indsend';
+var OLCOMP_SUBMITAS = 'Indsend som';
+var OLCOMP_WCANOTICE = 'Indsend som din WCA-konto? (Login igen hvis ikke genkendt efter indsendelse)';
+var OLCOMP_OLCOMP = 'Online konkurrence';
+var OLCOMP_ANONYM = 'Anonym';
+var OLCOMP_ME = 'Mig';
+var OLCOMP_WCAACCOUNT = 'WCA Konto';
+var OLCOMP_ABORT = 'Afbryd konkurrence og vis resultater?';
+var OLCOMP_WITHANONYM = 'Med Anonym';
+var PROPERTY_IMGSIZE = 'Blandings billed størrelse';
+var PROPERTY_IMGREP = 'Show virtual cube animation when clicking scramble image';
+var TIMER_INSPECT = 'Inspektion';
+var TIMER_SOLVE = 'Løs';
+var PROPERTY_USEMOUSE = 'Brug musetimer';
+var PROPERTY_TIMEU = 'Timer opdatering er';
+var PROPERTY_TIMEU_STR = 'Opdatering|0.1s|sekunder|inspektion|ingen';
+var PROPERTY_PRETIME = 'Tid at holde mellemrumsknappen inde(sekunder(s))';
+var PROPERTY_STOPKEY = 'Stop/step timer by';
+var PROPERTY_STOPKEY_STR = 'Any key|Spacebar or letters|Spacebar';
+var PROPERTY_PHASEBEEP = 'Beep when recording phase times';
+var PROPERTY_ENTERING = 'Put tid ind med';
+var PROPERTY_ENTERING_STR = 'timer|skrive|stackmat|MoYuTimer|virtuel|Bluetooth Cube|qCube|Bluetooth Timer|last layer training';
+var PROPERTY_INTUNIT = 'Enhed ved indtastning af heltal';
+var PROPERTY_INTUNIT_STR = 'sekund|centisekund|milisekund';
+var PROPERTY_COLOR = 'vælg farve tema';
+var PROPERTY_COLORS = 'font farve|baggrunds farve|bord farve|knappe farve|link farve| Logo farve| Logo baggrundsfarve';
+var PROPERTY_VIEW = 'UI stil er';
+var PROPERTY_VIEW_STR = 'Automatisk|Mobil|Skrivebord';
+var PROPERTY_UIDESIGN = 'UI design er';
+var PROPERTY_UIDESIGN_STR = 'Normal|Materialedesign|Normal m/u skygger|Materialedesign m/u skygger';
+var COLOR_EXPORT = 'Vær venlig og gem stringen for import';
+var COLOR_IMPORT = 'Vær venlig og input stringen exported';
+var COLOR_FAIL = 'Inkorrekt Date, Import fejlede';
+var PROPERTY_FONTCOLOR_STR = 'Sort|Hvid';
+var PROPERTY_COLOR_STR = 'manual|import/export...|Tilfældig|stil1|stil2|stil3|sort|hvid|stil6|solarized dark|solarized light';
+var PROPERTY_FONT = 'Vælg timerens font';
+var PROPERTY_FONT_STR = 'Tilfældig digital|normal|digital1|digital2|digital3|digital4|digital5';
+var PROPERTY_FORMAT = 'tids format';
+var PROPERTY_USEKSC = 'brug tastatur genvej';
+var PROPERTY_USEGES = 'Use gesture control';
+var PROPERTY_NTOOLS = 'nummer af værktøj';
+var PROPERTY_AHIDE = 'Gem alle elementer når du tager tid';
+var SCRAMBLE_LAST = 'sidste';
+var SCRAMBLE_NEXT = 'næste';
+var SCRAMBLE_SCRAMBLE = 'blanding';
+var SCRAMBLE_SCRAMBLING = 'Blander';
+var SCRAMBLE_LENGTH = 'længde';
+var SCRAMBLE_INPUT = 'input blanding(er)';
+var SCRAMBLE_INPUTTYPE = 'Scramble type';
+var PROPERTY_VRCSPEED = 'VRC base hastighed (TPS)';
+var PROPERTY_VRCORI = 'Virtual cube orientation';
+var PROPERTY_VRCMP = 'flerfaset';
+var PROPERTY_VRCMPS = 'Ingen|CFOP|CF+OP|CFFFFOP|CFFFFOOPP|Roux';
+var PROPERTY_GIIKERVRC = 'Vis virtuel Bluetooth terning';
+var PROPERTY_GIISOK_DELAY = 'Marker blandet efter pause i blanding';
+var PROPERTY_GIISOK_DELAYS = '2s|3s|4s|5s|Aldrig|Korrekt blandet';
+var PROPERTY_GIISOK_KEY = 'Marker blandet med mellemrumstast';
+var PROPERTY_GIISOK_MOVE = 'Marker blandet ved udførelse';
+var PROPERTY_GIISOK_MOVES = 'U4, R4 osv.|(U U\')2, (U\' U)2, osv.|Aldrig';
+var PROPERTY_GIISBEEP = 'Bip ved blandet markering ';
+var PROPERTY_GIIRST = 'Nulstil bluetooth terning ved tilslutning';
+var PROPERTY_GIIRSTS = 'Altid|Spørg|Aldrig';
+var PROPERTY_GIIMODE = 'Bluetooth terning-tilstand';
+var PROPERTY_GIIMODES = 'Normal|Training|Continuous training';
+var PROPERTY_VRCAH = 'Ubrugelige dele i stor terning';
+var PROPERTY_VRCAHS = 'Skjul|Kant|Farve|Vis';
+var CONFIRM_GIIRST = 'Nulstil bluetooth terning som løst?';
+var PROPERTY_GIIAED = 'Automatisk hardware fejl opdagelse';
+var scrdata = [
+	['WCA', [
+		['3x3x3', "333", 0],
+		['2x2x2', "222so", 0],
+		['4x4x4', "444wca", -40],
+		['5x5x5', "555wca", -60],
+		['6x6x6', "666wca", -80],
+		['7x7x7', "777wca", -100],
+		['3x3 BLD', "333ni", 0],
+		['3x3 FM', "333fm", 0],
+		['3x3 eh', "333oh", 0],
+		['Ur', "clkwca", 0],
+		['megaminx', "mgmp", -70],
+		['pyraminx', "pyrso", -10],
+		['skewb', "skbso", 0],
+		['FTO', "ftoso", 0],
+		['Fk1', "sqrs", 0],
+		['4x4 BLD', "444bld", -40],
+		['5x5 BLD', "555bld", -60],
+		['3x3 MBLD', "r3ni", 5]
+	]],
+	['Input', [
+		['Ekstern', "input", 0],
+		['Konkurrence', "remoteComp", 0],
+		['Online battle', "remoteBattle", 0],
+		['Remote', "remoteOther", 0]
+	]],
+	['===WCA===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3', [
+		["tilfældig tilstand (WCA)", "333", 0],
+		['tilfældig træk', "333o", 25],
+		['3x3x3 til nybegyndere', "333noob", 25],
+		['kun kanter', "edges", 0],
+		['kun hjørner', "corners", 0],
+		['BLD hjælper', "nocache_333bldspec", 0],
+		['Pattern Tool', "nocache_333patspec", 0],
+		['3x3 FT', "333ft", 0],
+		['Brugertilpasset', "333custom", 0]
+	]],
+	['3x3x3 CFOP', [
+		['PLL', "pll", 0],
+		['OLL', "oll", 0],
+		['sidste plads + sidste lag', "lsll2", 0],
+		['sidste lag', "ll", 0],
+		['ZBLL', "zbll", 0],
+		['ZBLLx2', "zbllx2", 0],
+		['COLL', "coll", 0],
+		['CLL', "cll", 0],
+		['ELL', "ell", 0],
+		['2GLL', "2gll", 0],
+		['ZZLL', "zzll", 0],
+		['ZBLS', "zbls", 0],
+		['EOLS', "eols", 0],
+		['WVLS', "wvls", 0],
+		['VLS', "vls", 0],
+		['Krydset løst', "f2l", 0],
+		['EOLine', "eoline", 0],
+		['EO Cross', "eocross", 0],
+		['Nemt kryds', "easyc", 3],
+		['Let xcross', "easyxc", 4]
+	]],
+	['3x3x3 Roux', [
+		['2nd Block', "sbrx", 0],
+		['CMLL', "cmll", 0],
+		['LSE', "lse", 0],
+		['LSE &lt;M, U&gt;', "lsemu", 0]
+	]],
+	['3x3x3 Mehta', [
+		['3QB', "mt3qb", 0],
+		['EOLE', "mteole", 0],
+		['TDR', "mttdr", 0],
+		['6CP', "mt6cp", 0],
+		['CDRLL', "mtcdrll", 0],
+		['L5EP', "mtl5ep", 0],
+		['TTLL', "ttll", 0]
+	]],
+	['2x2x2', [
+		["tilfældig tilstand (WCA)", "222so", 0],
+		['Optimal', "222o", 0],
+		['3-gen', "2223", 25],
+		['EG', "222eg", 0],
+		['CLL', "222eg0", 0],
+		['EG1', "222eg1", 0],
+		['EG2', "222eg2", 0],
+		['TCLL+', "222tcp", 0],
+		['TCLL-', "222tcn", 0],
+		['TCLL', "222tc", 0],
+		['LS', "222lsall", 0],
+		['Ingen værktøjslinje', "222nb", 0],
+		['Easy', "222easy", 4]
+	]],
+	['4x4x4', [
+		["WCA", "444wca", -40],
+		['tilfældig træk', "444m", 40],
+		['SIGN', "444", 40],
+		['YJ', "444yj", 40],
+		['4x4x4 kanter', "4edge", 0],
+		['R,r,U,u', "RrUu", 40],
+		['Last layer', "444ll", 0],
+		['ELL', "444ell", 0],
+		['Edge only', "444edo", 0],
+		['Center only', "444cto", 0]
+	]],
+	['4x4x4 Yau/Hoya', [
+		['UD center solved', "444ctud", 0],
+		['UD+3E solved', "444ud3c", 0],
+		['Last 8 dedges', "444l8e", 0],
+		['RL center solved', "444ctrl", 0],
+		['RLDX center solved', "444rlda", 0],
+		['RLDX cross solved', "444rlca", 0],
+		['POLL', "444poll", 0],
+		['PPLL', "444ppll", 0]
+	]],
+	['5x5x5', [
+		["WCA", "555wca", 60],
+		['SiGN', "555", 60],
+		['5x5x5 kanter', "5edge", 8]
+	]],
+	['6x6x6', [
+		["WCA", "666wca", 80],
+		['SiGN', "666si", 80],
+		['præfiks', "666p", 80],
+		['Suffiks', "666s", 80],
+		['6x6x6 kanter', "6edge", 8]
+	]],
+	['7x7x7', [
+		["WCA", "777wca", 100],
+		['SIGN', "777si", 100],
+		['præfiks', "777p", 100],
+		['Suffiks', "777s", 100],
+		['7x7x7 kanter', "7edge", 8]
+	]],
+	['Ur', [
+		['WCA', "clkwca", 0],
+		['WCA (old)', "clkwcab", 0],
+		['WCA w/o y2', "clknf", 0],
+		['jaap', "clk", 0],
+		['Optimal', "clko", 0],
+		['kortfattet', "clkc", 0],
+		['Effektiv pin rækkefølge', "clke", 0]
+	]],
+	['Megaminx', [
+		["WCA", "mgmp", 70],
+		['Gulerod', "mgmc", 70],
+		['gammel stil', "mgmo", 70],
+		['2-generator R,U', "minx2g", 30],
+		['sidste plads + sidste lag', "mlsll", 0],
+		['tilfældig tilstand', "mgmso", 0],
+		['PLL', "mgmpll", 0],
+		['Last Layer', "mgmll", 0],
+		['S2L', "mgms2l", 48]
+	]],
+	['Pyraminx', [
+		["tilfældig tilstand (WCA)", "pyrso", 10],
+		['Optimal', "pyro", 0],
+		['tilfældig træk', "pyrm", 25],
+		['L4E', "pyrl4e", 0],
+		['Top first', "pyrtop", 0],
+		['4 tips', "pyr4c", 0],
+		['No bar', "pyrnb", 0]
+	]],
+	['Skewb', [
+		["tilfældig tilstand (WCA)", "skbso", 0],
+		['Optimal', "skbo", 0],
+		['tilfældig træk', "skb", 25],
+		['No bar', "skbnb", 0],
+		['sidste lag', "skbll", 0]
+	]],
+	['Firkant-1', [
+		["tilfældig tilstand (WCA)", "sqrs", 0],
+		["CSP", "sqrcsp", 0],
+		["PLL", "sq1pll", 0],
+		['side rotér metrik', "sq1h", 40],
+		['dreje metrik', "sq1t", 20]
+	]],
+	['FTO (Side Rotér Oktahedron)', [
+		['tilfældig tilstand', "ftoso", 0],
+		['tilfældig træk', "fto", 30],
+		['L3T', "ftol3t", 0],
+		['L3T+LBT', "ftol4t", 0],
+		['TCP', "ftotcp", 0],
+		['edges only', "ftoedge", 0],
+		['centers only', "ftocent", 0],
+		['corners only', "ftocorn", 0],
+		['Diamond tilfældig tilstand', "dmdso", 0]
+	]],
+	['===ANDRE===', [
+		['--', "blank", 0]
+	]],
+	['15 puslespil', [
+		['tilfældig tilstand URLD', "15prp", 0],
+		['tilfældig tilstand ^<>v', "15prap", 0],
+		['tilfældig tilstand Blank', "15prmp", 0],
+		['tilfældig træk URLD', "15p", 80],
+		['tilfældig træk ^<>v', "15pat", 80],
+		['tilfældig træk Blank', "15pm", 80]
+	]],
+	['8 puzzle', [
+		['tilfældig tilstand URLD', "8prp", 0],
+		['tilfældig tilstand ^<>v', "8prap", 0],
+		['tilfældig tilstand Blank', "8prmp", 0]
+	]],
+	['LxMxN', [
+		['1x3x3 (Floppy Terning)', "133", 0],
+		['2x2x3 (Tårn Terning)', "223", 0],
+		['2x3x3 (Domino)', "233", 25],
+		['3x3x4', "334", 40],
+		['3x3x5', "335", 25],
+		['3x3x6', "336", 40],
+		['3x3x7', "337", 40],
+		['8x8x8', "888", 120],
+		['9x9x9', "999", 120],
+		['10x10x10', "101010", 120],
+		['11x11x11', "111111", 120],
+		['NxNxN', "cubennn", 12],
+		['Mirror Blocks', "mrbl", 0]
+	]],
+	['Tandhjul Terning', [
+		['tilfældig tilstand', "gearso", 0],
+		['Optimal', "gearo", 0],
+		['tilfældig træk', "gear", 10]
+	]],
+	['Kilominx', [
+		['tilfældig tilstand', "klmso", 0],
+		['Pochmann', "klmp", 30]
+	]],
+	['Gigaminx', [
+		['Pochmann', "giga", 300]
+	]],
+	['Crazy Puzzle', [
+		['Crazy 3x3x3', "crz3a", 30]
+	]],
+	['Cmetrik', [
+		['Cmetrik', "cm3", 25],
+		['Mini Cmetrik', "cm2", 25]
+	]],
+	['Helikopter Terning', [
+		['Heli copter', "heli", 40],
+		['Curvy copter', "helicv", 40],
+		['2x2 Heli random move', "heli2x2", 70],
+		['2x2 Heli by group', "heli2x2g", 5]
+	]],
+	['Redi Cube', [
+		['tilfældig tilstand', "rediso", 0],
+		['MoYu', "redim", 8],
+		['tilfældig træk', "redi", 20]
+	]],
+	['Dino Cube', [
+		['tilfældig tilstand', "dinoso", 0],
+		['Optimal', "dinoo", 0]
+	]],
+	['Ivy Terning', [
+		['tilfældig tilstand', "ivyso", 0],
+		['Optimal', "ivyo", 0],
+		['tilfældig træk', "ivy", 10]
+	]],
+	['Master Pyraminx', [
+		['tilfældig tilstand', "mpyrso", 0],
+		['tilfældig træk', "mpyr", 42]
+	]],
+	['Pyraminx Krystal', [
+		['Pochmann', "prcp", 70],
+		['Gammel stil', "prco", 70]
+	]],
+	['Siamesisk Terning', [
+		['1x1x3 blok', "sia113", 25],
+		['1x2x3 blok', "sia123", 25],
+		['2x2x2 blok', "sia222", 25]
+	]],
+	['Square', [
+		['Firkant-2', "sq2", 20],
+		['Super Firkant-1', "ssq1t", 20]
+	]],
+	['Super Floppy', [
+		[' ', "sfl", 25]
+	]],
+	['UFO', [
+		['Jaap stil', "ufo", 25]
+	]],
+	['Icosahedron', [
+		['Icosamate tilfældig træk', "ctico", 60]
+	]],
+	['===SPECIEL===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3 delmængde', [
+		['2-generator R,U', "2gen", 0],
+		['2-generator L,U', "2genl", 0],
+		['Roux-generator M,U', "roux", 0],
+		['3-generator F,R,U', "3gen_F", 0],
+		['3-generator R,U,L', "3gen_L", 0],
+		['3-generator R,r,U', "RrU", 0],
+		['Domino Subgroup', "333drud", 0],
+		['kun halv-rotationer', "half", 0],
+		['sidste plads + sidste lag (gammel)', "lsll", 15]
+	]],
+	['Sammensmeltet terning', [
+		['Bi-terning', "bic", 30],
+		['Firkant-1 /,(1,0)', "bsq", 25]
+	]],
+	['Stafet', [
+		['mange 3x3x3', "r3", 5],
+		['234 stafet', "r234", 0],
+		['2345 stafet', "r2345", 0],
+		['23456 stafet', "r23456", 0],
+		['234567 stafet', "r234567", 0],
+		['234 stafet (WCA)', "r234w", 0],
+		['2345 stafet (WCA)', "r2345w", 0],
+		['23456 stafet (WCA)', "r23456w", 0],
+		['234567 stafet (WCA)', "r234567w", 0],
+		['Mini Guildford', "rmngf", 0]
+	]],
+	['===SJOV===', [
+		['--', "blank", 0]
+	]],
+	['1x1x1', [
+		['x y z', "111", 25]
+	]],
+	['-1x-1x-1', [
+		[' ', "-1", 25]
+	]],
+	['1x1x2', [
+		[' ', "112", 25]
+	]],
+	['LOL', [
+		[' ', "lol", 25]
+	]],
+	['Derrick Eide', [
+		[' ', "eide", 25]
+	]],
+ ["Square-0", [["Random state (15 STM)", "sq0rs", 0]]]
+];
+var SCRAMBLE_NOOBST = [
+	['vend top siden', ' vend bund siden'],
+	['vend højre side', 'vend venstre side'],
+	['vend front siden', 'vend bagsiden']
+];
+var SCRAMBLE_NOOBSS = ' med uret af 90 grader,| mod uret af 90 grader,| af 180 grader,';
+var SCROPT_TITLE = 'Indstillinger for blanding';
+var SCROPT_BTNALL = 'Komplet';
+var SCROPT_BTNNONE = 'Nulstil';
+var SCROPT_EMPTYALT = 'Vælg mindst en case';
+var STATS_CFM_RESET = 'Nulstil alle tider i denne session?';
+var STATS_CFM_DELSS = 'slet session [%s]?';
+var STATS_CFM_DELMUL = 'Antallet af slettede værdier fra nuværende indeks?';
+var STATS_CFM_DELETE = 'Slet denne tid?';
+var STATS_COMMENT = 'Kommenter';
+var STATS_REVIEW = 'Gennemgå';
+var STATS_DATE = 'Dato';
+var STATS_SSSTAT = '1-løsningsstatistik';
+var STATS_SSRETRY = 'Retry';
+var STATS_CURROUND = 'Nuværende runde statistikker';
+var STATS_CURSESSION = 'Nuværende session statistikker';
+var STATS_CURSPLIT = 'Fase %d af aktuelle sessionsstatistik';
+var STATS_EXPORTCSV = 'Eksportér CSV';
+var STATS_SSMGR_TITLE = 'Sessionsmanager';
+var STATS_SSMGR_NAME = 'Navn';
+var STATS_SSMGR_DETAIL = 'Sessionsdetaljer';
+var STATS_SSMGR_OPS = 'Omdøb|Opret|Del|Saml|Slet|Sorter|Merge&Dedupe';
+var STATS_SSMGR_ORDER = 'Sorter efter blanding';
+var STATS_SSMGR_ODCFM = 'Sortér alle sessioner efter blanding?';
+var STATS_SSMGR_SORTCFM = '%d løst(e) vil blive omsorteret , bekræft?';
+var STATS_ALERTMG = 'Sammenflet alle tider i session [%f] til slutningen af session [%t]?';
+var STATS_PROMPTSPL = 'Antal seneste tider opdelt fra session [%s]?';
+var STATS_ALERTSPL = 'Bør opdele eller efterlade mindst 1 tid';
+var STATS_AVG = 'Gennemsnit';
+var STATS_SUM = 'sum';
+var STATS_SOLVE = 'Løs';
+var STATS_TIME = 'Tid';
+var STATS_SESSION = 'Session';
+var STATS_SESSION_NAME = 'Rediger sessionsnavn';
+var STATS_SESSION_NAMEC = 'Navn på den nye session';
+var STATS_STRING = 'bedste|nuværrende|værste|Genereret af csTimer på %Y-%M-%D|løsninger/total: %d|single|mean af %mk| gns af %mk|Gennemsnit: %v{ (s = %sgm)}|Mean: %v|Tid Liste:|solving from %s to %e|Totally spent: %d|target';
+var STATS_PREC = 'tidsfordeling præcision';
+var STATS_PREC_STR = 'auto|0.1s|0.2s|0.5s|1s|2s|5s|10s|20s|50s|100s';
+var STATS_TYPELEN = 'liste %d type|liste %d længde|gennemsnit|mean';
+var STATS_STATCLR = 'Aktivér tømning af session';
+var STATS_ABSIDX = 'Vis absolut indeks i statistikrapport';
+var STATS_XSESSION_DATE = 'alle datoer|seneste dag|seneste uge|seneste måned|seneste år';
+var STATS_XSESSION_NAME = 'hvilket som helst navn';
+var STATS_XSESSION_SCR = 'Tilfældig blanding';
+var STATS_XSESSION_CALC = 'Beregn';
+var STATS_RSFORSS = 'Vis statistik når du klikker på løsning';
+var PROPERTY_PRINTSCR = 'print blanding(erne) i statistikker';
+var PROPERTY_PRINTCOMM = 'Print comment(s) in statistics';
+var PROPERTY_PRINTDATE = 'Udskriv løsningsdato i statistik';
+var PROPERTY_SUMMARY = 'vis sammendrag inden tidslisten';
+var PROPERTY_IMRENAME = 'omdøb session umiddelbart efter oprettelsen';
+var PROPERTY_SCR2SS = 'Opret ny session, når du skifter blandings type';
+var PROPERTY_SS2SCR = 'Gendan blandingstype, når du skifter session';
+var PROPERTY_SS2PHASES = 'gendan multi-fase-tidstagning ved skift af session';
+var PROPERTY_STATINV = 'Omvendt tidsliste';
+var PROPERTY_STATSSUM = 'Vis sum i tidslisten';
+var PROPERTY_STATTHRES = 'Vis tidsmål for sessionens bedste';
+var PROPERTY_STATBPA = 'Show best possible average (BPA)';
+var PROPERTY_STATWPA = 'Show worst possible average (WPA)';
+var PROPERTY_STATAL = 'Statistiske indikatorer';
+var PROPERTY_STATALU = 'Tilpasset statistisk indikator';
+var PROPERTY_HLPBS = 'Highlight PBs';
+var PROPERTY_HLPBS_STR = 'Dark orange as WCA|As link color|Bolder|None';
+var PROPERTY_DELMUL = 'Tillad flere sletninger';
+var PROPERTY_TOOLSFUNC = 'Valgte funktioner';
+var PROPERTY_TRIM = 'Antal af de bedste løsninger fjernet';
+var PROPERTY_TRIMR = 'Antal af de værste løsninger fjernet';
+var PROPERTY_TRIM_MED = 'Median';
+var PROPERTY_STKHEAD = 'Brug Stackmat status information';
+var PROPERTY_TOOLPOS = 'Værktøjspanel position';
+var PROPERTY_TOOLPOS_STR = 'Bund|Flydende|Top';
+var PROPERTY_HIDEFULLSOL = 'Vis løsning progressivt';
+var PROPERTY_IMPPREV = 'Importer ikke-seneste data';
+var PROPERTY_AUTOEXP = 'Auto Export (per 100 løsning)';
+var PROPERTY_AUTOEXP_OPT = 'Aldrig|Til fil|Med csTimer ID|Med WCA konto|Med Google konto|Alert Only';
+var PROPERTY_SCRASIZE = 'Automatisk blandingsstørrelse';
+var MODULE_NAMES = {
+	"kernel": 'global',
+	"ui": 'skærm',
+	"color": 'farve',
+	"timer": 'stopur',
+	"scramble": 'blanding',
+	"stats": 'statistik',
+	"tools": 'værktøj',
+	"vrc": 'virtuel&<br>bluetooth'
+};
+var BGIMAGE_URL = 'Vør venlig og sæt billedets url';
+var BGIMAGE_INVALID = 'ugyldig url';
+var BGIMAGE_OPACITY = 'baggrunds billede gennemsigtigheds';
+var BGIMAGE_IMAGE = 'baggrunds billede';
+var BGIMAGE_IMAGE_STR = 'ingen|manual|CCT';
+var SHOW_AVG_LABEL = 'Vis Gns Etiket';
+var SHOW_DIFF_LABEL = 'Vis tidsforskel';
+var SHOW_DIFF_LABEL_STR = '-Grøn+Rød|-Red+Grøn|Normal|Ingen';
+var USE_LOGOHINT = 'Tip beskeder i logo';
+var TOOLS_SCRGEN = 'Antal blandinger';
+var SCRGEN_NSCR = 'Nummere af blandinger';
+var SCRGEN_PRE = 'præfiks';
+var SCRGEN_GEN = 'Frembringe Blandinger!';
+var VRCREPLAY_TITLE = 'Virtuel Replay';
+var VRCREPLAY_ORI = 'rå ori|auto ori';
+var VRCREPLAY_SHARE = 'Del link';
+var GIIKER_CONNECT = 'Klik for at oprette forbindelse';
+var GIIKER_RESET = 'Nulstil (Markér Løst)';
+var GIIKER_REQMACMSG = 'Please enter the MAC address of your smart hardware (xx:xx:xx:xx:xx:xx). You can find the MAC address through chrome://bluetooth-internals/#devices, or modify following options to let csTimer automatically obtain it:\nChrome: Turn on chrome://flags/#enable-experimental-web-platform-features\nBluefy: Turn on Enable BLE Advertisements';
+var GIIKER_NOBLEMSG = 'Bluetooth API is not available. Ensure https access, check bluetooth is enabled on your device, and try chrome with chrome://flags/#enable-experimental-web-platform-features enabled';
+var PROPERTY_SHOWAD = 'Vis reklamer (træder i kraft efter genindlæsning)';
+var PROPERTY_GIIORI = 'Terningens orientering';
+var LGHINT_INVALID = 'Invalid value!';
+var LGHINT_NETERR = 'Network error!';
+var LGHINT_SERVERR = 'Server error!';
+var LGHINT_SUBMITED = 'Submitted';
+var LGHINT_SSBEST = 'Session best %s!';
+var LGHINT_SCRCOPY = 'Scramble copied';
+var LGHINT_LINKCOPY = 'Share link copied';
+var LGHINT_SOLVCOPY = 'Solve copied';
+var LGHINT_SORT0 = 'Already sorted';
+var LGHINT_IMPORTED = 'Import %d session(s)';
+var LGHINT_IMPORT0 = 'No session imported';
+var LGHINT_BTCONSUC = 'Bluetooth successfully connected';
+var LGHINT_BTDISCON = 'Bluetooth disconnected';
+var LGHINT_BTNOTSUP = 'Not support your smart cube';
+var LGHINT_BTINVMAC = 'Not a valid mac address, cannot connect to your smart cube';
+var LGHINT_AEXPABT = 'Auto export abort';
+var LGHINT_AEXPSUC = 'Auto export success';
+var LGHINT_AEXPFAL = 'Auto export failed';
+var EASY_SCRAMBLE_HINT = 'Change the length to set the upper bound of the solution length; enter 2 digits to limit both the lower (<= 8) and upper bound';
+var EXPORT_INFO = 'Name|Email';
+var EXPORT_BTN = 'Check File List...|Import Data...|Create File...|Uploading Data...';
+var EXPORT_TIMEOUT = 'Timeout';
+var EXPORT_RELOGIN = 'Please re-login';
+var EXPORT_LOGINFIRST = 'Please login with WCA account in export panel first|Please login with Google account in export panel first';
+var STATS_FILTERPAT = 'Filter Pattern';
+var STATS_SOLVEHEAD = 'Solves No. %d|Comment for solve No. %d';
+var STATS_BROWSER = 'Your browser is not supported!';
+var STATS_STATALUS = 'Statistics Details';
+var TOOLS_RECONS_CASESSTAT = 'Cases Stats';
+var TOOLS_333ROUX = 'Roux S1 + S2';
+var TOOLS_PYRV = 'Pyraminx V';
+var TOOLS_PYRT = 'Pyraminx Top';
+var TOOLS_SKBL1 = 'Skewb Face';
+var TOOLS_333UDF = '3x3x3 General';
+var TOOLS_333KOC = '3x3x3 TwoPhase';
+var TOOLS_333PATS = '3x3x3 Pattern';
+var TOOLS_RECONS_SUB = 'step|cases|scatter';
+var STACKMAT_CONNECT = 'Stackmat Connect|Press OK to connect to Stackmat';
+var BT_CONNECT_TITLE = 'Bluetooth Connect|Bluetooth Timer';
+var BT_CONNECT_MSG = 'Press OK to connect to Bluetooth cube|Press OK to connect to Bluetooth timer';
+var STACKMAT_DBG = 'Stackmat Debug|Sample!|Device|unknown';
+var STACKMAT_DBG_FIELDS = 'status|noise|power|header|pad|running';
+var STACKMAT_DBG_VALS = 'on|off|yes|no';
+var STACKMAT_MIC = 'microphone';
+var GIIKER_DBG = 'Bluetooth Debug|Disconnect?';
+var GIIKER_RAWPRETTY = 'Raw|Pretty';
+var CONFIRM_RESETOPT = 'Are you sure to reset all options?';
+var CONFIRM_TRANSLATE = 'Press OK to redirect to crowdin for translating cstimer';
+var CONFIRM_COLORSCHEME = 'Change color scheme?';
+var LGHINT_UNSAFE = 'Your access to csTimer is unsafe. Press OK for safe access.';
+var LGHINT_COPYFAIL = 'Copy Failed';
+var LGHINT_USEDEFAULT = 'Use default value {0}';
+var LGHINT_POPUPBLOCK = 'Popup dialog blocked, reclick to use default';
+var VRC_KEYLAYOUT = 'select layout|Layout';
+var TOOLS_MTRNM_UI = 'BPM|Vol';
+var TOOLS_MTRNM_BTN = 'Start!|Stop!';
+var TOOLS_MTRNM_BEEPAT = 'Beep at';
+var TOOLS_BLDHELPER_SCR = 'Scrambler';
+var GSOLVER_SQ1 = 'Shape|Color';
+var GSOLVER_NOSOLNMOVES = 'no solution found in %d moves';
+  </script>
+  <link rel='stylesheet' type='text/css' href='css/style.css'>
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+  <script type="text/javascript" src="js/cstimer.js"></script>
+
+</head>
+<body>
+<div id="leftbar">
+  <div class="mybutton c1"><div><span></span><span class="icon">&#59796;</span></div></div>
+  <div class="mybutton c2"><div><span></span><span class="icon">&#59846;</span></div></div>
+  <div class="mybutton c3"><div><span></span><span class="icon">&#59648;</span></div></div>
+  <div id="logo" class="mybutton"><div><span>csTimer SQ0</span></div></div>
+  <div class="mybutton c4"><div><span></span><span class="icon">&#59835;</span></div></div>
+  <div class="mybutton c5"><div><span></span><span class="icon">&#59710;</span></div></div>
+  <div class="mybutton c6"><div><span></span><span class="icon">&#59795;</span></div></div>
+</div>
+<div id="gray"></div>
+<div><img id="bgImage"></div>
+<div id="about" style="display:none;">
+<h1>csTimer version Unspecified - Professionel Speedcubing/Trænings stopur</h1>
+<p>Language: <select onchange="javascript:location.href=this.value;"><option value="#">&#127760;</option><option value="?lang=en-us">English</option>
+<option value="?lang=ar-sa">العربية</option>
+<option value="?lang=bn-bd">বাংলা</option>
+<option value="?lang=ca-es">Català</option>
+<option value="?lang=cs-cz">Čeština</option>
+<option value="?lang=da-dk">Dansk</option>
+<option value="?lang=de-de">Deutsch</option>
+<option value="?lang=el-gr">Ελληνικά</option>
+<option value="?lang=es-es">Español</option>
+<option value="?lang=fa-ir">فارسی</option>
+<option value="?lang=fi-fi">Suomi</option>
+<option value="?lang=fr-fr">Français</option>
+<option value="?lang=he-il">עברית</option>
+<option value="?lang=hi-in">हिन्दी</option>
+<option value="?lang=hr-hr">Hrvatski</option>
+<option value="?lang=hu-hu">Magyar</option>
+<option value="?lang=it-it">Italiano</option>
+<option value="?lang=ja-jp">日本語</option>
+<option value="?lang=ko-kr">한국어</option>
+<option value="?lang=lv-lv">Latviešu</option>
+<option value="?lang=nl-nl">Nederlands</option>
+<option value="?lang=no-no">Norsk</option>
+<option value="?lang=pl-pl">Polski</option>
+<option value="?lang=pt-pt">Português</option>
+<option value="?lang=ro-ro">Română</option>
+<option value="?lang=ru-ru">Русский</option>
+<option value="?lang=sk-sk">Slovenčina</option>
+<option value="?lang=sl-si">Slovenski</option>
+<option value="?lang=sr-sp">Српски</option>
+<option value="?lang=sv-se">Svenska</option>
+<option value="?lang=tr-tr">Türkçe</option>
+<option value="?lang=uk-ua">Українська</option>
+<option value="?lang=vi-vn">Tiếng Việt</option>
+<option value="?lang=zh-cn">简体中文</option>
+<option value="?lang=zh-tw">繁體中文</option>
+<option value="https://crowdin.com/project/cstimer">Help translation</option></select></p>
+<h2>Introduktion</h2>
+<p>csTimer er et professionelt stopur designet til hurtigløsere af professorterninger, der giver:</p>
+<ul>
+<li>Mængden af blandingsalgoritmer, herunder <strong>alle WCA-officielle begivenheder</strong>varianter af specielle terninger, <strong>træningsblandinger</strong> for specifikke deltrin (f. eks. . <strong>F2L, OLL, PLL, ZBLL</strong>, og kan filtrere tilfælde) osv.</li>
+<li>Mange statistikfunktioner, understøttelse af <strong>tidsdelt tiddstagning</strong>; <strong>Uendeligt antal sessioner</strong>, sessions-opdeling/sammenskædning osv.</li>
+<li>Adskillelige muligheder, som <strong>Kryds, Xkryds, 2x2x2 side, Skæv side, SQ1 form</strong>, for læring eller træning af disse deltring</li>
+<li>Andre tillægsværktøj, som for eksempel blandingsbillede, 8-sekunders inspektion (stemme) advarsel, metronom, parti-blandingsgenerator osv.</li>
+<li>Backup funktion, For at undgå manglende data, kan du sikkerhedskopiere dine løsninger til lokale filer, csTimers' servere eller Google.</li>
+</ul>
+<p>csTimer understøtter de fleste moderne browsere, på mobiltelefon og tablet, du kan tilføje csTimer til din startskærm, og det vil fungere som en integreret APP.</p>
+<p>csTimer udnytter browser-cache, som kun bruger trafik, når du åbner den for første gang. Derefter er csTimer i stand til at arbejde uden netværksforbindelse (undtagen funktioner som backup)</p>
+<h3>Ophavsret</h3>
+<p>csTimer er open source software, der følger GPLv3. Hvis du har forslag eller kommentarer til csTimer, bedes du indsende dem <a class="click" href="https://github.com/cs0x7f/cstimer/issues" title="">her</a></p>
+<p>Skrevet af: <a href="mailto:cs0x7f@gmail.com">Shuang Chen (cs0x7f@gmail.com)</a></p>
+<p>UI designet af: <a href="mailto:liebe7@126.com">Yue Zhang (liebe7@ 126.com)</a></p>
+<h2>Basis funktioner</h2>
+<ul>
+<li><strong>Hvordan starter du tidstagning</strong> - Hold mellemrumstasten (eller både venstre og højre CTRL taster, eller rør skærmen på mobile enheder) og vent på, at tiden bliver grøn. Stopuret vil starte når mellemrumstasten er sluppet. Tryk på en hvilken som helst tast for at stoppe tiden og løsningstiden vil være registreret.</li>
+<li><strong>UI beskrivelse</strong> - Der er 6 knapper nær logoet af csTimer: Valg, eksport, blanding, list tider, doner, værktøj, klik på <strong>blanding</strong>, <strong>list tider</strong>, <strong>værktøj</strong> for at åbne det tilsvarende funktionspanel.</li>
+<li><strong>Blandings panel</strong> - I blandingspanelet, kan du vælge blandingstype, sætte blandingslængde og tilfælde-filter (hvis tilgængeligt), gennemgå tidligere blandinger generere næste blandning.</li>
+<li><strong>Listetider panel</strong> - I tidslistepanel, kan du åbne sessioner ved at klikke "Session", vælge/tilføje/slette session, tøm session med knappen ved siden af, så du kan se nuværende enkelt/gennemsnit, bedste enkelt/gennemsnit, og hele tidslisten.</li>
+<li><strong>Værktøjspanel</strong> - I værktøjspanelet kan du vælge specifikke hjælpefunktioner, herunder blandingsbillede, blandingsgeneratorer, løsere, andre former for statistik osv.</li>
+</ul>
+<h2>Genvejstaster</h2>
+<table class="table" style="display: inline-block;">
+<tr><th>Key</th><td>Function</td></tr>
+<tr><th>Alt + 1</th><td>Scramble type to Square-1</td></tr>
+<tr><th>Alt + 2 ~ 7</th><td>Scramble type to 2x2x2~7x7x7</td></tr>
+<tr><th>Alt + p/m/c/s/f</th><td>Scramble type to pyra/megaminx/clock/skewb/FTO</td></tr>
+<tr><th>Alt + i</th><td>Scramble type to input</td></tr>
+<tr><th>Alt + d</th><td>Remove all solves in current session</td></tr>
+<tr><th>Ctrl/Alt + z</th><td>Remove the latest solve</td></tr>
+<tr><th>Alt + up/down</th><td>To next/last session</td></tr>
+<tr><th>Alt + left/right</th><td>Display last/next scramble</td></tr>
+<tr><th>Ctrl + 1/2/3</th><td>The latest solve is OK/+2/DNF</td></tr>
+<tr><th>Ctrl + Alt + t/i/s/v/g/q/b/l</th><td>Entering in times with timer/typing/stackmat/virtual/bluetooth cube/qcube/bluetooth timer/last layer</td></tr>
+</table>
+
+<table class="table" style="display: inline-block;">
+<tr><th>Gesture</th><td>Function</td></tr>
+<tr><th>Up left</th><td>The latest solve is DNF</td></tr>
+<tr><th>Up</th><td>The latest solve is +2</td></tr>
+<tr><th>Up right</th><td>The latest solve is OK</td></tr>
+<tr><th>Left</th><td>Last scramble</td></tr>
+<tr><th>Right</th><td>Next scramble</td></tr>
+<tr><th>Down left</th><td>Add comment to the latest solve</td></tr>
+<tr><th>Down</th><td>Remove the latest solve</td></tr>
+<tr><th>Down right</th><td>Check the latest solve</td></tr>
+</table>
+
+<table class="table" id="vrckey" style="display: inline-block;">
+<tr><th colspan=10>Virtuel Terning Nøglekort</th></tr>
+</table>
+
+<h2>Detaljer omkring indstillinger</h2>
+<ul>
+<li><strong data="opt_ahide">Gem alle elementer når du tager tid</strong>. Skjul logo og alle paneler under tidstagning.</li>
+<li><strong data="opt_useMilli">brug millisekunder</strong>. Vis millisekund, uanset om det er kontrolleret, nøjagtigheden af csTimer er 1 millisekund.</li>
+<li><strong data="opt_timeFormat">tids format</strong>. Tidsformat der skal vises.</li>
+<li><strong data="opt_atexpa">Auto Export (per 100 løsning)</strong>. Hvis ifyldt, vil csTimer automatisk eksportere løsningerne pr. 100 løsning til det angivne sted, lokal fil, csTimer server eller Google Storage.</li>
+<li><strong data="opt_expp">Importer ikke-seneste data</strong>. Hvis du har uploadet flere sikkerhedskopier, kan du importere fra en af de til 10 senest uploadede sikkerhedskopier, hvis du ved et uheld uploader en tom backup, vil denne indstilling hjælpe dig med at hente dine løsninger.</li>
+<li><strong data="opt_useLogo">Tip beskeder i logo</strong>. csTimers Logo vil fungere som et displaypanel, der anmoder om en række oplysninger, du kan være interesseret i, såsom at slå din personlige rekord.</li>
+<li><strong data="opt_showAvg">Vis Gns Etiket</strong>. To linjer af etiketter er vist under stopuret, de nuværende to gennemsnit, som standard; ao5 og ao12.</li>
+<li><strong data="opt_zoom">Zoom</strong>. Du kan med denne indstilling, justere størrelser af alle elementer.</li>
+<li><strong data="opt_font">Vælg timerens font</strong>. Skrifttype for stopuret.</li>
+<li><strong data="opt_uidesign">UI design er</strong>. Du kan med denne indstilling ændre UI design til materiale-lignende eller skjule skygger.</li>
+<li><strong data="opt_view">UI stil er</strong>. Skift mellem skrivebords- og mobilvisning.</li>
+<li><strong data="opt_wndScr">Blandingspanel visuelle stil</strong>. Gør blandingspanel indlejret.</li>
+<li><strong data="opt_wndStat">Statistikpanel visuelle stil</strong>. Gør tidslistepanel indlejret.</li>
+<li><strong data="opt_wndTool">Værktøjpanels visuelle stil</strong>. Gør værktøjsspanel indlejret.</li>
+<li><strong data="opt_bgImgO">baggrunds billede gennemsigtigheds</strong>. Gennemsigtighed af baggrundsbilledet.</li>
+<li><strong data="opt_bgImgS">baggrunds billede</strong>. Du kan vælge dit eget billede som baggrundsbillede, dog kun fra https webadresser, på grund af sikkerhedskravet i browseren.</li>
+<li><strong data="opt_timerSize">timer størrelse</strong>. Indstil størrelsen på stopuret.</li>
+<li><strong data="opt_smallADP">brug lille font efter decimal punkt</strong>. Brug en mindre skriftstørrelse for decimaler i stopuret.</li>
+<li><strong data="opt_color">vælg farve tema</strong>. Select color schemes of csTimer. Click csTimer's logo to show more color schemes.</li>
+<li><strong data="opt_useMouse">Brug musetimer</strong>. Brug musen til at starte stopuret, genvejstaster vil også være tilgængelig.</li>
+<li><strong data="opt_useIns">brug WCA inspektion</strong>. Aktiver WCA inspektion procedure, som er en 15-sekunders nedtælling, automatisk +2/DNF straf vil også være aktiveret, hvis du inspicerer i mere end 15 sekunder.</li>
+<li><strong data="opt_voiceIns">stemme advarsel af WCA inspektion</strong>. Advarsel ved 8/12'erne af inspektion, for at simulere advarsel fra dommer i WCA-konkurrencer.</li>
+<li><strong data="opt_voiceVol">Stemme lydstyrke</strong>. Stemmeniveau af førnævnte advarsel.</li>
+<li><strong data="opt_input">Put tid ind med</strong>. csTimer er i stand til at tilføje løsninger på flere måder; Manuelt input, Automatisk optagelse via et stackmat-ur, oprette forbindelse til en bluetooth terning eller virtuel professor terning, keyboard stopur.</li>
+<li><strong data="opt_intUN">Enhed ved indtastning af heltal</strong>. Måleenheden når du indtaster et heltal XXX i input-boksen (sekunder, centisekunder eller millisekunder)?</li>
+<li><strong data="opt_timeU">Timer opdatering er</strong>. Hvordan stopuret opdateres under tidstagning.</li>
+<li><strong data="opt_preTime">Tid at holde mellemrumsknappen inde(sekunder(s))</strong>. Hvor længe mellemrumstasten skal holdes før stopuret bliver grøn.</li>
+<li><strong data="opt_phases">multi-fase</strong>. Antal faser: Tryk på en tast for at markere et splittid, under tidstagning.</li>
+<li><strong data="opt_stkHead">Brug Stackmat status information</strong>. Stackmat vil rapportere sin status, eks. om venstre eller højre område er rørt, så csTimer er i stand til at bruge disse oplysninger, bemærk dog at datafejl kan opstå og forårsage uventet adfærd.</li>
+<li><strong data="opt_scrSize">blanding størrelse</strong>. Størrelse på blandingstekst.</li>
+<li><strong data="opt_scrASize">Automatisk blandingsstørrelse</strong>. Størrelsen af blandingsteksten justeres automatisk med afhængig af blandingen, hvilket hænger sammen med tidligere indstilling.</li>
+<li><strong data="opt_scrMono">monospaced blanding</strong>. Brug monospace skrifttype til blandingstekst.</li>
+<li><strong data="opt_scrLim">Begræns højden af blandings området</strong>. I tilfælde af blandingsteksten fylder mere end der er plads til, vil der vises en rullebjælke for at undgå at forstørre blandingspanelet.</li>
+<li><strong data="opt_scrAlign">Justering af blandings området</strong>. Justering af hele blandingsområdet, inkluderer valg af blandingstype.</li>
+<li><strong data="opt_preScr">pre-scramble</strong>. Pre rotationer før blanding, som bruges til virtuelle professorterninger og blandingsbillede.</li>
+<li><strong data="opt_scrNeut">Color neutral</strong>. If turned on, the position/first-layer color of some training scrambles will be random.</li>
+<li><strong data="opt_scrEqPr">Probabilities for training-scramble states</strong>. For training scrambles, the probability of each case can be set to: follow the probability of the actual solving process; or let all cases appear with equal probability; or let all cases appear randomly in sequence (that is, to ensure that all N cases appear at least once in the next 2 N scrambles).</li>
+<li><strong data="opt_scrFast">Brug hurtig blanding til 4x4x4 (ikke officiel)</strong>. Oficielle WCA blandinger kræver mange beregnings resurser. Brug denne indstilling for tilfældig blanding af 4x4x4.</li>
+<li><strong data="opt_scrKeyM">Marker nøgle rotationer i blanding</strong>. Marker et nøgletræk i blandingen, f.eks. det træk, der tager tilstanden væk fra dets firkantede form i SQ1-blandinger.</li>
+<li><strong data="opt_scrClk">Handling ved klik på blanding</strong>. Handling når du klikker på blandingsteksten; Kopiér blanding eller generer næste blanding.</li>
+<li><strong data="opt_trim">Antal af de bedste løsninger fjernet</strong>. Antal af løsninger fjernet i top og bund af løsninger ved beregning af gennemsnit.</li>
+<li><strong data="opt_statsum">vis sammendrag inden tidslisten</strong>. Vis statistiktabellen før tidslisten.</li>
+<li><strong data="opt_statthres">Vis tidsmål for sessionens bedste</strong>. In the statistics table, the time required to refresh personal best after next solve is displayed. "N/A" means the next solve will not refresh PB no matter how fast it is, "&#8734;" means any time except DNF will refresh PB.</li>
+<li><strong data="opt_printScr">print blanding(erne) i statistikker</strong>. Udskriv blanding i statistik.</li>
+<li><strong data="opt_printDate">Udskriv løsningsdato i statistik</strong>. Udskriv løsningdato i statistik.</li>
+<li><strong data="opt_imrename">omdøb session umiddelbart efter oprettelsen</strong>. Omdøb session efter oprettelse.</li>
+<li><strong data="opt_scr2ss">Opret ny session, når du skifter blandings type</strong>. Opret session ved skift af blandingstype.</li>
+<li><strong data="opt_statinv">Omvendt tidsliste</strong>. Invertere tidslisten, således de seneste løsninger er i bunden af tidslisten.</li>
+<li><strong data="opt_statclr">Aktivér tømning af session</strong>. Når deaktiveret, vil en '+'-knap (til oprettelse af session) erstatte 'X'-knappen ved siden af sessionsvælgeren, så når du klikker på knappen, vil der blive oprettet en ny session i stedet for at rydde sessionen.</li>
+<li><strong data="opt_absidx">Vis absolut indeks i statistikrapport</strong>. Vis absolut indeks i session i stedet for 1 til antal løsninger (eks. 1/2/3 for mo3) i runde statistikker.</li>
+<li><strong data="opt_rsfor1s">Vis statistik når du klikker på løsning</strong>. Når du klikker på den første række af tidslisten, vises en afrundet statistik for en enkelt løsning.</li>
+<li><strong data="opt_statal">Statistiske indikatorer</strong>. Statistisk indikator for statistikktabel (aoX og moX er tilgængelig).</li>
+<li><strong data="opt_delmul">Tillad flere sletninger</strong>. Mulighed for at slette flere tider/løsninger, for at undgå misforståelser vil den valgte tid/løsningen være den ældste tid/løsningen som slettes.</li>
+<li><strong data="opt_disPrec">tidsfordeling præcision</strong>. Tidsinterval for tidsfordelingsværktøjet.</li>
+<li><strong data="opt_solSpl">Vis løsning progressivt</strong>. Hvis valgt, vises kun længden af en løsning, og man kan se løsningen trin for trin, ellers vises hele  løsningen.</li>
+<li><strong data="opt_imgSize">Blandings billed størrelse</strong>. Størrelsen af blandingsbillede.</li>
+<li><strong data="opt_NTools">nummer af værktøj</strong>. csTimer er i stand til at vise op til 4 værktøjer samtidigt.</li>
+<li><strong data="opt_useKSC">brug tastatur genvej</strong>. Use keyboard shortcut to switch scramble type, generate next scramble, switch between sessions. Click csTimer's logo to show details.</li>
+<li><strong data="opt_useGES">Use gesture control</strong>. Use gestures (swiping in different directions) to switch OK/+2/DNF, add comments, generate next scramble, etc. Also available on non-touch screen devices when mouse timer is enabled. Click csTimer's logo to show details.</li>
+<li><strong data="opt_vrcSpeed">VRC base hastighed (TPS)</strong>. Basis rotationshastighed på den virutelle professorterning. Hastigheden vil stige, hvis der er flere træk.</li>
+<li><strong data="opt_vrcMP">flerfaset</strong>. Automatisk flerfase deling for virtuel professorterning og bluetooth terning.</li>
+<li><strong data="opt_giiMode">Bluetooth terning-tilstand</strong>. Usage mode of smart cube: In normal mode, you need to manually scramble the cube until it is consistent with the scrambled state; in training mode, after pressing the space (or touching the screen on the touch screen), the virtual cube will directly change to the scrambled state. You need to solve virtual cube partially (depends on scramble, e.g. permutation of last layer is not checked in oll training) instead of physical cube; In continuous training mode, in addition to training mode, once the virtual cube is solved, you will directly enter the next solve without pressing space. You can also press ESC (on a touch screen, hold the screen for 2 seconds) to exit the solve.</li>
+<li><strong data="opt_giiVRC">Vis virtuel Bluetooth terning</strong>. Vis en virtuel professorterning i stopuret ved tilslutning af en bluetooth terning.</li>
+<li><strong data="opt_giiSD">Marker blandet efter pause i blanding</strong>. For en bluetooth terning, kan csTimer ikke vide, om et træk er til en blanding eller løsning.</li>
+<li><strong data="opt_giiSK">Marker blandet med mellemrumstast</strong>. Når mellemrumstasten trykkes, er bluetooth terningen markeret blandet. Ethvert træk efter, vil behandles som start af løsning og start af stopuret.</li>
+<li><strong data="opt_giiSM">Marker blandet ved udførelse</strong>. Brug specifikke sekvenser på bluetooth terningen for at registrere den som blandet.</li>
+<li><strong data="opt_giiBS">Bip ved blandet markering </strong>. Bip når nogle af sekvnerserne registreres.</li>
+<li><strong data="opt_giiRST">Nulstil bluetooth terning ved tilslutning</strong>. Ved tilslutning til en bluetooth terning, vil csTimer opdage, om den er løst. Hvis ikke, kan det være nogle hardware problemer, eller at terningen ikker er løst.</li>
+<li><strong data="opt_giiAED">Automatisk hardware fejl opdagelse</strong>. Nogle bluetooth terninger vil miste nogle træk på grund af hardwarefejl, csTimer vil forsøge at opdage sådanne tilfælde.</li>
+</ul>
+<h2>Værktøjs detaljer</h2>
+<ul>
+<li><strong data="tool_scrgen">Antal blandinger</strong>. Du er i stand til at generere op til 999 blandinger med et enkelt klik med dette værktøj.</li>
+<li><strong data="tool_cfm">Bekræft tid</strong>. Værktøj til at se nuværende løsninger med kommentarer, blanding, løsningsdato og rekonstruktion hvis tilgængelig, hvilket også er dialogen du ser, når du klikker på en løsning.</li>
+<li><strong data="tool_hugestats">Krydssessions statistik</strong>. Du er i stand til at udføre kryds-session statistik med dette værktøj.</li>
+<li><strong data="tool_stats">Statistiker</strong>. Statistisktabel i stil med tabellen i tidslistepanelet.</li>
+<li><strong data="tool_distribution">Tidsfordeling</strong>. Tidsfordeling og stabilitetsanalyse, &lt;X Y/Z betyder, at der i alt Y løsninger mindre end X sekunder, og alle de nyeste Z løsninger er mindre end X sekunder i nuværende session.</li>
+<li><strong data="tool_trend">Tidsudvikling</strong>. Viser en trendkurve for alle løsninger i den aktuelle session.</li>
+<li><strong data="tool_dlystat">Daglig statistik</strong>. Tæl antallet af løsninger pr. dag/uge/måned/år.</li>
+<li><strong data="tool_image">vis blanding</strong>. Blandingsbillede for at bekræfte en korrekt blanding, alle WCA terninger understøttes.</li>
+<li><strong data="tool_roux1">Løsere &gt; løs Roux S1</strong>. Roux 1 trings løser, som løser en 1x2x3 blok.</li>
+<li><strong data="tool_eoline">Løsere &gt; løs EOLine</strong>. EO linje løser, som løser orienteringer af alle 12 kanter, og positioner af DF og DB kanter.</li>
+<li><strong data="tool_cross">Løsere &gt; løs kryds</strong>. Kryds løser, som løser DF, DL, DR, DB kanter.</li>
+<li><strong data="tool_222face">Løsere &gt; 2x2x2 side</strong>. 2x2x2 side løser, som løser én side på en 2x2x2 terning.</li>
+<li><strong data="tool_333cf">Løsere &gt; Cross + F2L</strong>. Kryds og F2L løser, som løser kryds og 4 F2L med AI, så løsningen kan adskille sig betydeligt fra menneskelige løsninger.</li>
+<li><strong data="tool_333roux">Løsere &gt; Roux S1 + S2</strong>. Roux 1. og 2. trins løser, som først løser en 1x2x3 blok på venstre side og derefter en 1x2x3 blok på højre side med R, M, r, U.</li>
+<li><strong data="tool_333petrus">Løsere &gt; 2x2x2 + 2x2x3</strong>. Petrus 1. og 2. trin løser, som først løser en 2x2x2 blok til venstre og derefter udvider den til 2x2x2x3 på venstre side.</li>
+<li><strong data="tool_333zz">Løsere &gt; EOLine + ZZF2L</strong>. Eoline og ZZF2L løser, som først løser EOLine og derefter løser en af venstre 1x2x3 eller højre 1x2x3 og til sidst den anden 2x2x3.</li>
+<li><strong data="tool_sq1cs">Løsere &gt; SQ1 S1 + S2</strong>. FK1 1. og 2. trin løser, som først løser formen af FK1 og derefter opdeler U og D stykker.</li>
+<li><strong data="tool_pyrv">Løsere &gt; Pyraminx V</strong>. Pyraminx V løser, som løser tre hjørner og to kanter og former et 'V' mønster til pyraminx.</li>
+<li><strong data="tool_skbl1">Løsere &gt; Skewb Face</strong>. Skewb side solver, som løser et lag af skewb, dvs. 1 midt og 4 nabohjørner.</li>
+<li><strong data="tool_giikerutil">Bluetooth Terning</strong>. Hjælpeværktøj til bluetooth-terning, som er i stand til at vise nuværende status, batteristrøm, rekonstruktion i realtid osv.</li>
+<li><strong data="tool_mtrnm">metronom</strong>. Metronom, ud over at bippe ved en bestemt frekvens, kan du også få den til at bippe et bestemt tidsinterval efter at du har startet løsningen.</li>
+<li><strong data="tool_syncseed">Regulær blanding</strong>. Du kan få samme blandinger som en ven hvis i sætter samme seed</li>
+<li><strong data="tool_stackmatutil">stackmat</strong>. Hjælpeværktøj til Stackmat, som er i stand til at se status, styrke og støjniveau på signalet, osv.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a class="click" href="https://cubingchina.com/" title="">Cubing China</a></li>
+<li><a class="click" href="/new/" title="">csTimer beta version</a></li>
+<li><a class="click" href="/src/" title="">csTimer beta version med ukomprimerede filer</a></li>
+<li><a class="click" href="https://github.com/cs0x7f/cstimer" title="">csTimer kildekode</a></li>
+<li><a class="click" href="/2019.12.24/" title="">csTimer version 2019.12.24</a></li>
+<li><a class="click" href="/2018.11.05/" title="">csTimer version 2018.11.05</a></li>
+<li><a class="click" href="/2015.12.12/" title="">csTimer version 2015.12.12</a></li>
+<li><a class="click" href="/2012.03.15/" title="">csTimer version 2012.03.15</a></li>
+<li><a class="click" href="/2012.02.29/" title="">csTimer version 2012.02.29</a></li>
+</ul>
+<h2>Farveskemaer</h2>
+<ul style="font-family: monospace; padding-left:0;">
+<li><a class="click" href="#000#efc#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#fff#000#555#888#aaa#000#aaa"></a></li>
+<li><a class="click" href="#9aa#023#034#b80#28d#678#034"></a></li>
+<li><a class="click" href="#fff#000#000#000#fff#fff#000"></a></li>
+<li><a class="click" href="#000#fff#ccc#ddd#555#fff#888"></a></li>
+<li><a class="click" href="#000#ffe#ff9#ff0#00f#fa0#000"></a></li>
+<li><a class="click" href="#fff#600#668#408#ccf#0ff#000"></a></li>
+<li><a class="click" href="#678#ffe#eed#ffe#28d#678#eed"></a></li>
+<li><a class="click" href="#fff#227#9c3#563#580#dad#000"></a></li>
+<li><a class="click" href="#000#0ff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#af0#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#cff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#fd8#fb6#fa5#734#000#fb6"></a></li>
+<li><a class="click" href="#000#fff#fff#fff#00f#ff0#000"></a></li>
+<li><a class="click" href="#0f0#000#333#666#ccc#0f0#333"></a></li>
+<li><a class="click" href="#0ff#000#000#000#0ff#0ff#000"></a></li>
+<li><a class="click" href="#555#bba#ddc#edc#750#761#ddc"></a></li>
+<li><a class="click" href="#99a#203#304#70b#82d#508#204"></a></li>
+<li><a class="click" href="#e80#111#517#406#fff#fff#111"></a></li>
+<li><a class="click" href="#fc4#023#034#c32#28d#000#034"></a></li>
+<li><a class="click" href="#fff#000#444#e31#fe4#18f#fff"></a></li>
+<li><a class="click" href="#fff#09d#06a#f70#fff#fff#000"></a></li>
+<li><a class="click" href="#fff#69c#235#47b#fff#fff#124"></a></li>
+<li><a class="click" href="#fff#922#374#922#000#000#eb4"></a></li>
+<li><a class="click" href="#19b#bff#cff#aef#3ce#19b#cff"></a></li>
+<li><a class="click" href="#fff#000#000#666#fff#fff#000"></a></li>
+<li><a class="click" href="#9aa#023#034#157#169#678#034"></a></li>
+<li><a class="click" href="#584#cba#ddc#edc#750#761#edc"></a></li>
+<li><a class="click" href="#888#000#000#333#ccc#7d4#000"></a></li>
+<li><a class="click" href="#b00#000#000#000#c00#c00#000"></a></li>
+</ul>
+<div class="donate helptable" style="line-height:1.5em;">
+<h2>Hardware compatible with csTimer</h2>
+<p>In addition to timing by keyboard, csTimer also supports Bluetooth Smart Cubes and Smart Timers.</p>
+<p>If you use a smart cube, csTimer will record the detailed solution of each of your solves and provide more statistics and practice functions (e.g. CFOP automatic segmentation, etc.)</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0CGDHVJBL?tag=cstimer-20#" title="">Gan 12 ui FreePlay</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B083TW9WFT?tag=cstimer-20#" title="">Gan Halo Bluetooth Timer</a></li>
+</ul>
+<h2>Recommended products</h2>
+<p>Here are some professional cubes or hardwares.</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0182KR2LO?tag=cstimer-20#" title="">G5 Stackmat</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B086PNKX2P?tag=cstimer-20#" title="">Gan 356 M</a></li>
+</ul>
+<h2>Donate directly</h2>
+<p>Tak for din støtte til csTimer! Din donation vil blive brugt til at understøtte vores udviklings- og vedligeholdelsesomkostninger.</p>
+<p>Hvis du ønsker at give en donation via PayPal, skal du klikke på knappen nedenfor eller via <a class="click" href="https://www.paypal.me/cs0x7f" title="">PayPal.me</a>.</p>
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="NW25HME3QUEZY">
+<input type="image" src="data:image/gif;base64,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" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+</form>
+<p>Du kan også donere til os med Alipay ved at skanne den næste todimensionelle kode eller betale til kontoen: cs0x7f@gmail.com</p>
+<p><img style="display:inline-block; width:10em; height:10em;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAIAAAAABMCaAAABoklEQVR42u3aUY6DMAwFQO5/6e0JViq1XwjO5LOqIAxSHJ5z/RnlcSGACHEk4hUY/974i/9/83vlXl3PBREixPmIpYX25oNVrl95GV3PBREixLMQ05OuXD9RoG5fByJEiBCfnDREiBAhDkashAulTTJEiBAhbhJAJIKM41IciBAhLkOMNHQ2+P313T6IECEuQ9z60FBTcYjMDSJEiCMRKx//K4tMYvNcOkwAESLEoxBXNukTwW1XKAsRIsRzEZ9CqUAkClQpxYEIEeIYxApo1+b2qeK2xRcLRIgQH0dMLPaVSVeg080piBAhzkdMB59dQWn6BTxWnSFChLgtYrqAlCYdPmwVCWUhQoQ4HjFRZBIHCBIbeIgQIUJs/WhPLPDhxhlEiBDPQkyPdIFKo99OtiFChPhqxHRzZ+Xho3SwAhEixLMQ0wt/2wOEN+dtoSxEiBDHIO7QhFrZtLr94iFChAgx1AzqKmgrwwiIECFC7ERMh69dG2yIECFCXBFAVIpAegP/mhQHIkSIUcSVjar0hjkeJEOECHEkovFjIUUAEeKU8QE0apeVMce/LwAAAABJRU5ErkJggg=="></p>
+<p>Mange TAK for din donation</p>
+</div>
+<div class="instruction">
+<p><strong>I tilfælde af fejl skal du kontrollere, at Bluetooth er aktiveret på dit system!</strong></p>
+<p>Browseren skal understøtte Web Bluetooth API. Overvej at bruge kompatibel browser, det bedste valg er:</p>
+<ul>
+<li>Chrome på macOS, Linux, Android eller Windows</li>
+<li>Bluefy på iOS</li>
+</ul>
+<p>Also you can check complete list of <a class="click" href="https://github.com/WebBluetoothCG/web-bluetooth/blob/main/implementation-status.md" title="">supported browsers</a>.</p>
+<p>For some bluetooth cubes, we need you to provide the MAC address of your cube to decrypt the data. <strong>csTimer is able to automatically read MAC address of the cube if you properly setup your browser:</strong></p>
+<ul>
+<li>Chrome: enable chrome://flags/#enable-experimental-web-platform-features flag in browser settings.</li>
+<li>Bluefy: turn on Enable BLE Advertisements option in browser settings.</li>
+</ul>
+<p>If you have difficulties with cube MAC address, you may read <a class="click" href="https://gist.github.com/afedotov/52057533a8b27a0277598160c384ae71" title="">GAN Smart Cubes MAC address FAQ</a>.</p>
+</div></div>
+<table id="timer" border="0"><tbody>
+<tr><td id="container">
+<div id="lcd"></div>
+<div id="avgstr"></div>
+</td></tr>
+</tbody></table>
+<table id="rtimer" border="0" style="position:absolute; right:0%; height:100%;"><tbody>
+<tr><td id="multiphase"></td></tr>
+</tbody></table>
+</body></html>

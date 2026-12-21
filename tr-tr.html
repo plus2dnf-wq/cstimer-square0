@@ -1,0 +1,1007 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+ <head>
+<script>(function(){var l=new URLSearchParams(location.search).get('lang');var a=["ar-sa", "bn-bd", "ca-es", "cs-cz", "da-dk", "de-de", "el-gr", "en-us", "es-es", "fa-ir", "fi-fi", "fr-fr", "he-il", "hi-in", "hr-hr", "hu-hu", "it-it", "ja-jp", "ko-kr", "lv-lv", "nl-nl", "no-no", "pl-pl", "pt-pt", "ro-ro", "ru-ru", "sk-sk", "sl-si", "sr-sp", "sv-se", "tr-tr", "uk-ua", "vi-vn", "zh-cn", "zh-tw"];if(a.indexOf(l)>=0){var f=l==='en-us'?'index.html':l+'.html';location.replace(f);}})();</script>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+  <link rel="apple-touch-icon" href="cstimer512x512.png">
+  
+  <meta name="keywords" content="sayaç, cstimer, rübik küp sayacı, çevrimiçi sayaç, web sayacı">
+  <title> csTimer - Profesyonel Rubik Küpü Çözüm/Antrenman Kronometresi </title>
+  <script type="text/javascript">
+var CSTIMER_VERSION = '2026.12.17 + Square-0';
+var LANG_SET = '|en-us|ar-sa|bn-bd|ca-es|cs-cz|da-dk|de-de|el-gr|es-es|fa-ir|fi-fi|fr-fr|he-il|hi-in|hr-hr|hu-hu|it-it|ja-jp|ko-kr|lv-lv|nl-nl|no-no|pl-pl|pt-pt|ro-ro|ru-ru|sk-sk|sl-si|sr-sp|sv-se|tr-tr|uk-ua|vi-vn|zh-cn|zh-tw';
+var LANG_STR = 'English|العربية|বাংলা|Català|Čeština|Dansk|Deutsch|Ελληνικά|Español|فارسی|Suomi|Français|עברית|हिन्दी|Hrvatski|Magyar|Italiano|日本語|한국어|Latviešu|Nederlands|Norsk|Polski|Português|Română|Русский|Slovenčina|Slovenski|Српски|Svenska|Türkçe|Українська|Tiếng Việt|简体中文|繁體中文';
+var LANG_CUR = 'tr-tr';
+var OK_LANG = 'Tamam';
+var CANCEL_LANG = 'İptal';
+var RESET_LANG = 'Sıfırla';
+var ABOUT_LANG = 'Hakkında';
+var ZOOM_LANG = 'Yakınlaştır';
+var COPY_LANG = 'Kopyala';
+var BUTTON_TIME_LIST = 'Süre<br>listesi';
+var BUTTON_OPTIONS = 'Ayarlar';
+var BUTTON_EXPORT = 'Dışa aktar';
+var BUTTON_DONATE = 'Bağış yap';
+var PROPERTY_SR = 'Bu oturumda';
+var PROPERTY_USEINS = 'WCA incelemesi kullan';
+var PROPERTY_USEINS_STR = 'Her zaman (aşağı)|Her zaman (yukarı)|BLD hariç (aşağı)|BLD hariç (yukarı)|Asla';
+var PROPERTY_SHOWINS = 'İnceleme etkinken ikon göster';
+var PROPERTY_VOICEINS = 'WCA incelemesi ses uyarısı';
+var PROPERTY_VOICEINS_STR = 'hiçbiri|erkek sesi|kadın sesi';
+var PROPERTY_VOICEVOL = 'Ses düzeyi';
+var PROPERTY_PHASES = 'çok zamanlı';
+var PROPERTY_TIMERSIZE = 'kronometre boyutu';
+var PROPERTY_USEMILLI = 'milisaniye kullan';
+var PROPERTY_SMALLADP = 'noktadan sonra küçük karakter kullan';
+var PROPERTY_SCRSIZE = 'karıştırma boyutu';
+var PROPERTY_SCRMONO = 'eş aralıklı karıştırma';
+var PROPERTY_SCRLIM = 'karıştırma bölgesinin yüksekliğini limitle';
+var PROPERTY_SCRALIGN = 'Karıştırma bölgesi hizası';
+var PROPERTY_SCRALIGN_STR = 'merkez|sol|sağ';
+var PROPERTY_SCRWRAP = 'Karıştırma Sargısı';
+var PROPERTY_SCRWRAP_STR = 'Dengeli|Normal';
+var PROPERTY_SCRNEUT = 'Renk nötr';
+var PROPERTY_SCRNEUT_STR = 'Yok|Tek yüz|Çift yüz|Altı yüz';
+var PROPERTY_SCREQPR = 'Eğitim-karışıklık durumları için olasılıklar';
+var PROPERTY_SCREQPR_STR = 'Gerçek|Eşit|Rastgele sıra';
+var PROPERTY_SCRFAST = '4x4x4 için hızlı karıştırma kullan (resmi değil)';
+var PROPERTY_SCRKEYM = 'Karıştırmada anahtar hareket(ler)ini etiketleyin';
+var PROPERTY_SCRCLK = 'Karıştır\'a tıklandığında eylem';
+var PROPERTY_SCRCLK_STR = 'Hiçbiri|Kopyala|Sonraki karıştırma';
+var PROPERTY_WNDSCR = 'Karıştırma paneli görünüm stili';
+var PROPERTY_WNDSTAT = 'İstatistik paneli görünüm stili';
+var PROPERTY_WNDTOOL = 'Aletler Paneli Görünüm Stili';
+var PROPERTY_WND_STR = 'Normal|Düz';
+var EXPORT_DATAEXPORT = 'veri içe aktar/dışa aktar';
+var EXPORT_TOFILE = 'dosyaya aktar';
+var EXPORT_FROMFILE = 'dosyadan aktar';
+var EXPORT_TOSERV = 'servera aktar';
+var EXPORT_FROMSERV = 'serverdan aktar';
+var EXPORT_FROMOTHER = 'Diğer zamanlayıcılardan oturumları içe aktar';
+var EXPORT_USERID = 'Lütfen hesabınızı girin (sadece harf veya numara)';
+var EXPORT_INVID = 'sadece harf veya numara kullanılabilir';
+var EXPORT_ERROR = 'Bir hata oluştu...';
+var EXPORT_NODATA = 'Hesabınız için veri bulunamadı';
+var EXPORT_UPLOADED = 'Yükleme başarılı';
+var EXPORT_CODEPROMPT = 'Bu kodu kaydedin veya içe aktarmak için kayıtlı kodu yazın';
+var EXPORT_ONLYOPT = 'Sadece Ayarları Dışa Aktar/İçe Aktar';
+var EXPORT_ACCOUNT = 'Hesapları dışa aktar';
+var EXPORT_LOGINGGL = 'Google hesabı ile Giriş yap';
+var EXPORT_LOGINWCA = 'WCA hesabı ile Giriş yap';
+var EXPORT_LOGOUTCFM = 'Çıkış yapmak istiyor musunuz?';
+var EXPORT_LOGINAUTHED = 'Yetkilendirildi|Veriler Alınıyor...';
+var EXPORT_AEXPALERT = 'Son yedeklemeden bu yana %d\'den fazla çözüm yapıldı';
+var EXPORT_WHICH = '%d dosyanız var, hangisinin içe aktarılması gerekiyor?';
+var EXPORT_WHICH_ITEM = '%s çözüm(ler), %t tarihinde yüklendi';
+var IMPORT_FINAL_CONFIRM = 'Bu tüm yerel verileri geçersiz kılacaktır! En azından %d oturumlar değiştirecek, %a ekleyecek ve %r çözümler kaldıracaktır. Verileri içe aktarmayı onaylıyor musunuz?';
+var BUTTON_SCRAMBLE = 'karış-<br>tırma';
+var BUTTON_TOOLS = 'Yardımcılar';
+var IMAGE_UNAVAILABLE = 'Bu karıştırma türü ile uyumlu değil';
+var TOOLS_SELECTFUNC = 'kullanım';
+var TOOLS_CROSS = 'cross çözümü';
+var TOOLS_EOLINE = 'EO Line çözümü';
+var TOOLS_ROUX1 = 'Roux S1 çözümü';
+var TOOLS_222FACE = '2x2x2 Yüzü';
+var TOOLS_GIIKER = 'Bluetooth Kübü';
+var TOOLS_IMAGE = 'karıştırmayı göster';
+var TOOLS_STATS = 'İstatistikler';
+var TOOLS_HUGESTATS = 'Oturumlar arası istatistikler';
+var TOOLS_DISTRIBUTION = 'Süre dağılımı';
+var TOOLS_TREND = 'Süre grafiği';
+var TOOLS_METRONOME = 'Metronom';
+var TOOLS_RECONS = 'Çözümleme';
+var TOOLS_RECONS_NODATA = 'Çözüm bulunamadı.';
+var TOOLS_RECONS_TITLE = 'insp|exec|turn|tps';
+var TOOLS_TRAINSTAT = 'Antrenman İstatistikleri';
+var TOOLS_TRAINSTAT_UNSUPPORTED = 'Please select a supported training scramble type';
+var TOOLS_TRAINSTAT_AUTO = 'Auto';
+var TOOLS_BLDHELPER = 'Gözü Bağlı Yardımcısı';
+var TOOLS_CFMTIME = 'Süreyi doğrula';
+var TOOLS_SOLVERS = 'Çözücüler';
+var TOOLS_DLYSTAT = 'Günlük İstatistikler';
+var TOOLS_DLYHEAT_CURSESSION = 'Current Session';
+var TOOLS_DLYHEAT_ALLSESSION = 'All Sessions';
+var TOOLS_DLYSTAT1 = 'Periyot|Gün Başlangıcı|Hafta';
+var TOOLS_DLYSTAT_OPT1 = 'Gün|Hafta|Ay|Yıl';
+var TOOLS_DLYSTAT_OPT2 = 'Paz|Pzt|Sal|Çrş|Prş|Cum|Cmt';
+var TOOLS_SYNCSEED = 'Yaygın Karışım';
+var TOOLS_SYNCSEED_SEED = 'Tohum';
+var TOOLS_SYNCSEED_INPUT = 'Giriş Tohumu';
+var TOOLS_SYNCSEED_30S = 'Use 30s Seed';
+var TOOLS_SYNCSEED_HELP = 'If enabled, scramble will only depend on the seed and scramble settings.';
+var TOOLS_SYNCSEED_DISABLE = 'Disable current seed?';
+var TOOLS_SYNCSEED_INPUTA = 'Input a value (a-zA-Z0-9) as seed';
+var TOOLS_BATTLE = 'Çevrimiçi Mücadele';
+var TOOLS_BATTLE_HEAD = 'Oda|Odaya Katıl';
+var TOOLS_BATTLE_TITLE = 'Sıra|Durum|Zaman';
+var TOOLS_BATTLE_STATUS = 'Hazır|İnceleme|Çözülüyor|Çözüldü|Kayıp';
+var TOOLS_BATTLE_INFO = 'Arkadaşınızla mücadele odasına katılın, sonra birlikte mücadele edeceksiniz.';
+var TOOLS_BATTLE_JOINALERT = 'Lütfen Oda ID\'si girin';
+var TOOLS_BATTLE_LEAVEALERT = 'Mevcut odadan ayrıl';
+var OLCOMP_UPDATELIST = 'Yarışma Listesini Yenile';
+var OLCOMP_VIEWRESULT = 'Sonuçları Görüntüle';
+var OLCOMP_VIEWMYRESULT = 'Geçmişim';
+var OLCOMP_START = 'Başlat!';
+var OLCOMP_SUBMIT = 'Gönder';
+var OLCOMP_SUBMITAS = 'Olarak Gönder';
+var OLCOMP_WCANOTICE = 'WCA Hesabınız Olarak Gönder? (Gönderdikten sonra tanınmazsa yeniden giriş yapın)';
+var OLCOMP_OLCOMP = 'Online Yarışma';
+var OLCOMP_ANONYM = 'Anonim';
+var OLCOMP_ME = 'Ben';
+var OLCOMP_WCAACCOUNT = 'WCA hesabı';
+var OLCOMP_ABORT = 'Yarışmayı iptal edip sonuçları mı gösterelim?';
+var OLCOMP_WITHANONYM = 'Anonim Olarak';
+var PROPERTY_IMGSIZE = 'Karıştırma resmi boyutu';
+var PROPERTY_IMGREP = 'Karıştırılmış resme tıklandığında sanal küp animasyonunu göster';
+var TIMER_INSPECT = 'incele';
+var TIMER_SOLVE = 'çöz';
+var PROPERTY_USEMOUSE = 'mouse kronometresi kullan';
+var PROPERTY_TIMEU = 'kronometre güncellemesi';
+var PROPERTY_TIMEU_STR = 'güncelle|0.1s|saniye|inceleme|hiçbiri';
+var PROPERTY_PRETIME = 'boşluk tuşuna basılı tutma süresi(saniye)';
+var PROPERTY_STOPKEY = 'Stop/step timer by';
+var PROPERTY_STOPKEY_STR = 'Any key|Spacebar or letters|Spacebar';
+var PROPERTY_PHASEBEEP = 'Faz sürelerini ölçerken biple';
+var PROPERTY_ENTERING = 'süreleri girmek için kullan';
+var PROPERTY_ENTERING_STR = 'Kronometre|Yazarak|Stackmat|MoYuTimer|Sanal Küp|Bluetooth Cube|qCube|Bluetooth Timer|Son katman çalışması';
+var PROPERTY_INTUNIT = 'Süre giriş formatı';
+var PROPERTY_INTUNIT_STR = 'saniye|santisaniye|milisaniye';
+var PROPERTY_COLOR = 'renk teması seç';
+var PROPERTY_COLORS = 'yazı rengi|arkaplan rengi|panel rengi|buton rengi|bağlantı rengi|Logo rengi|Logo arkaplan rengi';
+var PROPERTY_VIEW = 'UI stili';
+var PROPERTY_VIEW_STR = 'Otomatik|Mobil|Masaüstü';
+var PROPERTY_UIDESIGN = 'Arayüz Tasarımı';
+var PROPERTY_UIDESIGN_STR = 'Normal|Materyal Tasarım| Gölgesiz Normal| Gölgesiz Materyal Tasarım';
+var COLOR_EXPORT = 'Lütfen içe aktarma için stringi koruyun';
+var COLOR_IMPORT = 'Dışa aktarılan stringi girin';
+var COLOR_FAIL = 'İçe aktarma başarısız oldu, yanlış veri';
+var PROPERTY_FONTCOLOR_STR = 'siyah|beyaz';
+var PROPERTY_COLOR_STR = 'manual|içe/dışa aktar...|rastgele|stil 1|stil 2|stil 3|siyah|beyaz|stil 6|solarized dark|solarized light';
+var PROPERTY_FONT = 'kronometrenin yazı tipini seç';
+var PROPERTY_FONT_STR = 'rastgele dijital|normal|dijital 1|dijital 2|dijital 3|dijital 4|dijital 5';
+var PROPERTY_FORMAT = 'zaman biçimi';
+var PROPERTY_USEKSC = 'kısayol kullan';
+var PROPERTY_USEGES = 'hareket kontrolünü kullan';
+var PROPERTY_NTOOLS = 'yardımcı sayısı';
+var PROPERTY_AHIDE = 'Zaman tutulurken her şeyi gizle';
+var SCRAMBLE_LAST = 'önceki';
+var SCRAMBLE_NEXT = 'sonraki';
+var SCRAMBLE_SCRAMBLE = 'karıştırma';
+var SCRAMBLE_SCRAMBLING = 'Karıştırma';
+var SCRAMBLE_LENGTH = 'uzunluk';
+var SCRAMBLE_INPUT = 'karıştırma(lar) içe aktar';
+var SCRAMBLE_INPUTTYPE = 'Karıştırma türü';
+var PROPERTY_VRCSPEED = 'VRC temelli hız (tps)';
+var PROPERTY_VRCORI = 'Sanal küp yönlendirmesi';
+var PROPERTY_VRCMP = 'multi-evre';
+var PROPERTY_VRCMPS = 'Yok|CFOP|CF+OP|CFFFFOP|CFFFFOOPP|Roux';
+var PROPERTY_GIIKERVRC = 'Sanal bluetooth kübü göster';
+var PROPERTY_GIISOK_DELAY = 'Beklerse Karıştırılmış Olarak işaretle';
+var PROPERTY_GIISOK_DELAYS = '2s|3s|4s|5s|Hiçbir zaman|doğru karıştırılmış';
+var PROPERTY_GIISOK_KEY = 'space basarak karıştırılmış olarak işaretle';
+var PROPERTY_GIISOK_MOVE = 'yaparak karıştırılmış işaretle';
+var PROPERTY_GIISOK_MOVES = 'U4, R4, vs.|(U U\')2, (U\' U)2, vs.|Hiçbir zaman';
+var PROPERTY_GIISBEEP = 'karıştırma işaretlendiğinde bip çal';
+var PROPERTY_GIIRST = 'Bağlandığında Bluetooth küpünü sıfırla';
+var PROPERTY_GIIRSTS = 'Her zaman|Sor|Hiçbir zaman';
+var PROPERTY_GIIMODE = 'Bluetooth Küp Modu';
+var PROPERTY_GIIMODES = 'Normal|Training|Continuous training';
+var PROPERTY_VRCAH = 'Useless pieces in huge cube';
+var PROPERTY_VRCAHS = 'Gizle|Kenar|Renk|Göster';
+var CONFIRM_GIIRST = 'Bluetooth küpü çözülmüş olarak sıfırla?';
+var PROPERTY_GIIAED = 'otomatik donanım hatası algılama';
+var scrdata = [
+	['WCA', [
+		['3x3x3', "333", 0],
+		['2x2x2', "222so", 0],
+		['4x4x4', "444wca", -40],
+		['5x5x5', "555wca", -60],
+		['6x6x6', "666wca", -80],
+		['7x7x7', "777wca", -100],
+		['3x3 gözü kapalı', "333ni", 0],
+		['3x3 en az hamle', "333fm", 0],
+		['3x3 tek el', "333oh", 0],
+		['Saat', "clkwca", 0],
+		['Megaminx', "mgmp", -70],
+		['Pyraminx', "pyrso", -10],
+		['Skewb', "skbso", 0],
+		['FTO', "ftoso", 0],
+		['kr1', "sqrs", 0],
+		['4x4 gözü kapalı', "444bld", -40],
+		['5x5 gözü kapalı', "555bld", -60],
+		['3x3 çoklu gözü kapalı', "r3ni", 5]
+	]],
+	['İçe aktar', [
+		['Dış', "input", 0],
+		['Yarışma', "remoteComp", 0],
+		['Çevrimiçi Mücadele', "remoteBattle", 0],
+		['Remote', "remoteOther", 0]
+	]],
+	['===WCA===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3', [
+		["Rastgele Durum (WCA)", "333", 0],
+		['Rastgele hamle', "333o", 25],
+		['yeniler için 3x3', "333noob", 25],
+		['sadece kenarlar', "edges", 0],
+		['sadece köşeler', "corners", 0],
+		['Gözü Bağlı Yardımcısı', "nocache_333bldspec", 0],
+		['Pattern Tool', "nocache_333patspec", 0],
+		['3x3 ayakla', "333ft", 0],
+		['Özel', "333custom", 0]
+	]],
+	['3x3x3 CFOP', [
+		['PLL', "pll", 0],
+		['OLL', "oll", 0],
+		['son bölme + son katman', "lsll2", 0],
+		['son katman', "ll", 0],
+		['ZBLL', "zbll", 0],
+		['ZBLLx2', "zbllx2", 0],
+		['COLL', "coll", 0],
+		['CLL', "cll", 0],
+		['ELL', "ell", 0],
+		['2GLL', "2gll", 0],
+		['ZZLL', "zzll", 0],
+		['ZBLS', "zbls", 0],
+		['EOLS', "eols", 0],
+		['WVLS', "wvls", 0],
+		['VLS', "vls", 0],
+		['cross çözülü', "f2l", 0],
+		['EO Çizgisi', "eoline", 0],
+		['EO Cross', "eocross", 0],
+		['kolay cross', "easyc", 3],
+		['Kolay xcross', "easyxc", 4]
+	]],
+	['3x3x3 Roux', [
+		['2nd Block', "sbrx", 0],
+		['CMLL', "cmll", 0],
+		['LSE', "lse", 0],
+		['LSE &lt;M, U&gt;', "lsemu", 0]
+	]],
+	['3x3x3 Mehta', [
+		['3QB', "mt3qb", 0],
+		['EOLE', "mteole", 0],
+		['TDR', "mttdr", 0],
+		['6CP', "mt6cp", 0],
+		['CDRLL', "mtcdrll", 0],
+		['L5EP', "mtl5ep", 0],
+		['TTLL', "ttll", 0]
+	]],
+	['2x2x2', [
+		["Rastgele Durum (WCA)", "222so", 0],
+		['ideal', "222o", 0],
+		['3-tür', "2223", 25],
+		['EG', "222eg", 0],
+		['CLL', "222eg0", 0],
+		['EG1', "222eg1", 0],
+		['EG2', "222eg2", 0],
+		['TCLL+', "222tcp", 0],
+		['TCLL-', "222tcn", 0],
+		['TCLL', "222tc", 0],
+		['LS', "222lsall", 0],
+		['Çubuk Yok', "222nb", 0],
+		['Easy', "222easy", 4]
+	]],
+	['4x4x4', [
+		["WCA", "444wca", -40],
+		['Rastgele hamle', "444m", 40],
+		['işaret', "444", 40],
+		['YJ', "444yj", 40],
+		['4x4x4 kenarlar', "4edge", 0],
+		['R,r,U,u', "RrUu", 40],
+		['Last layer', "444ll", 0],
+		['ELL', "444ell", 0],
+		['Edge only', "444edo", 0],
+		['Center only', "444cto", 0]
+	]],
+	['4x4x4 Yau/Hoya', [
+		['UD center solved', "444ctud", 0],
+		['UD+3E solved', "444ud3c", 0],
+		['Last 8 dedges', "444l8e", 0],
+		['RL center solved', "444ctrl", 0],
+		['RLDX center solved', "444rlda", 0],
+		['RLDX cross solved', "444rlca", 0],
+		['POLL', "444poll", 0],
+		['PPLL', "444ppll", 0]
+	]],
+	['5x5x5', [
+		["WCA", "555wca", 60],
+		['işaret', "555", 60],
+		['5x5x5 kenarlar', "5edge", 8]
+	]],
+	['6x6x6', [
+		["WCA", "666wca", 80],
+		['işaret', "666si", 80],
+		['Ön Düzeltme', "666p", 80],
+		['suffix', "666s", 80],
+		['6x6x6 kenarlar', "6edge", 8]
+	]],
+	['7x7x7', [
+		["WCA", "777wca", 100],
+		['işaret', "777si", 100],
+		['Ön Düzeltme', "777p", 100],
+		['suffix', "777s", 100],
+		['7x7x7 kenarlar', "7edge", 8]
+	]],
+	['Saat', [
+		['WCA', "clkwca", 0],
+		['Dünya Küp Derneği (old)', "clkwcab", 0],
+		['WCA w/o y2', "clknf", 0],
+		['jaap', "clk", 0],
+		['ideal', "clko", 0],
+		['Özlü', "clkc", 0],
+		['verimli düğme sırası', "clke", 0]
+	]],
+	['Megaminx', [
+		["WCA", "mgmp", 70],
+		['havuç', "mgmc", 70],
+		['eski stil', "mgmo", 70],
+		['2-tür hamle R,U', "minx2g", 30],
+		['son bölme + son katman', "mlsll", 0],
+		['Rastgele Durum', "mgmso", 0],
+		['PLL', "mgmpll", 0],
+		['Last Layer', "mgmll", 0],
+		['S2L', "mgms2l", 48]
+	]],
+	['Pyraminx', [
+		["Rastgele Durum (WCA)", "pyrso", 10],
+		['ideal', "pyro", 0],
+		['Rastgele hamle', "pyrm", 25],
+		['L4E', "pyrl4e", 0],
+		['Top first', "pyrtop", 0],
+		['4 tips', "pyr4c", 0],
+		['No bar', "pyrnb", 0]
+	]],
+	['Skewb', [
+		["Rastgele Durum (WCA)", "skbso", 0],
+		['ideal', "skbo", 0],
+		['Rastgele hamle', "skb", 25],
+		['No bar', "skbnb", 0],
+		['son katman', "skbll", 0]
+	]],
+	['Kare-1', [
+		["Rastgele Durum (WCA)", "sqrs", 0],
+		["CSP", "sqrcsp", 0],
+		["PLL", "sq1pll", 0],
+		['yüz dönüş metriği', "sq1h", 40],
+		['büküm metriği', "sq1t", 20]
+	]],
+	['FTO (Yüz-Döndüren-Octahedron)', [
+		['Rastgele Durum', "ftoso", 0],
+		['Rastgele hamle', "fto", 30],
+		['L3T', "ftol3t", 0],
+		['L3T+LBT', "ftol4t", 0],
+		['TCP', "ftotcp", 0],
+		['edges only', "ftoedge", 0],
+		['centers only', "ftocent", 0],
+		['corners only', "ftocorn", 0],
+		['Diamond Rastgele Durum', "dmdso", 0]
+	]],
+	['===DİĞER===', [
+		['--', "blank", 0]
+	]],
+	['15 Bulmaca', [
+		['Rastgele Durum URLD', "15prp", 0],
+		['Rastgele Durum ^<>v', "15prap", 0],
+		['Rastgele Durum Blank', "15prmp", 0],
+		['Rastgele hamle URLD', "15p", 80],
+		['Rastgele hamle ^<>v', "15pat", 80],
+		['Rastgele hamle Blank', "15pm", 80]
+	]],
+	['8 puzzle', [
+		['Rastgele Durum URLD', "8prp", 0],
+		['Rastgele Durum ^<>v', "8prap", 0],
+		['Rastgele Durum Blank', "8prmp", 0]
+	]],
+	['LxMxN', [
+		['1x3x3 (Floppy küp)', "133", 0],
+		['2x2x3 (Tower küp)', "223", 0],
+		['2x2x3 (Domino)', "233", 25],
+		['3x3x4', "334", 40],
+		['3x3x5', "335", 25],
+		['3x3x6', "336", 40],
+		['3x3x7', "337", 40],
+		['8x8x8', "888", 120],
+		['9x9x9', "999", 120],
+		['10x10x10', "101010", 120],
+		['11x11x11', "111111", 120],
+		['NxNxN', "cubennn", 12],
+		['Mirror Küp', "mrbl", 0]
+	]],
+	['Vites Kübü', [
+		['Rastgele Durum', "gearso", 0],
+		['ideal', "gearo", 0],
+		['Rastgele hamle', "gear", 10]
+	]],
+	['Kilominx', [
+		['Rastgele Durum', "klmso", 0],
+		['Pochmann', "klmp", 30]
+	]],
+	['Gigaminx', [
+		['Pochmann', "giga", 300]
+	]],
+	['Crazy Puzzle', [
+		['Crazy 3x3x3', "crz3a", 30]
+	]],
+	['Smetrik', [
+		['Smetrik', "cm3", 25],
+		['Smetrik mini', "cm2", 25]
+	]],
+	['Helikopter Kübü', [
+		['Heli copter', "heli", 40],
+		['Curvy copter', "helicv", 40],
+		['2x2 Heli random move', "heli2x2", 70],
+		['2x2 Heli by group', "heli2x2g", 5]
+	]],
+	['Redi Kübü', [
+		['Rastgele Durum', "rediso", 0],
+		['MoYu', "redim", 8],
+		['Rastgele hamle', "redi", 20]
+	]],
+	['Dino Cube', [
+		['Rastgele Durum', "dinoso", 0],
+		['ideal', "dinoo", 0]
+	]],
+	['Sarmaşık Küp', [
+		['Rastgele Durum', "ivyso", 0],
+		['ideal', "ivyo", 0],
+		['Rastgele hamle', "ivy", 10]
+	]],
+	['Master Pyraminx', [
+		['Rastgele Durum', "mpyrso", 0],
+		['Rastgele hamle', "mpyr", 42]
+	]],
+	['Pyraminx Kristal', [
+		['Pochmann', "prcp", 70],
+		['eski stil', "prco", 70]
+	]],
+	['Siyam Kübü', [
+		['1x1x3 blok', "sia113", 25],
+		['1x2x3 blok', "sia123", 25],
+		['2x2x2 blok', "sia222", 25]
+	]],
+	['Square', [
+		['Kare-2', "sq2", 20],
+		['Süper Kare-1', "ssq1t", 20]
+	]],
+	['süper disket', [
+		[' ', "sfl", 25]
+	]],
+	['UFO', [
+		['Jaap Stili', "ufo", 25]
+	]],
+	['Icosahedron', [
+		['Icosamate Rastgele hamle', "ctico", 60]
+	]],
+	['===ÖZEL===', [
+		['--', "blank", 0]
+	]],
+	['3x3x3 subsetleri', [
+		['2-tür hamle R,U', "2gen", 0],
+		['2-tür hamle L,U', "2genl", 0],
+		['Roux hamleleri M,U', "roux", 0],
+		['3-tür hamle F,R,U', "3gen_F", 0],
+		['3-tür hamle R,U,L', "3gen_L", 0],
+		['3-tür hamle R,r,U', "RrU", 0],
+		['Domino Subgroup', "333drud", 0],
+		['sadece yarım hamleler', "half", 0],
+		['son bölme + son katman (eski)', "lsll", 15]
+	]],
+	['Bandage küp', [
+		['Biküp', "bic", 30],
+		['Kare-1 /,(1,0)', "bsq", 25]
+	]],
+	['ardışık çözümler', [
+		['Birsürü 3x3x3\'ler', "r3", 5],
+		['234 ardışık', "r234", 0],
+		['2345 ardışık', "r2345", 0],
+		['23456 ardışık', "r23456", 0],
+		['234567 ardışık', "r234567", 0],
+		['234 ardışık (WCA)', "r234w", 0],
+		['2345 ardışık (WCA)', "r2345w", 0],
+		['23456 ardışık (WCA)', "r23456w", 0],
+		['234567 ardışık (WCA)', "r234567w", 0],
+		['Mini Guildford', "rmngf", 0]
+	]],
+	['===ESPRİLER===', [
+		['--', "blank", 0]
+	]],
+	['1x1x1', [
+		['x y z', "111", 25]
+	]],
+	['-1x-1x-1', [
+		[' ', "-1", 25]
+	]],
+	['1x1x2', [
+		[' ', "112", 25]
+	]],
+	['LOL', [
+		[' ', "lol", 25]
+	]],
+	['Derrick Eide', [
+		[' ', "eide", 25]
+	]],
+ ["Square-0", [["Random state (15 STM)", "sq0rs", 0]]]
+];
+var SCRAMBLE_NOOBST = [
+	['üst yüzü', 'alt yüzü'],
+	['sağ yüzü ', 'sol yüzü'],
+	['ön yüzü', 'arka yüzü']
+];
+var SCRAMBLE_NOOBSS = ' saat yönüne 90 derece çevir,| saatin tersi yönüne 90 derece çevir,| 180 derece çevir,';
+var SCROPT_TITLE = 'Karıştırma Seçenekleri';
+var SCROPT_BTNALL = 'Tümü';
+var SCROPT_BTNNONE = 'Temizle';
+var SCROPT_EMPTYALT = 'Lütfen en az bir vaka seçin';
+var STATS_CFM_RESET = 'bu sezondaki tüm süreleri sıfırla?';
+var STATS_CFM_DELSS = 'Oturumu sil [%s]';
+var STATS_CFM_DELMUL = 'buradan silinen değer sayısı?';
+var STATS_CFM_DELETE = 'bu süreyi sil?';
+var STATS_COMMENT = 'Yorum';
+var STATS_REVIEW = 'İnceleme';
+var STATS_DATE = 'Tarih';
+var STATS_SSSTAT = '1-solve stat.';
+var STATS_SSRETRY = 'Yeniden dene';
+var STATS_CURROUND = 'Şu anki tur istatistikleri';
+var STATS_CURSESSION = 'Şu anki sezon istatistikleri';
+var STATS_CURSPLIT = 'Mevcut Oturum İstatistiklerinin %d. Aşaması';
+var STATS_EXPORTCSV = 'Dışa Aktar (CSV)';
+var STATS_SSMGR_TITLE = 'Oturum Yöneticisi';
+var STATS_SSMGR_NAME = 'İsim';
+var STATS_SSMGR_DETAIL = 'Oturum Ayrıntıları';
+var STATS_SSMGR_OPS = 'Yeniden Adlandır|Oluştur|Böl|Birleştir|Sil|Sırala|Merge&Dedupe';
+var STATS_SSMGR_ORDER = 'Karıştırmaya göre sırala';
+var STATS_SSMGR_ODCFM = 'Tüm oturumları karıştırmaya göre sırala?';
+var STATS_SSMGR_SORTCFM = '%d tane çözümler yeniden sıralanacak, onaylıyor musunuz?';
+var STATS_ALERTMG = '[%f] oturumundaki tüm zamanları [%t] oturumunun sonuna birleştirelim mi?';
+var STATS_PROMPTSPL = 'Oturum [%s]\'den ayrılan en son zamanların sayısı?';
+var STATS_ALERTSPL = 'En azından 1 kez ayrılmalı veya bırakmalı';
+var STATS_AVG = 'genel ortalama';
+var STATS_SUM = 'Toplam';
+var STATS_SOLVE = 'çözüm';
+var STATS_TIME = 'süre';
+var STATS_SESSION = 'oturum';
+var STATS_SESSION_NAME = 'Oturum İsmini Düzenle';
+var STATS_SESSION_NAMEC = 'Yeni Oturumun Adı';
+var STATS_STRING = 'en iyi|şu anki|en kötü|csTimer tarafından %Y-%M-%D günü oluşturuldu|tamamlanan çözümler/toplam: %d|tek çözüm |%mk çözümün genel ortalaması|%mk çözümün ortalaması|ortalama: %v{ (σ = %sgm)}|genel ortalama: %v|Süreler:|solving from %s to %e|Totally spent: %d|target';
+var STATS_PREC = 'Süre dağılım aralığı';
+var STATS_PREC_STR = 'otomatik|0.1s|0.2s|0.5s|1s|2s|5s|10s|20s|50s|100s';
+var STATS_TYPELEN = 'liste %d türü|liste %d uzunluğu|ortalama|genel ortalama';
+var STATS_STATCLR = 'Oturum boşaltmayı etkinleştir';
+var STATS_ABSIDX = 'İstatistik raporunda mutlak endeksi göster';
+var STATS_XSESSION_DATE = 'herhangi bir zaman|son 24 saat|son 7 gün|son 30 gün|son 365 gün';
+var STATS_XSESSION_NAME = 'herhangi bir isim';
+var STATS_XSESSION_SCR = 'herhangi bir karıştırma';
+var STATS_XSESSION_CALC = 'Hesapla';
+var STATS_RSFORSS = 'Show stat. when clicking solve number';
+var PROPERTY_PRINTSCR = 'karıştırmaları istatistiklerde göster';
+var PROPERTY_PRINTCOMM = 'istatistiklerdeki yorum(lar)ı yazdır';
+var PROPERTY_PRINTDATE = 'istatistiklerde çözülme tarihini yazdır';
+var PROPERTY_SUMMARY = 'Süre listesinden önce özeti göster';
+var PROPERTY_IMRENAME = 'Sezon oluşturulduğunda yeniden adlandır';
+var PROPERTY_SCR2SS = 'karıştırma türü değişince yeni sezon oluştur';
+var PROPERTY_SS2SCR = 'sezon değişirken karıştırma türünü koru';
+var PROPERTY_SS2PHASES = 'sezon değişirken çok zamanlı kronometreyi koru';
+var PROPERTY_STATINV = 'Ters süre listesi';
+var PROPERTY_STATSSUM = 'Listede toplam süreyi göster';
+var PROPERTY_STATTHRES = 'En iyi oturum için hedef zamanı göster';
+var PROPERTY_STATBPA = 'Mümkün olan en iyi ortalamayı (BPA) gösterin';
+var PROPERTY_STATWPA = 'En kötü olası ortalamayı göster (WPA)';
+var PROPERTY_STATAL = 'İstatistik göstergeleri';
+var PROPERTY_STATALU = 'Özelleştirilmiş istatistiksel gösterge';
+var PROPERTY_HLPBS = 'PB\'leri vurgula';
+var PROPERTY_HLPBS_STR = 'WCA olarak koyu turuncu|Bağlantı rengi olarak|Daha kalın|Hiçbiri';
+var PROPERTY_DELMUL = 'Çoklu silmeye izin ver';
+var PROPERTY_TOOLSFUNC = 'Seçili Fonksiyonlar';
+var PROPERTY_TRIM = 'Çözüm sayısı daha iyi tarafa doğru kırpıldı';
+var PROPERTY_TRIMR = 'Çözüm sayısı daha kötü tarafa doğru kırpıldı';
+var PROPERTY_TRIM_MED = 'Medyan';
+var PROPERTY_STKHEAD = 'Stackmat Durum Bilgilerini kullanın';
+var PROPERTY_TOOLPOS = 'Araçlar Paneli Pozisyonu';
+var PROPERTY_TOOLPOS_STR = 'Alt|Kayan|Üst';
+var PROPERTY_HIDEFULLSOL = 'Çözümü aşamalı olarak göster';
+var PROPERTY_IMPPREV = 'Import non-latest data';
+var PROPERTY_AUTOEXP = 'Auto export (every 100 solves)';
+var PROPERTY_AUTOEXP_OPT = 'Never|To File|With csTimer ID|With WCA Account|With Google Account|Alert Only';
+var PROPERTY_SCRASIZE = 'Otomatik Karıştırma Boyutu';
+var MODULE_NAMES = {
+	"kernel": 'küresel',
+	"ui": 'görünüm',
+	"color": 'renk',
+	"timer": 'kronometre',
+	"scramble": 'karıştırma',
+	"stats": 'istatistikler',
+	"tools": 'yardımcılar',
+	"vrc": 'Sanal&<br>Bluetooth'
+};
+var BGIMAGE_URL = 'lütfen resim url\'sini girin';
+var BGIMAGE_INVALID = 'geçersiz url';
+var BGIMAGE_OPACITY = 'arkaplan resmi şeffaflığı';
+var BGIMAGE_IMAGE = 'arkaplan resmi';
+var BGIMAGE_IMAGE_STR = 'hiçbiri|manual|CCT';
+var SHOW_AVG_LABEL = 'ortalama göstergesini göster';
+var SHOW_DIFF_LABEL = 'Süre Farkını Göster';
+var SHOW_DIFF_LABEL_STR = '-Yeşil +Kırmızı|-Kırmızı +Yeşil|Normal|Hiçbiri';
+var USE_LOGOHINT = 'Logodaki ipucu mesajları';
+var TOOLS_SCRGEN = 'karıştırma oluşturucu';
+var SCRGEN_NSCR = 'karıştırmaların sayısı';
+var SCRGEN_PRE = 'karıştırma öncesi';
+var SCRGEN_GEN = 'karıştırma oluştur!';
+var VRCREPLAY_TITLE = 'Sanal Yeniden Oynatma';
+var VRCREPLAY_ORI = 'raw ori|auto ori';
+var VRCREPLAY_SHARE = 'Bağlantıyı paylaş';
+var GIIKER_CONNECT = 'Bağlanmak için tıklayın';
+var GIIKER_RESET = 'Sıfırla (Çözüldü İşaretle)';
+var GIIKER_REQMACMSG = 'Lütfen akıllı donanımınızın MAC adresini (xx:xx:xx:xx:xx:xx) girin. MAC adresini chrome://bluetooth-internals/#devices adresinden bulabilir veya csTimer\'ın bunu otomatik olarak almasını sağlamak için aşağıdaki seçenekleri değiştirebilirsiniz:\nChrome: chrome://flags/#enable-experimental-web-platform-features ayarını etkinleştirin\nBluefy: "Enable BLE Advertisements" seçeneğini açın';
+var GIIKER_NOBLEMSG = 'Bluetooth API\'si kullanılamıyor. Https bağlantısından ve cihazınızda bluetoothun açık olduğundan emin olun, ve chrome://flags/#enable-experimental-web-platform-features ayarı açık olarak Chrome\'u deneyin';
+var PROPERTY_SHOWAD = 'Reklamları göster (sayfayı yeniledikten sonra etkili olur)';
+var PROPERTY_GIIORI = 'Küp Oryantasyonu';
+var LGHINT_INVALID = 'Geçersiz değer!';
+var LGHINT_NETERR = 'Ağ Hatası!';
+var LGHINT_SERVERR = 'Sunucu Hatası!';
+var LGHINT_SUBMITED = 'Gönderildi';
+var LGHINT_SSBEST = 'Oturumun en iyisi: %s!';
+var LGHINT_SCRCOPY = 'Karıştırma kopyalandı';
+var LGHINT_LINKCOPY = 'Paylaşım bağlantısı kopyalandı';
+var LGHINT_SOLVCOPY = 'Çözüm kopyalandı';
+var LGHINT_SORT0 = 'Zaten sıralanmış';
+var LGHINT_IMPORTED = '%d oturum aktarıldı';
+var LGHINT_IMPORT0 = 'Hiç oturum aktarılmadı';
+var LGHINT_BTCONSUC = 'Bluetooth başarıyla bağlandı';
+var LGHINT_BTDISCON = 'Bluetooth bağlantısı kesildi';
+var LGHINT_BTNOTSUP = 'Akıllı küpünüz desteklenmiyor';
+var LGHINT_BTINVMAC = 'Geçerli bir mac adresi değil, akıllı küpünüze bağlanılamadı';
+var LGHINT_AEXPABT = 'Otomatik dışa aktarma iptal';
+var LGHINT_AEXPSUC = 'Otomatik dışa aktarma başarılı';
+var LGHINT_AEXPFAL = 'Otomatik dışa aktarma başarısız';
+var EASY_SCRAMBLE_HINT = 'Change the length to set the upper bound of the solution length; enter 2 digits to limit both the lower (<= 8) and upper bound';
+var EXPORT_INFO = 'Name|Email';
+var EXPORT_BTN = 'Check File List...|Import Data...|Create File...|Uploading Data...';
+var EXPORT_TIMEOUT = 'Zaman aşımı';
+var EXPORT_RELOGIN = 'Lütfen yeniden giriş yapın';
+var EXPORT_LOGINFIRST = 'Please login with WCA account in export panel first|Please login with Google account in export panel first';
+var STATS_FILTERPAT = 'Filter Pattern';
+var STATS_SOLVEHEAD = 'Solves No. %d|Comment for solve No. %d';
+var STATS_BROWSER = 'Tarayıcınız desteklenmiyor';
+var STATS_STATALUS = 'İstatistik Detayları';
+var TOOLS_RECONS_CASESSTAT = 'Durum İstatistikleri';
+var TOOLS_333ROUX = 'Roux S1 + S2';
+var TOOLS_PYRV = 'Pyraminx V';
+var TOOLS_PYRT = 'Pyraminx Top';
+var TOOLS_SKBL1 = 'Skewb Face';
+var TOOLS_333UDF = '3x3x3 General';
+var TOOLS_333KOC = '3x3x3 TwoPhase';
+var TOOLS_333PATS = '3x3x3 Pattern';
+var TOOLS_RECONS_SUB = 'step|cases|scatter';
+var STACKMAT_CONNECT = 'Stackmat Connect|Press OK to connect to Stackmat';
+var BT_CONNECT_TITLE = 'Bluetooth Connect|Bluetooth Timer';
+var BT_CONNECT_MSG = 'Press OK to connect to Bluetooth cube|Press OK to connect to Bluetooth timer';
+var STACKMAT_DBG = 'Stackmat Debug|Sample!|Device|unknown';
+var STACKMAT_DBG_FIELDS = 'status|noise|power|header|pad|running';
+var STACKMAT_DBG_VALS = 'on|off|yes|no';
+var STACKMAT_MIC = 'microphone';
+var GIIKER_DBG = 'Bluetooth Debug|Disconnect?';
+var GIIKER_RAWPRETTY = 'Raw|Pretty';
+var CONFIRM_RESETOPT = 'Are you sure to reset all options?';
+var CONFIRM_TRANSLATE = 'Press OK to redirect to crowdin for translating cstimer';
+var CONFIRM_COLORSCHEME = 'Change color scheme?';
+var LGHINT_UNSAFE = 'Your access to csTimer is unsafe. Press OK for safe access.';
+var LGHINT_COPYFAIL = 'Copy Failed';
+var LGHINT_USEDEFAULT = 'Use default value {0}';
+var LGHINT_POPUPBLOCK = 'Popup dialog blocked, reclick to use default';
+var VRC_KEYLAYOUT = 'select layout|Layout';
+var TOOLS_MTRNM_UI = 'BPM|Vol';
+var TOOLS_MTRNM_BTN = 'Start!|Stop!';
+var TOOLS_MTRNM_BEEPAT = 'Beep at';
+var TOOLS_BLDHELPER_SCR = 'Scrambler';
+var GSOLVER_SQ1 = 'Shape|Color';
+var GSOLVER_NOSOLNMOVES = 'no solution found in %d moves';
+  </script>
+  <link rel='stylesheet' type='text/css' href='css/style.css'>
+  <script type="text/javascript" src="js/jquery.min.js"></script>
+  <script type="text/javascript" src="js/cstimer.js"></script>
+
+</head>
+<body>
+<div id="leftbar">
+  <div class="mybutton c1"><div><span></span><span class="icon">&#59796;</span></div></div>
+  <div class="mybutton c2"><div><span></span><span class="icon">&#59846;</span></div></div>
+  <div class="mybutton c3"><div><span></span><span class="icon">&#59648;</span></div></div>
+  <div id="logo" class="mybutton"><div><span>csTimer SQ0</span></div></div>
+  <div class="mybutton c4"><div><span></span><span class="icon">&#59835;</span></div></div>
+  <div class="mybutton c5"><div><span></span><span class="icon">&#59710;</span></div></div>
+  <div class="mybutton c6"><div><span></span><span class="icon">&#59795;</span></div></div>
+</div>
+<div id="gray"></div>
+<div><img id="bgImage"></div>
+<div id="about" style="display:none;">
+<h1>csTimer sürüm Unspecified - Profesyonel Speedcubing/Antrenman Zamanlayıcısı</h1>
+<p>Language: <select onchange="javascript:location.href=this.value;"><option value="#">&#127760;</option><option value="?lang=en-us">English</option>
+<option value="?lang=ar-sa">العربية</option>
+<option value="?lang=bn-bd">বাংলা</option>
+<option value="?lang=ca-es">Català</option>
+<option value="?lang=cs-cz">Čeština</option>
+<option value="?lang=da-dk">Dansk</option>
+<option value="?lang=de-de">Deutsch</option>
+<option value="?lang=el-gr">Ελληνικά</option>
+<option value="?lang=es-es">Español</option>
+<option value="?lang=fa-ir">فارسی</option>
+<option value="?lang=fi-fi">Suomi</option>
+<option value="?lang=fr-fr">Français</option>
+<option value="?lang=he-il">עברית</option>
+<option value="?lang=hi-in">हिन्दी</option>
+<option value="?lang=hr-hr">Hrvatski</option>
+<option value="?lang=hu-hu">Magyar</option>
+<option value="?lang=it-it">Italiano</option>
+<option value="?lang=ja-jp">日本語</option>
+<option value="?lang=ko-kr">한국어</option>
+<option value="?lang=lv-lv">Latviešu</option>
+<option value="?lang=nl-nl">Nederlands</option>
+<option value="?lang=no-no">Norsk</option>
+<option value="?lang=pl-pl">Polski</option>
+<option value="?lang=pt-pt">Português</option>
+<option value="?lang=ro-ro">Română</option>
+<option value="?lang=ru-ru">Русский</option>
+<option value="?lang=sk-sk">Slovenčina</option>
+<option value="?lang=sl-si">Slovenski</option>
+<option value="?lang=sr-sp">Српски</option>
+<option value="?lang=sv-se">Svenska</option>
+<option value="?lang=tr-tr">Türkçe</option>
+<option value="?lang=uk-ua">Українська</option>
+<option value="?lang=vi-vn">Tiếng Việt</option>
+<option value="?lang=zh-cn">简体中文</option>
+<option value="?lang=zh-tw">繁體中文</option>
+<option value="https://crowdin.com/project/cstimer">Help translation</option></select></p>
+<h2>Giriş</h2>
+<p>csTimer is a professional timing program designed for Rubik's cube speedsolvers, it provides:</p>
+<ul>
+<li>Amounts of scramble algorithms, including <strong>all WCA official events</strong>, varieties of twisty puzzles, <strong>training scramble</strong> for specific sub steps (e.g. <strong>F2L, OLL, PLL, ZBLL</strong>, and can filter cases), etc</li>
+<li>Plenty of statistics functions, it supports <strong>time-split timing</strong>; <strong>Any number of sessions</strong>, session split/merge, etc.</li>
+<li>Varieties of solver, such as <strong>Cross, Xcross, 2x2x2 face, Skewb Face, SQ1 shape</strong>, for learning or training these sub steps.</li>
+<li>Other auxiliary tools, such as scramble image, 8-second inspection (voice) alert, metronome, batch-scramble generator, etc.</li>
+<li>Backup function, For avoiding data missing, you can backup your solves to local files, csTimer's server or Google storage.</li>
+</ul>
+<p>csTimer supports most of modern desktop browsers, on mobile phone and tablet PC, you can add csTimer to your home screen, and it will work as a native APP.</p>
+<p>csTimer takes advantage of browser cache, which consumes traffic only when you open it for the first time, after that, csTimer is able to work without network connection (except for functions like backup)</p>
+<h3>Copyright</h3>
+<p>csTimer is an open source software that follows the GPLv3. If you have any suggestions or comments on csTimer, please submit it <a class="click" href="https://github.com/cs0x7f/cstimer/issues" title="">here</a></p>
+<p>Written by: <a href="mailto:cs0x7f@gmail.com">Shuang Chen (cs0x7f@gmail.com)</a></p>
+<p>UI designed by: <a href="mailto:liebe7@126.com">Yue Zhang (liebe7@126.com)</a></p>
+<h2>Basic functions</h2>
+<ul>
+<li><strong>How to start timing</strong> - Hold the space bar (or both of left and right Ctrl keys, or touch the screen on mobile devices) and wait for the timer to turn green, the timer will start timing once the space bar is released, press any key to stop timing and the solving time will be record.</li>
+<li><strong>UI description</strong> - There are 6 buttons near the logo of csTimer: option, export, scramble, list times, donate, tools, click on the <strong>scramble</strong>, <strong>list times</strong>, <strong>tool</strong> to open the corresponding function panel.</li>
+<li><strong>Scramble panel</strong> - In the Scramble panel, you can select scramble type, set scramble length and case filter (if available), review previous scramble, generate next scramble.</li>
+<li><strong>List times panel</strong> - In the list times panel, you can open session manager by clicking "Session", select/add/delete sessions, empty session by the selector and the button next to, then you can view the current single/average, best single/average, and the full time list.</li>
+<li><strong>Tools panel</strong> - In the tool panel, you can select specific auxiliary functions, including scramble image, scramble generators, solvers, other kinds of statistics, etc.</li>
+</ul>
+<h2>Keyboard shortcut</h2>
+<table class="table" style="display: inline-block;">
+<tr><th>Tuş</th><td>Fonksiyon</td></tr>
+<tr><th>Alt + 1</th><td>Scramble type to Square-1</td></tr>
+<tr><th>Alt + 2 ~ 7</th><td>Scramble type to 2x2x2~7x7x7</td></tr>
+<tr><th>Alt + p/m/c/s/f</th><td>Scramble type to pyra/megaminx/clock/skewb/FTO</td></tr>
+<tr><th>Alt + i</th><td>Scramble type to input</td></tr>
+<tr><th>Alt + d</th><td>Remove all solves in current session</td></tr>
+<tr><th>Ctrl/Alt + z</th><td>Remove the latest solve</td></tr>
+<tr><th>Alt + up/down</th><td>To next/last session</td></tr>
+<tr><th>Alt + left/right</th><td>Display last/next scramble</td></tr>
+<tr><th>Ctrl + 1/2/3</th><td>The latest solve is OK/+2/DNF</td></tr>
+<tr><th>Ctrl + Alt + t/i/s/v/g/q/b/l</th><td>Entering in times with timer/typing/stackmat/virtual/bluetooth cube/qcube/bluetooth timer/last layer</td></tr>
+</table>
+
+<table class="table" style="display: inline-block;">
+<tr><th>Gesture</th><td>Function</td></tr>
+<tr><th>Up left</th><td>The latest solve is DNF</td></tr>
+<tr><th>Up</th><td>The latest solve is +2</td></tr>
+<tr><th>Up right</th><td>The latest solve is OK</td></tr>
+<tr><th>Sol</th><td>Önceki karıştırma</td></tr>
+<tr><th>Sağ</th><td>Sonraki karıştırma</td></tr>
+<tr><th>Down left</th><td>Add comment to the latest solve</td></tr>
+<tr><th>Down</th><td>Remove the latest solve</td></tr>
+<tr><th>Down right</th><td>Check the latest solve</td></tr>
+</table>
+
+<table class="table" id="vrckey" style="display: inline-block;">
+<tr><th colspan=10>Virtual Cube Key Map</th></tr>
+</table>
+
+<h2>Option details</h2>
+<ul>
+<li><strong data="opt_ahide">Zaman tutulurken her şeyi gizle</strong>. Hide logo and all panels when timing.</li>
+<li><strong data="opt_useMilli">milisaniye kullan</strong>. Display the millisecond digit, no matter whether it is checked, the internal timing accuracy of csTimer is 1 millisecond.</li>
+<li><strong data="opt_timeFormat">zaman biçimi</strong>. Time format to display.</li>
+<li><strong data="opt_atexpa">Auto export (every 100 solves)</strong>. If checked, csTimer will export the solves automatically per 100 solves to the specified place, local file, csTimer server, or Google Storage.</li>
+<li><strong data="opt_expp">Import non-latest data</strong>. If you've uploaded multiple backups, you can import from one of the up to 10 most recently uploaded backups, if you accidentally upload an empty backup, this option will help you retrieve your solves.</li>
+<li><strong data="opt_useLogo">Logodaki ipucu mesajları</strong>. csTimer's Logo will serve as an information display panel that prompts for a variety of information you may be interested in, such as breaking PB.</li>
+<li><strong data="opt_showAvg">ortalama göstergesini göster</strong>. Two lines of labels are displayed below the the main timer, the current two averages, ao5 and ao12 by default.</li>
+<li><strong data="opt_zoom">Yakınlaştır</strong>. You can adjust sizes of all elements by this option.</li>
+<li><strong data="opt_font">kronometrenin yazı tipini seç</strong>. Font of the main timer.</li>
+<li><strong data="opt_uidesign">Arayüz Tasarımı</strong>. You can switch ui design to material-like, or hide shadows by this option.</li>
+<li><strong data="opt_view">UI stili</strong>. Switch between desktop and mobile views.</li>
+<li><strong data="opt_wndScr">Karıştırma paneli görünüm stili</strong>. Make scramble panel embedded into background.</li>
+<li><strong data="opt_wndStat">İstatistik paneli görünüm stili</strong>. Make list times panel embedded into background.</li>
+<li><strong data="opt_wndTool">Aletler Paneli Görünüm Stili</strong>. Make tool panel embedded into background.</li>
+<li><strong data="opt_bgImgO">arkaplan resmi şeffaflığı</strong>. Opacity of the background image.</li>
+<li><strong data="opt_bgImgS">arkaplan resmi</strong>. You can select your own image as the background image, however, only https urls are available due to security constraint of the browser.</li>
+<li><strong data="opt_timerSize">kronometre boyutu</strong>. Set the size of main timer.</li>
+<li><strong data="opt_smallADP">noktadan sonra küçük karakter kullan</strong>. Use a smaller font size after the digital point in main timer.</li>
+<li><strong data="opt_color">renk teması seç</strong>. Select color schemes of csTimer. Click csTimer's logo to show more color schemes.</li>
+<li><strong data="opt_useMouse">mouse kronometresi kullan</strong>. Use mouse to start timer, keyboard-trigger will also be available.</li>
+<li><strong data="opt_useIns">WCA incelemesi kullan</strong>. Enable WCA inspection procedure, which is a 15-second countdown, auto +2/DNF penalty will also be enabled if you inspecting more than 15 seconds.</li>
+<li><strong data="opt_voiceIns">WCA incelemesi ses uyarısı</strong>. Alert at 8s/12s of inspection, to simulate the alert from judge in WCA competitions.</li>
+<li><strong data="opt_voiceVol">Ses düzeyi</strong>. Voice level of the alert above.</li>
+<li><strong data="opt_input">süreleri girmek için kullan</strong>. csTimer is able to add solves by several ways, it supports manually input, automatically record from a stackmat timer, connect to a bluetooth smart cube or play virtual Rubik's cube, besides keyboard timing.</li>
+<li><strong data="opt_intUN">Süre giriş formatı</strong>. When you type an integer XXX in the input box, what does it mean, XXX second or XXX centisecond or XXX millisecond?</li>
+<li><strong data="opt_timeU">kronometre güncellemesi</strong>. How timer is updated when timing.</li>
+<li><strong data="opt_preTime">boşluk tuşuna basılı tutma süresi(saniye)</strong>. How long the space bar should be held before the timer turns green.</li>
+<li><strong data="opt_phases">çok zamanlı</strong>. Number of phases, press any key to mark a split point when timing.</li>
+<li><strong data="opt_stkHead">Stackmat Durum Bilgilerini kullanın</strong>. Stackmat will report its state, e.g. whether left or right area is touched, then csTimer is able to use these information, however, the data error might occur and cause unexpected behavior.</li>
+<li><strong data="opt_scrSize">karıştırma boyutu</strong>. Size of the scramble text.</li>
+<li><strong data="opt_scrASize">Otomatik Karıştırma Boyutu</strong>. The size of the scramble text will be automatically adjusted by the length of the scramble, which works with together previous option.</li>
+<li><strong data="opt_scrMono">eş aralıklı karıştırma</strong>. Use monospaced font for scramble text.</li>
+<li><strong data="opt_scrLim">karıştırma bölgesinin yüksekliğini limitle</strong>. When the scramble area is too high, a scroll bar will occur to avoid the raising of the scramble panel.</li>
+<li><strong data="opt_scrAlign">Karıştırma bölgesi hizası</strong>. Alignment of the whole scramble area, include scramble type selector.</li>
+<li><strong data="opt_preScr">pre-scramble</strong>. Pre moves before scramble, which is used for virtual Rubik's cube and scramble image.</li>
+<li><strong data="opt_scrNeut">Renk nötr</strong>. If turned on, the position/first-layer color of some training scrambles will be random.</li>
+<li><strong data="opt_scrEqPr">Eğitim-karışıklık durumları için olasılıklar</strong>. For training scrambles, the probability of each case can be set to: follow the probability of the actual solving process; or let all cases appear with equal probability; or let all cases appear randomly in sequence (that is, to ensure that all N cases appear at least once in the next 2 N scrambles).</li>
+<li><strong data="opt_scrFast">4x4x4 için hızlı karıştırma kullan (resmi değil)</strong>. WCA official 4x4x4 scramble requires huge computation resources, select this option to use a random-move scramble for 4x4x4 instead.</li>
+<li><strong data="opt_scrKeyM">Karıştırmada anahtar hareket(ler)ini etiketleyin</strong>. Mark a key move in the scramble, e.g. the move that take the state away from square shape in SQ1 scrambles.</li>
+<li><strong data="opt_scrClk">Karıştır&#x27;a tıklandığında eylem</strong>. Behavior when you click on the scramble text, copy scramble or generate next scramble.</li>
+<li><strong data="opt_trim">Çözüm sayısı daha iyi tarafa doğru kırpıldı</strong>. Number of solves trimmed at head and tail of solves when calculating average.</li>
+<li><strong data="opt_statsum">Süre listesinden önce özeti göster</strong>. Show the statistics table before time list.</li>
+<li><strong data="opt_statthres">En iyi oturum için hedef zamanı göster</strong>. In the statistics table, the time required to refresh personal best after next solve is displayed. "N/A" means the next solve will not refresh PB no matter how fast it is, "&#8734;" means any time except DNF will refresh PB.</li>
+<li><strong data="opt_printScr">karıştırmaları istatistiklerde göster</strong>. Print scramble in round statistics dialog.</li>
+<li><strong data="opt_printDate">istatistiklerde çözülme tarihini yazdır</strong>. Print solving date in round statistics dialog.</li>
+<li><strong data="opt_imrename">Sezon oluşturulduğunda yeniden adlandır</strong>. Immediately rename a session after creating it.</li>
+<li><strong data="opt_scr2ss">karıştırma türü değişince yeni sezon oluştur</strong>. When switching scramble type, a new session will be created.</li>
+<li><strong data="opt_statinv">Ters süre listesi</strong>. Invert the time list, thus, latest solves will at the bottom of the time list.</li>
+<li><strong data="opt_statclr">Oturum boşaltmayı etkinleştir</strong>. When disabled, an '+' button (for session creating) will replace the 'X' button besides the session selector, thus, when clicked, a new empty session will be created instead of clearing the whole session.</li>
+<li><strong data="opt_absidx">İstatistik raporunda mutlak endeksi göster</strong>. Show absolute index in the session instead of 1 to number of solves (e.g. 1/2/3 for mo3) in round statistics.</li>
+<li><strong data="opt_rsfor1s">Show stat. when clicking solve number</strong>. When click the first row of the time list, show a round statistics for a single solve.</li>
+<li><strong data="opt_statal">İstatistik göstergeleri</strong>. Statistical indicator for the statistics table, when customizing, aoX and moX are available.</li>
+<li><strong data="opt_delmul">Çoklu silmeye izin ver</strong>. Able to delete multiple solves starts from a solve, for avoid misunderstand, the selected solve will be the oldest solve to delete.</li>
+<li><strong data="opt_disPrec">Süre dağılım aralığı</strong>. Time interval for the time distribution tool.</li>
+<li><strong data="opt_solSpl">Çözümü aşamalı olarak göster</strong>. If selected, only the length of a solution from a solver is displayed, and you can view the solution one move by one move, otherwise, the whole solution is displayed.</li>
+<li><strong data="opt_imgSize">Karıştırma resmi boyutu</strong>. Set the size of scramble image.</li>
+<li><strong data="opt_NTools">yardımcı sayısı</strong>. csTimer is able to show up to 4 tools simultaneously.</li>
+<li><strong data="opt_useKSC">kısayol kullan</strong>. Use keyboard shortcut to switch scramble type, generate next scramble, switch between sessions. Click csTimer's logo to show details.</li>
+<li><strong data="opt_useGES">hareket kontrolünü kullan</strong>. Use gestures (swiping in different directions) to switch OK/+2/DNF, add comments, generate next scramble, etc. Also available on non-touch screen devices when mouse timer is enabled. Click csTimer's logo to show details.</li>
+<li><strong data="opt_vrcSpeed">VRC temelli hız (tps)</strong>. Base turn speed of the virtual Rubik's cube, the turn will be speed up if there are multiple moves to turn.</li>
+<li><strong data="opt_vrcMP">multi-evre</strong>. Automatic multi-phase split for virtual Rubik's cube and bluetooth cube.</li>
+<li><strong data="opt_giiMode">Bluetooth Küp Modu</strong>. Usage mode of smart cube: In normal mode, you need to manually scramble the cube until it is consistent with the scrambled state; in training mode, after pressing the space (or touching the screen on the touch screen), the virtual cube will directly change to the scrambled state. You need to solve virtual cube partially (depends on scramble, e.g. permutation of last layer is not checked in oll training) instead of physical cube; In continuous training mode, in addition to training mode, once the virtual cube is solved, you will directly enter the next solve without pressing space. You can also press ESC (on a touch screen, hold the screen for 2 seconds) to exit the solve.</li>
+<li><strong data="opt_giiVRC">Sanal bluetooth kübü göster</strong>. Show a virtual Rubik's cube in the main timer when connecting to a bluetooth cube.</li>
+<li><strong data="opt_giiSD">Beklerse Karıştırılmış Olarak işaretle</strong>. For a bluetooth cube, csTimer cannot know whether a move is from for scrambling or solving.</li>
+<li><strong data="opt_giiSK">space basarak karıştırılmış olarak işaretle</strong>. When the space bar is pressed, the bluetooth cube is marked scrambled, any turns after that will treated as the start of timing.</li>
+<li><strong data="opt_giiSM">yaparak karıştırılmış işaretle</strong>. Use specific move sequences on the bluetooth cube to mark scrambled.</li>
+<li><strong data="opt_giiBS">karıştırma işaretlendiğinde bip çal</strong>. Beep when some of scramble-finish signal is triggered.</li>
+<li><strong data="opt_giiRST">Bağlandığında Bluetooth küpünü sıfırla</strong>. When connecting to a bluetooth cube, csTimer will detect whether it is solved, if not, there might be some hardware problems or the cube is really unsolved.</li>
+<li><strong data="opt_giiAED">otomatik donanım hatası algılama</strong>. Some bluetooth cubes will loss some of moves due to hardware failure, csTimer will try to detect such case.</li>
+</ul>
+<h2>Tools detail</h2>
+<ul>
+<li><strong data="tool_scrgen">karıştırma oluşturucu</strong>. You are able to generate up to 999 scrambles with one click by this tool.</li>
+<li><strong data="tool_cfm">Süreyi doğrula</strong>. Tool to view current solves with its comment, scramble, solving date and reconstruction if available, which is also the dialog when you click on a solve.</li>
+<li><strong data="tool_hugestats">Oturumlar arası istatistikler</strong>. You are able to do cross-session statistics with this tool.</li>
+<li><strong data="tool_stats">İstatistikler</strong>. Statistic table similar with the table in the list times panel.</li>
+<li><strong data="tool_distribution">Süre dağılımı</strong>. Time distribution and stability analysis, &lt;X Y/Z means there are totally Z solves less than X seconds, and all of the latest Y solves are less than X seconds in the session.</li>
+<li><strong data="tool_trend">Süre grafiği</strong>. Shows a trend curve of all solves in current session.</li>
+<li><strong data="tool_dlystat">Günlük İstatistikler</strong>. Count number of solves each day/week/month/year.</li>
+<li><strong data="tool_image">karıştırmayı göster</strong>. Scramble image to verify a correct scramble, all WCA puzzles are supported.</li>
+<li><strong data="tool_roux1">Çözücüler &gt; Roux S1 çözümü</strong>. Roux 1st step solver, which solves a 1x2x3 block.</li>
+<li><strong data="tool_eoline">Çözücüler &gt; EO Line çözümü</strong>. EO line solver, which solves orientations of all 12 edges, and positions of DF and DB edges.</li>
+<li><strong data="tool_cross">Çözücüler &gt; cross çözümü</strong>. Cross solver, which solve DF, DL, DR, DB edges.</li>
+<li><strong data="tool_222face">Çözücüler &gt; 2x2x2 Yüzü</strong>. 2x2x2 face solver, which solves a face of 2x2x2 cube.</li>
+<li><strong data="tool_333cf">Çözücüler &gt; Cross + F2L</strong>. Cross and F2L solver, which solves Cross and 4 F2Ls with computer search, so the solution might be far from human solutions.</li>
+<li><strong data="tool_333roux">Çözücüler &gt; Roux S1 + S2</strong>. Roux 1st and 2nd step solver, which firstly solves a 1x2x3 block on the left face and then expend another 1x2x3 block on the right face with R, M, r, U.</li>
+<li><strong data="tool_333petrus">Çözücüler &gt; 2x2x2 + 2x2x3</strong>. Petrus 1st and 2nd step solver, which firstly solves an 2x2x2 block on the left and then expend it to a 2x2x3 on the left.</li>
+<li><strong data="tool_333zz">Çözücüler &gt; EOLine + ZZF2L</strong>. Eoline and ZZF2L solver, which firstly solves the EOLine and then solve one of left 1x2x3 or right 1x2x3 and the solve the other 2x2x3.</li>
+<li><strong data="tool_sq1cs">Çözücüler &gt; SQ1 S1 + S2</strong>. SQ1 1st and 2nd step solver, which firstly solves the shape of SQ1 and then split U pieces and D pieces.</li>
+<li><strong data="tool_pyrv">Çözücüler &gt; Pyraminx V</strong>. Pyraminx V solver, which solves three corners and two edges to shape into a 'V' pattern for pyraminx.</li>
+<li><strong data="tool_skbl1">Çözücüler &gt; Skewb Face</strong>. Skewb face solver, which solves a layer of skewb, more specifically, 1 center and 4 neighbor corners.</li>
+<li><strong data="tool_giikerutil">Bluetooth Kübü</strong>. Auxiliary tool for bluetooth cube, which is able to show current state, battery power, real-time reconstruction etc.</li>
+<li><strong data="tool_mtrnm">Metronom</strong>. Metronome, besides beeping at specific frequency, you make it beep at specific time after starting solve as well.</li>
+<li><strong data="tool_syncseed">Yaygın Karışım</strong>. Using same scrambles with friends by setting a common seed.</li>
+<li><strong data="tool_stackmatutil">stackmat</strong>. Auxiliary tool for Stackmat, which is able to view the status, power and noise level of the signal, etc.</li>
+</ul>
+<h2>Links</h2>
+<ul>
+<li><a class="click" href="https://cubingchina.com/" title="">Cubing China</a></li>
+<li><a class="click" href="/new/" title="">csTimer beta version</a></li>
+<li><a class="click" href="/src/" title="">csTimer beta version with uncompressed files</a></li>
+<li><a class="click" href="https://github.com/cs0x7f/cstimer" title="">csTimer source code</a></li>
+<li><a class="click" href="/2019.12.24/" title="">csTimer version 2019.12.24</a></li>
+<li><a class="click" href="/2018.11.05/" title="">csTimer version 2018.11.05</a></li>
+<li><a class="click" href="/2015.12.12/" title="">csTimer version 2015.12.12</a></li>
+<li><a class="click" href="/2012.03.15/" title="">csTimer version 2012.03.15</a></li>
+<li><a class="click" href="/2012.02.29/" title="">csTimer version 2012.02.29</a></li>
+</ul>
+<h2>Color schemes</h2>
+<ul style="font-family: monospace; padding-left:0;">
+<li><a class="click" href="#000#efc#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#fff#000#555#888#aaa#000#aaa"></a></li>
+<li><a class="click" href="#9aa#023#034#b80#28d#678#034"></a></li>
+<li><a class="click" href="#fff#000#000#000#fff#fff#000"></a></li>
+<li><a class="click" href="#000#fff#ccc#ddd#555#fff#888"></a></li>
+<li><a class="click" href="#000#ffe#ff9#ff0#00f#fa0#000"></a></li>
+<li><a class="click" href="#fff#600#668#408#ccf#0ff#000"></a></li>
+<li><a class="click" href="#678#ffe#eed#ffe#28d#678#eed"></a></li>
+<li><a class="click" href="#fff#227#9c3#563#580#dad#000"></a></li>
+<li><a class="click" href="#000#0ff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#af0#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#cff#fdd#fbb#00f#ff0#000"></a></li>
+<li><a class="click" href="#000#fd8#fb6#fa5#734#000#fb6"></a></li>
+<li><a class="click" href="#000#fff#fff#fff#00f#ff0#000"></a></li>
+<li><a class="click" href="#0f0#000#333#666#ccc#0f0#333"></a></li>
+<li><a class="click" href="#0ff#000#000#000#0ff#0ff#000"></a></li>
+<li><a class="click" href="#555#bba#ddc#edc#750#761#ddc"></a></li>
+<li><a class="click" href="#99a#203#304#70b#82d#508#204"></a></li>
+<li><a class="click" href="#e80#111#517#406#fff#fff#111"></a></li>
+<li><a class="click" href="#fc4#023#034#c32#28d#000#034"></a></li>
+<li><a class="click" href="#fff#000#444#e31#fe4#18f#fff"></a></li>
+<li><a class="click" href="#fff#09d#06a#f70#fff#fff#000"></a></li>
+<li><a class="click" href="#fff#69c#235#47b#fff#fff#124"></a></li>
+<li><a class="click" href="#fff#922#374#922#000#000#eb4"></a></li>
+<li><a class="click" href="#19b#bff#cff#aef#3ce#19b#cff"></a></li>
+<li><a class="click" href="#fff#000#000#666#fff#fff#000"></a></li>
+<li><a class="click" href="#9aa#023#034#157#169#678#034"></a></li>
+<li><a class="click" href="#584#cba#ddc#edc#750#761#edc"></a></li>
+<li><a class="click" href="#888#000#000#333#ccc#7d4#000"></a></li>
+<li><a class="click" href="#b00#000#000#000#c00#c00#000"></a></li>
+</ul>
+<div class="donate helptable" style="line-height:1.5em;">
+<h2>Hardware compatible with csTimer</h2>
+<p>In addition to timing by keyboard, csTimer also supports Bluetooth Smart Cubes and Smart Timers.</p>
+<p>If you use a smart cube, csTimer will record the detailed solution of each of your solves and provide more statistics and practice functions (e.g. CFOP automatic segmentation, etc.)</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0CGDHVJBL?tag=cstimer-20#" title="">Gan 12 ui FreePlay</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B083TW9WFT?tag=cstimer-20#" title="">Gan Halo Bluetooth Timer</a></li>
+</ul>
+<h2>Recommended products</h2>
+<p>Here are some professional cubes or hardwares.</p>
+<ul>
+<li><a class="click" href="https://www.amazon.com/dp/B0182KR2LO?tag=cstimer-20#" title="">G5 Stackmat</a></li>
+<li><a class="click" href="https://www.amazon.com/dp/B086PNKX2P?tag=cstimer-20#" title="">Gan 356 M</a></li>
+</ul>
+<h2>Donate directly</h2>
+<p>Thank you for your willingness to support csTimer! Your donation will be used to support our development and maintenance costs.</p>
+<p>If you would like to offer us a donation through PayPal, please click the button below or through <a class="click" href="https://www.paypal.me/cs0x7f" title="">PayPal.me</a>.</p>
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="NW25HME3QUEZY">
+<input type="image" src="data:image/gif;base64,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" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+</form>
+<p>You can also fund us by Alipay, scan the next two-dimensional code or please pay to the account: cs0x7f@gmail.com</p>
+<p><img style="display:inline-block; width:10em; height:10em;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAIAAAAABMCaAAABoklEQVR42u3aUY6DMAwFQO5/6e0JViq1XwjO5LOqIAxSHJ5z/RnlcSGACHEk4hUY/974i/9/83vlXl3PBREixPmIpYX25oNVrl95GV3PBREixLMQ05OuXD9RoG5fByJEiBCfnDREiBAhDkashAulTTJEiBAhbhJAJIKM41IciBAhLkOMNHQ2+P313T6IECEuQ9z60FBTcYjMDSJEiCMRKx//K4tMYvNcOkwAESLEoxBXNukTwW1XKAsRIsRzEZ9CqUAkClQpxYEIEeIYxApo1+b2qeK2xRcLRIgQH0dMLPaVSVeg080piBAhzkdMB59dQWn6BTxWnSFChLgtYrqAlCYdPmwVCWUhQoQ4HjFRZBIHCBIbeIgQIUJs/WhPLPDhxhlEiBDPQkyPdIFKo99OtiFChPhqxHRzZ+Xho3SwAhEixLMQ0wt/2wOEN+dtoSxEiBDHIO7QhFrZtLr94iFChAgx1AzqKmgrwwiIECFC7ERMh69dG2yIECFCXBFAVIpAegP/mhQHIkSIUcSVjar0hjkeJEOECHEkovFjIUUAEeKU8QE0apeVMce/LwAAAABJRU5ErkJggg=="></p>
+<p>Thank you again for your donation!</p>
+</div>
+<div class="instruction">
+<p><strong>In case of failure check that Bluetooth is enabled on your system!</strong></p>
+<p>Browser you are using must support Web Bluetooth API. Consider using compatible browser, the best choice is:</p>
+<ul>
+<li>Chrome on macOS, Linux, Android or Windows</li>
+<li>Bluefy on iOS</li>
+</ul>
+<p>Also you can check complete list of <a class="click" href="https://github.com/WebBluetoothCG/web-bluetooth/blob/main/implementation-status.md" title="">supported browsers</a>.</p>
+<p>For some bluetooth cubes, we need you to provide the MAC address of your cube to decrypt the data. <strong>csTimer is able to automatically read MAC address of the cube if you properly setup your browser:</strong></p>
+<ul>
+<li>Chrome: enable chrome://flags/#enable-experimental-web-platform-features flag in browser settings.</li>
+<li>Bluefy: turn on Enable BLE Advertisements option in browser settings.</li>
+</ul>
+<p>If you have difficulties with cube MAC address, you may read <a class="click" href="https://gist.github.com/afedotov/52057533a8b27a0277598160c384ae71" title="">GAN Smart Cubes MAC address FAQ</a>.</p>
+</div></div>
+<table id="timer" border="0"><tbody>
+<tr><td id="container">
+<div id="lcd"></div>
+<div id="avgstr"></div>
+</td></tr>
+</tbody></table>
+<table id="rtimer" border="0" style="position:absolute; right:0%; height:100%;"><tbody>
+<tr><td id="multiphase"></td></tr>
+</tbody></table>
+</body></html>

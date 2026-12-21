@@ -1,0 +1,9 @@
+csTimer Square-0 personal edition (unofficial)
+1. Extract all files into one folder.
+2. For reliable timer storage and worker support, serve this folder via HTTP localhost or HTTPS static hosting. If Python is installed, run: python -m http.server 8000 --bind 127.0.0.1
+3. Open http://localhost:8000/ in a browser. Select Square-0 > Random state (15 STM). Korean: /ko-kr.html.
+Direct file opening may work partially but is not recommended. Mobile: use HTTPS static hosting; this package is not yet hosted.
+Export existing csTimer records before importing into this separate origin. Do not overwrite existing records without backup.
+Square-0: random state, min 4 STM, exactly 15 STM, U/D notation. No Square-0 diagrams or synchronized seed support. Server-dependent features (accounts, cloud sync, online competitions) are not supplied by this static build. Stackmat and other hardware features remain in source but are not tested.
+Compiled core and extension; tested 1000 scrambles through compiled worker in Node, plus one 3x3 and one 2x2 scramble. Verified all 80640 modeled states in source engine; 80353 eligible. Browser navigation blocked by environment policy, so full UI, persistence and hardware operation untested. Physical puzzle convention unverified.
+Upstream: https://github.com/cs0x7f/cstimer commit de4ae76f442131d8129f0cc87b94413d0c4e704c. GPL-3.0; LICENSE included. Corresponding modified source is supplied separately as cstimer-square0-source.zip.
